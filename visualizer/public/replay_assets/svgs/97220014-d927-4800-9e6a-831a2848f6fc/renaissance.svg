@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+<defs>
+ <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f5d47a"/><stop offset=".45" stop-color="#9b641e"/><stop offset=".7" stop-color="#f0c95d"/><stop offset="1" stop-color="#704214"/></linearGradient>
+ <linearGradient id="scene" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#7898a0"/><stop offset=".58" stop-color="#c6b38b"/><stop offset="1" stop-color="#596a45"/></linearGradient>
+ <radialGradient id="skin"><stop stop-color="#f3c9a1"/><stop offset="1" stop-color="#b97858"/></radialGradient>
+ <filter id="shadow"><feGaussianBlur stdDeviation="5"/></filter>
+</defs>
+<rect width="512" height="512" fill="#eadfc5"/>
+<ellipse cx="256" cy="474" rx="185" ry="15" fill="#523b2a" opacity=".25" filter="url(#shadow)"/>
+<!-- architectural Renaissance setting -->
+<path d="M38 438V105Q38 48 95 48H417Q474 48 474 105V438" fill="#d5b27a" stroke="#70451f" stroke-width="8"/>
+<path d="M57 438V108Q57 69 96 69H416Q455 69 455 108V438" fill="#f0d18a" stroke="url(#gold)" stroke-width="8"/>
+<!-- painting -->
+<path d="M82 398V137Q82 96 123 96H389Q430 96 430 137V398Z" fill="url(#scene)" stroke="#5e351d" stroke-width="8"/>
+<path d="M88 335 Q145 276 194 308 T292 299 T424 316V393H88Z" fill="#5b6941"/>
+<path d="M88 285 Q139 231 184 247 T278 225 T424 260V324Q345 296 286 311T169 291T88 327Z" fill="#a9a27e" opacity=".8"/>
+<path d="M91 208Q139 150 186 195T282 173T425 210" fill="none" stroke="#e3d4b0" stroke-width="8" opacity=".55"/>
+<!-- portrait hair -->
+<path d="M173 310Q145 266 153 205Q160 132 246 127Q329 124 350 192Q365 250 326 313L286 332L194 326Z" fill="#3f2a25" stroke="#241b19" stroke-width="5"/>
+<path d="M178 205Q180 157 245 151Q310 149 328 202L313 245Q299 213 278 202Q245 187 211 205L190 246Z" fill="#5a372b"/>
+<!-- face -->
+<path d="M204 184Q246 162 290 184L304 241Q299 283 258 296Q215 286 202 248Z" fill="url(#skin)" stroke="#743f32" stroke-width="3"/>
+<path d="M215 214Q229 205 240 214M270 214Q282 205 294 214" fill="none" stroke="#442822" stroke-width="5" stroke-linecap="round"/>
+<ellipse cx="231" cy="222" rx="4" ry="5" fill="#241b19"/><ellipse cx="280" cy="222" rx="4" ry="5" fill="#241b19"/>
+<path d="M255 222L248 246L259 250" fill="none" stroke="#8b4f3d" stroke-width="3"/>
+<path d="M237 264Q256 275 276 263" fill="none" stroke="#6c3631" stroke-width="4" stroke-linecap="round"/>
+<!-- veil and dress -->
+<path d="M187 173Q203 126 249 128Q298 125 319 173L300 188Q278 168 256 170Q225 168 204 190Z" fill="#d8c7a1" opacity=".8"/>
+<path d="M202 287Q256 315 302 286Q340 303 369 393H143Q162 313 202 287Z" fill="#403c4e" stroke="#272837" stroke-width="5"/>
+<path d="M202 291L224 393M301 291L280 393M245 310V393" stroke="#9a876f" stroke-width="4" opacity=".7"/>
+<path d="M189 304Q256 330 314 304" fill="none" stroke="#d3bd91" stroke-width="7"/>
+<!-- ornate frame accents -->
+<path d="M67 88Q80 48 119 57Q102 32 132 25Q151 23 157 50Q183 17 208 39Q228 8 256 39Q284 8 304 39Q329 17 355 50Q361 23 380 25Q410 32 393 57Q432 48 445 88" fill="none" stroke="url(#gold)" stroke-width="10" stroke-linecap="round"/>
+<path d="M53 414Q76 402 91 423Q69 439 53 430M459 414Q436 402 421 423Q443 439 459 430" fill="none" stroke="url(#gold)" stroke-width="9"/>
+<!-- palette and brush -->
+<path d="M91 414Q53 402 43 433Q37 466 76 466Q92 465 98 451Q103 439 91 414Z" fill="#9b5c38" stroke="#4b2d22" stroke-width="5"/>
+<circle cx="68" cy="432" r="6" fill="#d7b447"/><circle cx="81" cy="445" r="6" fill="#5b7290"/><circle cx="64" cy="454" r="6" fill="#bd4b3d"/>
+<path d="M92 414L145 361" stroke="#6f401f" stroke-width="7" stroke-linecap="round"/><path d="M140 366L151 354L145 377Z" fill="#d1b18c" stroke="#5b3824" stroke-width="3"/>
+<!-- columns -->
+<path d="M14 438H75M437 438H498" stroke="#70451f" stroke-width="8"/><path d="M19 121H71M441 121H493" stroke="#70451f" stroke-width="8"/>
+<path d="M24 132V424M66 132V424M446 132V424M488 132V424" stroke="#b98c50" stroke-width="9"/>
+<path d="M14 119Q47 96 80 119M432 119Q465 96 498 119M14 438Q47 461 80 438M432 438Q465 461 498 438" fill="none" stroke="#70451f" stroke-width="8"/>
+</svg>

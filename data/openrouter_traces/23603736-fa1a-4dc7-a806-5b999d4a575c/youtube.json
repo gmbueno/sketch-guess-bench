@@ -1,0 +1,419 @@
+{
+  "runId": "23603736-fa1a-4dc7-a806-5b999d4a575c",
+  "targetWord": "youtube",
+  "modelKey": "gpt56luna",
+  "modelLabel": "GPT-5.6 Luna",
+  "modelId": "openai/gpt-5.6-luna",
+  "effort": "xhigh",
+  "latestExecutionId": "9f38014b-3b76-428c-81f8-85d81b16e4a9",
+  "executions": [
+    {
+      "executionId": "9f38014b-3b76-428c-81f8-85d81b16e4a9",
+      "startedAt": "2026-07-30T19:43:54.651Z",
+      "completedAt": "2026-07-30T19:44:05.326Z",
+      "status": "completed",
+      "failureMessage": null,
+      "game": {
+        "targetWord": "youtube",
+        "solved": true,
+        "guessesUsed": 1,
+        "penalizedGuesses": 1,
+        "totalCostUsd": 0.000399,
+        "totalRequestMs": 10576,
+        "pricedRequests": 2,
+        "totalRequests": 2,
+        "missingPriceRequests": 0,
+        "turns": [
+          {
+            "turnNumber": 1,
+            "role": "draw",
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"512\" height=\"512\" viewBox=\"0 0 512 512\"><rect width=\"512\" height=\"512\" fill=\"#ffffff\"/><rect x=\"64\" y=\"160\" width=\"384\" height=\"192\" rx=\"48\" fill=\"#ff0000\"/><polygon points=\"222,204 222,308 322,256\" fill=\"#ffffff\"/></svg>",
+            "jpgDataUrl": "data:image/jpeg;base64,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"
+          },
+          {
+            "turnNumber": 1,
+            "role": "guess",
+            "text": "youtube",
+            "correct": true
+          },
+          {
+            "turnNumber": 2,
+            "role": "guess",
+            "text": "play",
+            "correct": false
+          },
+          {
+            "turnNumber": 3,
+            "role": "guess",
+            "text": "video",
+            "correct": false
+          },
+          {
+            "turnNumber": 4,
+            "role": "guess",
+            "text": "button",
+            "correct": false
+          },
+          {
+            "turnNumber": 5,
+            "role": "guess",
+            "text": "streaming",
+            "correct": false
+          },
+          {
+            "turnNumber": 6,
+            "role": "guess",
+            "text": "channel",
+            "correct": false
+          },
+          {
+            "turnNumber": 7,
+            "role": "guess",
+            "text": "media",
+            "correct": false
+          },
+          {
+            "turnNumber": 8,
+            "role": "guess",
+            "text": "television",
+            "correct": false
+          },
+          {
+            "turnNumber": 9,
+            "role": "guess",
+            "text": "broadcast",
+            "correct": false
+          },
+          {
+            "turnNumber": 10,
+            "role": "guess",
+            "text": "upload",
+            "correct": false
+          },
+          {
+            "turnNumber": 11,
+            "role": "guess",
+            "text": "subscribe",
+            "correct": false
+          },
+          {
+            "turnNumber": 12,
+            "role": "guess",
+            "text": "screen",
+            "correct": false
+          },
+          {
+            "turnNumber": 13,
+            "role": "guess",
+            "text": "player",
+            "correct": false
+          },
+          {
+            "turnNumber": 14,
+            "role": "guess",
+            "text": "internet",
+            "correct": false
+          },
+          {
+            "turnNumber": 15,
+            "role": "guess",
+            "text": "music",
+            "correct": false
+          },
+          {
+            "turnNumber": 16,
+            "role": "guess",
+            "text": "movie",
+            "correct": false
+          },
+          {
+            "turnNumber": 17,
+            "role": "guess",
+            "text": "clip",
+            "correct": false
+          },
+          {
+            "turnNumber": 18,
+            "role": "guess",
+            "text": "entertainment",
+            "correct": false
+          },
+          {
+            "turnNumber": 19,
+            "role": "guess",
+            "text": "application",
+            "correct": false
+          },
+          {
+            "turnNumber": 20,
+            "role": "guess",
+            "text": "logo",
+            "correct": false
+          }
+        ],
+        "traceRef": {
+          "runId": "23603736-fa1a-4dc7-a806-5b999d4a575c",
+          "targetWord": "youtube",
+          "executionId": "9f38014b-3b76-428c-81f8-85d81b16e4a9",
+          "file": "openrouter_traces/23603736-fa1a-4dc7-a806-5b999d4a575c/youtube.json"
+        }
+      },
+      "requestStats": {
+        "totalRequests": 2,
+        "pricedRequests": 2,
+        "missingPriceRequests": 0,
+        "totalCostUsd": 0.000399,
+        "totalRequestMs": 10576
+      },
+      "requests": [
+        {
+          "requestId": "f01fc3bd-9ffa-4b73-9b7f-e3beb8dea641",
+          "attempt": 1,
+          "requestStartedAt": "2026-07-30T19:43:54.651Z",
+          "responseCompletedAt": "2026-07-30T19:44:01.631Z",
+          "traceMeta": {
+            "phase": "draw",
+            "targetWord": "youtube",
+            "generationAttempt": 1
+          },
+          "request": {
+            "model": "openai/gpt-5.6-luna",
+            "messages": [
+              {
+                "role": "system",
+                "content": "You are a drawing agent in a one-word guessing game.\nReturn JSON only, with a single field: svg.\n\nRules:\n1) Draw the target word using only SVG graphics.\n2) Output one complete <svg>...</svg> string.\n3) Do not include text labels, letters, or numbers in the drawing.\n4) Keep the SVG simple and valid. No scripts, no foreignObject.\n5) Use a 512x512 canvas.\n\nOutput schema:\n{ \"svg\": \"string\" }"
+              },
+              {
+                "role": "user",
+                "content": "{\"targetWord\":\"youtube\",\"language\":\"EN-US\",\"canvas\":{\"width\":512,\"height\":512}}"
+              }
+            ],
+            "temperature": 0.3,
+            "provider": {
+              "order": [
+                "openai"
+              ],
+              "allow_fallbacks": false
+            },
+            "reasoning": {
+              "effort": "xhigh",
+              "exclude": false
+            }
+          },
+          "response": {
+            "status": 200,
+            "ok": true,
+            "openrouterRequestId": "gen-1785440639-JPgkisadvOU9JwgVGaL7",
+            "headers": {
+              "access-control-allow-origin": "*",
+              "access-control-expose-headers": "X-Generation-Id,X-Provider-Name,cf-ray",
+              "cf-ray": "a236dafe7a4e1aab-GRU",
+              "connection": "keep-alive",
+              "content-encoding": "gzip",
+              "content-type": "application/json",
+              "date": "Thu, 30 Jul 2026 19:44:00 GMT",
+              "permissions-policy": "payment=(self \"https://checkout.stripe.com\" \"https://connect-js.stripe.com\" \"https://js.stripe.com\" \"https://*.js.stripe.com\" \"https://hooks.stripe.com\")",
+              "referrer-policy": "no-referrer, strict-origin-when-cross-origin",
+              "server": "cloudflare",
+              "transfer-encoding": "chunked",
+              "x-content-type-options": "nosniff",
+              "x-generation-id": "gen-1785440639-JPgkisadvOU9JwgVGaL7",
+              "set-cookie": "__cf_bm=qSC5qoJ5RN3eXG7m1iI8UWhvh5oDBvefMf1rPn6.xhw-1785440639.7590597-1.0.1.1-DqKe4n1MuX2FlGtifJFI3j5MPJk6G_Hsca2Al8XXWeCnoeX4kaAd20yNvnAMV.NDkUMm.rbaESHisyy6LVhVvf4iXE814GgR9XQVFm1W23IUA24smgz_wgUT56yBo55L; HttpOnly; SameSite=None; Secure; Path=/; Domain=openrouter.ai; Expires=Thu, 30 Jul 2026 20:14:00 GMT"
+            },
+            "rawBody": "\n         \n\n         \n\n         \n\n         \n\n         \n\n         \n\n         \n\n         \n\n         \n\n         \n\n         \n\n         \n\n         \n\n         \n\n         \n\n         \n{\"id\":\"gen-1785440639-JPgkisadvOU9JwgVGaL7\",\"object\":\"chat.completion\",\"created\":1785440639,\"model\":\"openai/gpt-5.6-luna\",\"provider\":\"OpenAI\",\"system_fingerprint\":null,\"service_tier\":\"default\",\"choices\":[{\"index\":0,\"logprobs\":null,\"finish_reason\":\"stop\",\"native_finish_reason\":\"completed\",\"message\":{\"role\":\"assistant\",\"content\":\"{\\\"svg\\\":\\\"<svg xmlns=\\\\\\\"http://www.w3.org/2000/svg\\\\\\\" width=\\\\\\\"512\\\\\\\" height=\\\\\\\"512\\\\\\\" viewBox=\\\\\\\"0 0 512 512\\\\\\\"><rect width=\\\\\\\"512\\\\\\\" height=\\\\\\\"512\\\\\\\" fill=\\\\\\\"#ffffff\\\\\\\"/><rect x=\\\\\\\"64\\\\\\\" y=\\\\\\\"160\\\\\\\" width=\\\\\\\"384\\\\\\\" height=\\\\\\\"192\\\\\\\" rx=\\\\\\\"48\\\\\\\" fill=\\\\\\\"#ff0000\\\\\\\"/><polygon points=\\\\\\\"222,204 222,308 322,256\\\\\\\" fill=\\\\\\\"#ffffff\\\\\\\"/></svg>\\\"}\",\"refusal\":null,\"reasoning\":null,\"reasoning_details\":[{\"type\":\"reasoning.encrypted\",\"data\":\"gAAAAABqa6mGRAXnPair0uW4f7n7BAdLyW7RJtul-hpb5mFxuI5TjQvM5rBxjCgKc2ZssACkYNYfCanhBNfQQBykWHN42KVzMlD4WCxCpGQ5bJoYgFc3ah4UQfcFR0t9vfbj-ll0T5KTI7IqORcLsCsauN2T1crboYUp2wovAZp2dZPuBL5U8aSGqSPrCKE1fWBs7oHO-hWa1OmrlLdCnMP3S12MU57Yx3fUM3u5bvsbjKDHa4o3IP-MERHu9_7GxLjTh4hM0Fprwc1mYM4t7tumOBPCOU649LoGY6fQPpKpTRDWd4vqWJ9bl7faUJSbYYiN2-b_Ge4r90XmM7vSjGfLlpcusHpzWS-mrFAeubQqMgn6JJyL6HcN9SjMtf0WxsuttxIiEvSyZslSPVRIO4FOvKRnyCxV4HToESwGvB6_3ByVEMPstk4LhG94bqw0nV3C6NBfOqXcyvQLmrvufim_STTtxh24q9A2HjPzNNbDB2-ae1zBU61ZNKrD2sVWnRdiCUCxA7fXHsR6MqezqqXimzrPAy-yMevqGuwhi9ZGOO700DGgjLc6AVKfZVbacdiLa4ynRShGvqwTpldWK8c6Fp4g-Fab4ZCwsVbXBzsItJigueieIvYvCqbKCDYK_Jco2UzXJTl3CBTMQNJdK8w6Ovwslp_lYw-u-2cy_Q0zQvtcWp5theyQaio2I4wiRclDkw5Vhige31mHHF_UUBXgNHGkNGKA67HTBwEyQN-1Nd0wOrTeWhvHUsYbF4xxK0YT_Re8BY752ul0JrUuUbenhzqJyp9IQSygja84pg21NknMcnpcmFybGkmhvCKrpBcLK5KRxQXrUHMWLOCjt-Xy-mCQb6L0n95EdzUYLJkRJIDdy10J1QU2p3K1rV68iRAhEBACTAZIFVYclXTSL5LzQuIFucDewi2-cj3xNIblzrKhPk1ab5x1_EWqMOqIQjNoKgFPlJojQhhH4f3lCHwLhVVcgM9s4Y-Vv6EH5I3iTHfjDZrMz3FrNz9ze5rYPxaaBCpN94wnoCjySQVxsuBQ5l_xIEQh75gVMrQJM9QWeMDk1QkkEa8tGVBIKAXBQRip_j0CbxKB3v-Rk8dSJ7FmX1N_55XQUR7M-i5SvbFr9DbZXfDLrBwxTXY1RB1X-cTh_S1_k_3xHG2RSDv2pcWnEq9azIFVU6jrIkdbvq5AjKlxHG4w11HCvFWNayQtowS55l6UeG3MoUNop5fIH466qoXUORNNVp2-qWgvvxGycsi7yxa4ePTCczJkB28nU0u9ci4UEWaBcHjXGWV3oIFhZSrjk3X_8Yr84fNampiWRrU-FzTloKRDPlB_5DqCh4UWXT33EX-7NYbCQEVcy0_dvt9JbxpbZTOUCerfEETzZe4f720ZNSQIM9bn_ua8WXr_KxW5OBph0MRnPQ8ZFiSWW0Azh0BpfRUaKTcG4a_H3UGO1O-Q3ws9VoU4v9VBgYHlKqgLaOMYTX1r4IzP_vOXwzqcCo776SLBW3I4Tx0Rb42UL8u1ftH0GrTf8YYJgewxb4NUdoBx6NPEZMU-lkYg5QEx27L5GQU0Zw-pF_U84LH7gzEfRarToZeoAY22WSG9_VWH0ETZ_ja9AioP3Q6bb-LYUSgrtnDQsmz-3bgmvBRc2U0QfMEzc4DSmKuMrTBTzUp9Q69AER8vFg618d6c8BI6Ga-cSUdu5BP9Nv_LIcHDhwgAEmzf3UI4h14hZZEOrggv4piiNN5WD_rkJGfEJ46ZyYE5dUd4td0bChzN-3JIlsRF4bLMW0ykRxFpOcifFN7-idIdyOLFrIroijRJHE7_kk7o5UAnk8t2-aMT7piRT_01YuS3cJNx5l_CjE_Ixc4hpRjlP7GJqT05rG6tdvvDoKFXSx2NfnH2gJo6LhJPsahTRQpmPrDAx4QjH9w9IH0pVA9QSfvoOdknEFUJPQypBGrx6RD1Emoa3ihWQkNlDbnEvPCRYyN4O8xw-wgPoakMdPAr9w4o2Qfy8euipaAHNNWUiGRLYGNqmjPtk2dcteJpHaNiSmP9FszJC43Jt70KZZY0zrqO6C3w_SUpp-50kc9K_731hZNyuk8gNT5tp4-6MXxmkrZICFKZkN66J7WxrbO3txOmT68z2Jy9qKrsm3Fp_zAyDGziunzXh0WamjoogjqoQhppXXIUUQEV8ZcoPvJazfS2-Q0x0d_PC6bdlnye4cx-2JadZqhHEcuiu7PGPKXL5ooNV6GIQy1DCXxn4eigGrPfcJbihoI5LSkVgl2-tt7K3smqlJRsLV7JgSOKFbyUHm1jCcqTrmN9Rnml7A-yvQHGkCX-LxGvmQ9ZD-Q-2-V1FRuK123UUwTEXafWh3IsdPIgXfyTYh8tBWMSex9Hvk0w842fnDSbepQtTzOYgqoVn7gHXOwA05WYzYSDQ_glGTPu8HQSbztdDZ4kPYcH9rq18RLz2lnLYaD5fqum3g==\",\"format\":\"openai-responses-v1\",\"id\":\"rs_0e2dc68f61ae8411016a6ba98080b081a18b9da02a34808550\",\"index\":0}]}}],\"usage\":{\"prompt_tokens\":133,\"completion_tokens\":368,\"total_tokens\":501,\"cost\":0.00023410000000000003,\"is_byok\":false,\"prompt_tokens_details\":{\"cached_tokens\":0,\"cache_write_tokens\":0,\"audio_tokens\":0,\"video_tokens\":0},\"cost_details\":{\"upstream_inference_cost\":0.00023410000000000003,\"upstream_inference_prompt_cost\":0.0000133,\"upstream_inference_completions_cost\":0.00022080000000000003},\"completion_tokens_details\":{\"reasoning_tokens\":260,\"image_tokens\":0,\"audio_tokens\":0}}}",
+            "body": {
+              "id": "gen-1785440639-JPgkisadvOU9JwgVGaL7",
+              "object": "chat.completion",
+              "created": 1785440639,
+              "model": "openai/gpt-5.6-luna",
+              "provider": "OpenAI",
+              "system_fingerprint": null,
+              "service_tier": "default",
+              "choices": [
+                {
+                  "index": 0,
+                  "logprobs": null,
+                  "finish_reason": "stop",
+                  "native_finish_reason": "completed",
+                  "message": {
+                    "role": "assistant",
+                    "content": "{\"svg\":\"<svg xmlns=\\\"http://www.w3.org/2000/svg\\\" width=\\\"512\\\" height=\\\"512\\\" viewBox=\\\"0 0 512 512\\\"><rect width=\\\"512\\\" height=\\\"512\\\" fill=\\\"#ffffff\\\"/><rect x=\\\"64\\\" y=\\\"160\\\" width=\\\"384\\\" height=\\\"192\\\" rx=\\\"48\\\" fill=\\\"#ff0000\\\"/><polygon points=\\\"222,204 222,308 322,256\\\" fill=\\\"#ffffff\\\"/></svg>\"}",
+                    "refusal": null,
+                    "reasoning": null,
+                    "reasoning_details": [
+                      {
+                        "type": "reasoning.encrypted",
+                        "data": "gAAAAABqa6mGRAXnPair0uW4f7n7BAdLyW7RJtul-hpb5mFxuI5TjQvM5rBxjCgKc2ZssACkYNYfCanhBNfQQBykWHN42KVzMlD4WCxCpGQ5bJoYgFc3ah4UQfcFR0t9vfbj-ll0T5KTI7IqORcLsCsauN2T1crboYUp2wovAZp2dZPuBL5U8aSGqSPrCKE1fWBs7oHO-hWa1OmrlLdCnMP3S12MU57Yx3fUM3u5bvsbjKDHa4o3IP-MERHu9_7GxLjTh4hM0Fprwc1mYM4t7tumOBPCOU649LoGY6fQPpKpTRDWd4vqWJ9bl7faUJSbYYiN2-b_Ge4r90XmM7vSjGfLlpcusHpzWS-mrFAeubQqMgn6JJyL6HcN9SjMtf0WxsuttxIiEvSyZslSPVRIO4FOvKRnyCxV4HToESwGvB6_3ByVEMPstk4LhG94bqw0nV3C6NBfOqXcyvQLmrvufim_STTtxh24q9A2HjPzNNbDB2-ae1zBU61ZNKrD2sVWnRdiCUCxA7fXHsR6MqezqqXimzrPAy-yMevqGuwhi9ZGOO700DGgjLc6AVKfZVbacdiLa4ynRShGvqwTpldWK8c6Fp4g-Fab4ZCwsVbXBzsItJigueieIvYvCqbKCDYK_Jco2UzXJTl3CBTMQNJdK8w6Ovwslp_lYw-u-2cy_Q0zQvtcWp5theyQaio2I4wiRclDkw5Vhige31mHHF_UUBXgNHGkNGKA67HTBwEyQN-1Nd0wOrTeWhvHUsYbF4xxK0YT_Re8BY752ul0JrUuUbenhzqJyp9IQSygja84pg21NknMcnpcmFybGkmhvCKrpBcLK5KRxQXrUHMWLOCjt-Xy-mCQb6L0n95EdzUYLJkRJIDdy10J1QU2p3K1rV68iRAhEBACTAZIFVYclXTSL5LzQuIFucDewi2-cj3xNIblzrKhPk1ab5x1_EWqMOqIQjNoKgFPlJojQhhH4f3lCHwLhVVcgM9s4Y-Vv6EH5I3iTHfjDZrMz3FrNz9ze5rYPxaaBCpN94wnoCjySQVxsuBQ5l_xIEQh75gVMrQJM9QWeMDk1QkkEa8tGVBIKAXBQRip_j0CbxKB3v-Rk8dSJ7FmX1N_55XQUR7M-i5SvbFr9DbZXfDLrBwxTXY1RB1X-cTh_S1_k_3xHG2RSDv2pcWnEq9azIFVU6jrIkdbvq5AjKlxHG4w11HCvFWNayQtowS55l6UeG3MoUNop5fIH466qoXUORNNVp2-qWgvvxGycsi7yxa4ePTCczJkB28nU0u9ci4UEWaBcHjXGWV3oIFhZSrjk3X_8Yr84fNampiWRrU-FzTloKRDPlB_5DqCh4UWXT33EX-7NYbCQEVcy0_dvt9JbxpbZTOUCerfEETzZe4f720ZNSQIM9bn_ua8WXr_KxW5OBph0MRnPQ8ZFiSWW0Azh0BpfRUaKTcG4a_H3UGO1O-Q3ws9VoU4v9VBgYHlKqgLaOMYTX1r4IzP_vOXwzqcCo776SLBW3I4Tx0Rb42UL8u1ftH0GrTf8YYJgewxb4NUdoBx6NPEZMU-lkYg5QEx27L5GQU0Zw-pF_U84LH7gzEfRarToZeoAY22WSG9_VWH0ETZ_ja9AioP3Q6bb-LYUSgrtnDQsmz-3bgmvBRc2U0QfMEzc4DSmKuMrTBTzUp9Q69AER8vFg618d6c8BI6Ga-cSUdu5BP9Nv_LIcHDhwgAEmzf3UI4h14hZZEOrggv4piiNN5WD_rkJGfEJ46ZyYE5dUd4td0bChzN-3JIlsRF4bLMW0ykRxFpOcifFN7-idIdyOLFrIroijRJHE7_kk7o5UAnk8t2-aMT7piRT_01YuS3cJNx5l_CjE_Ixc4hpRjlP7GJqT05rG6tdvvDoKFXSx2NfnH2gJo6LhJPsahTRQpmPrDAx4QjH9w9IH0pVA9QSfvoOdknEFUJPQypBGrx6RD1Emoa3ihWQkNlDbnEvPCRYyN4O8xw-wgPoakMdPAr9w4o2Qfy8euipaAHNNWUiGRLYGNqmjPtk2dcteJpHaNiSmP9FszJC43Jt70KZZY0zrqO6C3w_SUpp-50kc9K_731hZNyuk8gNT5tp4-6MXxmkrZICFKZkN66J7WxrbO3txOmT68z2Jy9qKrsm3Fp_zAyDGziunzXh0WamjoogjqoQhppXXIUUQEV8ZcoPvJazfS2-Q0x0d_PC6bdlnye4cx-2JadZqhHEcuiu7PGPKXL5ooNV6GIQy1DCXxn4eigGrPfcJbihoI5LSkVgl2-tt7K3smqlJRsLV7JgSOKFbyUHm1jCcqTrmN9Rnml7A-yvQHGkCX-LxGvmQ9ZD-Q-2-V1FRuK123UUwTEXafWh3IsdPIgXfyTYh8tBWMSex9Hvk0w842fnDSbepQtTzOYgqoVn7gHXOwA05WYzYSDQ_glGTPu8HQSbztdDZ4kPYcH9rq18RLz2lnLYaD5fqum3g==",
+                        "format": "openai-responses-v1",
+                        "id": "rs_0e2dc68f61ae8411016a6ba98080b081a18b9da02a34808550",
+                        "index": 0
+                      }
+                    ]
+                  }
+                }
+              ],
+              "usage": {
+                "prompt_tokens": 133,
+                "completion_tokens": 368,
+                "total_tokens": 501,
+                "cost": 0.00023410000000000003,
+                "is_byok": false,
+                "prompt_tokens_details": {
+                  "cached_tokens": 0,
+                  "cache_write_tokens": 0,
+                  "audio_tokens": 0,
+                  "video_tokens": 0
+                },
+                "cost_details": {
+                  "upstream_inference_cost": 0.00023410000000000003,
+                  "upstream_inference_prompt_cost": 0.0000133,
+                  "upstream_inference_completions_cost": 0.00022080000000000003
+                },
+                "completion_tokens_details": {
+                  "reasoning_tokens": 260,
+                  "image_tokens": 0,
+                  "audio_tokens": 0
+                }
+              }
+            }
+          },
+          "costUsd": 0.000234,
+          "requestDurationMs": 6980,
+          "error": null
+        },
+        {
+          "requestId": "0861fd41-2315-43ce-bfe6-1ab5c011888e",
+          "attempt": 1,
+          "requestStartedAt": "2026-07-30T19:44:01.729Z",
+          "responseCompletedAt": "2026-07-30T19:44:05.325Z",
+          "traceMeta": {
+            "phase": "guess",
+            "targetWord": "youtube",
+            "generationAttempt": 1
+          },
+          "request": {
+            "model": "openai/gpt-5.6-luna",
+            "messages": [
+              {
+                "role": "system",
+                "content": "You are the guesser in a visual one-word guessing game.\nReturn JSON only, with a single field: guesses.\n\nRules:\n1) You receive one JPEG image of a drawing.\n2) Return exactly 20 one-word guesses in order of confidence (best guess first).\n3) The order is important and will be scored by first correct position.\n4) Do not repeat guesses.\n5) Each guess must be EN-US one word, no spaces.\n6) Avoid punctuation and numbers.\n\nOutput schema:\n{ \"guesses\": [\"string\", \"... exactly 20 items ...\"] }"
+              },
+              {
+                "role": "user",
+                "content": [
+                  {
+                    "type": "text",
+                    "text": "{\"language\":\"EN-US\",\"maxHints\":20,\"note\":\"Return 20 ordered guesses. Position 1 is the highest-confidence guess.\"}"
+                  },
+                  {
+                    "type": "image_url",
+                    "image_url": {
+                      "url": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/4gHYSUNDX1BST0ZJTEUAAQEAAAHIAAAAAAQwAABtbnRyUkdCIFhZWiAH4AABAAEAAAAAAABhY3NwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAQAA9tYAAQAAAADTLQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAlkZXNjAAAA8AAAACRyWFlaAAABFAAAABRnWFlaAAABKAAAABRiWFlaAAABPAAAABR3dHB0AAABUAAAABRyVFJDAAABZAAAAChnVFJDAAABZAAAAChiVFJDAAABZAAAAChjcHJ0AAABjAAAADxtbHVjAAAAAAAAAAEAAAAMZW5VUwAAAAgAAAAcAHMAUgBHAEJYWVogAAAAAAAAb6IAADj1AAADkFhZWiAAAAAAAABimQAAt4UAABjaWFlaIAAAAAAAACSgAAAPhAAAts9YWVogAAAAAAAA9tYAAQAAAADTLXBhcmEAAAAAAAQAAAACZmYAAPKnAAANWQAAE9AAAApbAAAAAAAAAABtbHVjAAAAAAAAAAEAAAAMZW5VUwAAACAAAAAcAEcAbwBvAGcAbABlACAASQBuAGMALgAgADIAMAAxADb/2wBDAAUDBAQEAwUEBAQFBQUGBwwIBwcHBw8LCwkMEQ8SEhEPERETFhwXExQaFRERGCEYGh0dHx8fExciJCIeJBweHx7/2wBDAQUFBQcGBw4ICA4eFBEUHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh7/wAARCAIAAgADASIAAhEBAxEB/8QAGwABAAIDAQEAAAAAAAAAAAAAAAcIBQYJBAP/xAA8EAEAAQMCAgcFBAgHAQAAAAAAAQIDBAUGESEHCBIUUWFxEzE3QYEihKG0JENSYnKCkcEVIzNCkqKy0v/EABwBAQABBQEBAAAAAAAAAAAAAAAHAwQFBggCAf/EADURAQACAQEEBggFBQEAAAAAAAABAgMEBRExcQYhIkFRYQcSE1KBkaGxNDVzssEVIyQyQuH/2gAMAwEAAhEDEQA/ALlgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA17f+8NG2Tt67rOs3pptxPZs2qOdy/Xw5UUx4/hEc5eb3rSs2tO6IVtPp8upy1xYaza1p3REcZlmdRzcPTsK7m6hlWcXFs09q5evVxRRRHjMzyhBm/wDrH6Tg1XMTZ+nzqd6JmO95MTbsR5008qqvr2fqhDpR6Sdw7+1Gbmo3px9Pt1zONgWqv8u3Hymf2quH+6fPhwjk0trWs21e0+rg6o8e9N3R30Z6fDSM20+3f3YnsxzmOuZ+nNvW4el3pE1u5XN/c+Zi26p5WsKe700x4caOEzHrMtPzdR1DNrmvNz8rJqq99V29VXM/1l5Rhb5smSd97TKS9Ls7SaSvq6fFWkeURH2AFNeAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPVhajqGFXFeFn5WNVT7qrV6qiY/pLcNvdLvSJolyibG5szKt0zztZsxkU1R4ca+MxHpMNFFSmbJjnfS0ws9Vs7Sauvq6jFW8ecRP3Wj2B1j9Jz6reJvDT50u9PCO940TcsT51U86qfp2vonTTs3D1HCtZuBlWcrFvU9q3es1xXRXHjExylzobp0XdJO4dg6jFzTr05Gn3K4nJwLtX+Xcj5zH7NXD/dHlx4xyZrR7avWfVz9cePejPpF6MtPmpObZnYv7sz2Z5TPXE/OOS9Q1/YG79G3tt61rOi3pqtzPZu2q+EXLNfzoqj5T+ExzhsDZaXresWrO+JQlqNPl02W2LLWa2rO6YnjEgD0ogAAAAAAAAAAAAAPNqmdiaZpuTqOffpsYuNaqu3rlXupppjjMqNdLW+tQ37uu9qeRVXbwrczbwcaZ5WbfH/1PvmfHyiE49cHd1WFouDs/EuTTdz57zl8J/U0zwop9Kq4mf5FXmr7a1c2v7GvCOPNOvoz6PUwaadp5Y7d98V8q8JnnM/SPOQBgkrAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAANw6Jd96hsLdVrU8equ5hXZijOxonlet/wD1HGZifHymV5dLzsTU9NxtRwL9F/FybVN2zcp91VNUcYlzqWh6n27qs3Q87Z+Xcmq7gT3nE4z+pqnhXTHlTXMT/OzuxdXNb+xtwnhzRT6Tej1M+mjaeKO3TdFvOvCJ5xP0nyhPoDaEFAAAAAAAAAAAAAAKOdPut1a70ta7kRXNVrGv9ztR8optR2J4eU1RVP1aI9Wr5E5erZmXVV2pvX67kz49qqZ/u8qPs15yZLXnvl1/s7S10mkxaevClYj5RuAFNeAAAAAAAAAAAAAAAM/0e7YyN5bvw9t4uVaxb+XTd9nduUzNMTRarr4Tw58J7PDj8uPHm9UrN7RWvGVLUZ8enxWzZZ3VrEzM+ER1zLADZd87E3RsvL9hr2l3bFuauFvJo+3Zufw1xy+k8J8mtF6WpPq2jdL5p9Th1WOMuG0WrPCYnfAA8qwAAAAAAAAAAAAAAAAAAAAAA3voB1urQulrQsj2k02sm/3O7HHlNN37EcfKKppn6NEerSMicPVsPLpnhNi/RcifDs1RP9lTDeceSt47pWe0dLXV6TLp7cL1mPnG50UASC5AAAAAAAAAAAAAAAc4QEdOywAAAAAAAAAAAAAAABI/Vm+N23/vP5a6jhI/Vm+N23/vP5a6udH+Ix84+7DdI/yfV/p3/bK6OdiYudiXMTNxrOTj3aezctXqIrorjwmJ5Sg/pH6uujan7TO2fkxpOVPGe6XpmrHrnynnVR+MeUJ2G6Z9Li1Ebskb3Meydua/ZGT2mkyTXxjunnHCfv4Of28dobj2jn9z3BpV/DqmZi3cmONu5501xyq+k+rBOimrabp+r4FzA1TCx83Fuxwrs37cV01fSUDdI/Vywsn2mdsjM7nd51dwyq5qtT5UV85p9KuPrDXtVsXJTtYp3x4d/wD6mTYPpN0mq3YtoV9nb3o66z/NfrHmrIMrufbmubZ1KrT9e0zIwMiPdTdp5Vx401RyqjziZhimEtWazumOtJuLLjzUjJjtE1nhMdcT8QB8VAAAAAAAAAAAAAAAAAAAAHR4BIrjQAAAAAAAAAAAAABzhAR07LAAAAAAAAAAAAAAAAEj9Wb43bf+8/lrqOEj9Wb43bf+8/lrq50f4jHzj7sN0j/J9X+nf9srrgN8cmgAMfuDRNI3Bp1ena1p2Nn4tfvt3qIqiJ8Y+cT5xzQB0jdXD/Uztj5vjV/h+XX+FFz+1X/JY8Wuo0eHURuyR8e9nNjdI9o7Gv62lybo76z11nnH8xunzc8df0XVtA1GvTta07IwMqj3271E0zMeMfKY845Me6E7n25oW59OnT9e0zHz8efdF2nnRPjTVHOmfOJiVeukbq45eP7XO2Tmzl2441dwyqopuR5UXOUVelXD1lruq2NlxdrH2o+qZtg+krQa7di1seyv4/8AM/Hu+PV5q9j16vpmo6Pn3MDVcHIwsq3PCuzftzRVH0n5ebyMPMTE7pSPS9b1i1Z3xIA+PQAAAAAAAAAAAAAAADo8AkVxoAAAAAAAAAAAAAA5wgI6dlgAAAAAAAAAAAAAAACR+rN8btv/AHn8tdRwkfqzfG7b/wB5/LXVzo/xGPnH3YbpH+T6v9O/7ZXXAb45NAAAAAAYTd+09u7twO5bg0rHzbcRPYqqjhct+dNcfap+kq7dI/V01bT/AGmds3KnVMaOMzh35im/TH7tXKmv/rPqtILPU6HDqY7cdfj3ti2J0p2lsW3+Nk7Puz11+XdzjdLnRqGFmadmXMLPxb+Jk2p7NyzetzRXTPhMTzh8F/N7bJ2zvLD7vr+lWcmqmOFu/Edm9a/hrjnHp7vGJVy6R+rzr2j+0zdqX51rCjjPd6uFOTRHp7q/pwnya5qtkZsPXTtR9fkmfYPpF2btHdj1P9rJ5/6zyt3fHdzlCA+mVj5GJk3MbKsXbF+3VNNy3commqmfCYnnEvmxKQYmJjfAAPoAAAAAAAAAAADo8AkVxoAAAAAAAAAAAAAA5wgI6dlgAAAAAAAAAAAAAAACR+rN8btv/efy11HCR+rN8btv/efy11c6P8Rj5x92G6R/k+r/AE7/ALZXXAb45NAAAAAABhN37s27tLA77uDVcfCtzE9imqeNy55U0R9qr6Qrt0j9YvVtQ9pg7NxZ0vGnjE5l+Iqv1R+7Tzpo/wC0+iz1Ouw6aO3PX4d7YtidFtpbat/jY+z709Vfn38o3ysFvbe22dm4feNf1WzjVVRxt2IntXrv8NEc59fd4zCuXSP1hte1j2mFtSxOi4U8Y7xVwqya49fdR9OM+aF9QzczUcy5m5+Vfy8m7PauXr1ya66p8Zmecvg1zVbXzZuqnZj6/NM+wfR1s3Z27Jqf7uTz/wBY5V7/AI7+UPplZGRl5NzJyr92/fuVTVcuXK5qqqnxmZ5zL5gxKQYiIjdAAPoAAAAAAAAAAADo8AkVxoAAAAAAAAAAAAAA5wgI6dlgAAAAAAAAAAAAAAACR+rN8btv/efy11HCR+rN8btv/efy11c6P8Rj5x92G6R/k+r/AE7/ALZXXAb45NAABj9wa3pG39Or1HWtRxsDFo99y9XFMTPhHzmfKOaAOkbrH/6mDsfC8af8Qy6Pxot/3q/4rXUazDp435J+Hezmxujm0ds39XS498d9p6qxzn+I3z5J63PuPQtsadOoa9qePgY8e6btXOufCmmOdU+URMq9dI3WOy8j2uDsnCnEtzxp7/lUxVcnzot84p9auPpCC9f1rVtf1GvUda1HIz8qv33L1c1TEeEfKI8o5Me13VbZy5ezj7MfVM2wfRroNDuy62fa38P+Y+Hf8eryevV9T1HWM+5n6rnZGblXJ413r9ya6p+s/LyeQGHmZmd8pHpStKxWsbogAfHoAAAAAAAAAAAAAAAB0eASK40AAAAAAAAAAAAAAc4QEdOywAAAAAAAAAAAAAAABI/Vm+N23/vP5a6jhI/Vm+N23/vP5a6udH+Ix84+7DdI/wAn1f6d/wBsrrj452Xi4OJcy83Js42Pap7Vy7eriiiiPGZnlCD+kfrFaNpntMHZ+NGrZUcY73eiaceifKOVVf4R5y3TPqsWnjfknc5j2TsPX7Xyez0mObeM90c54R9/BNmralp+kYFzP1TNx8LFtRxrvX7kUU0/WUDdI/WNwsb2mDsjD75d509/yqJptR50Ucpq9auHpKAd47v3Hu7P75uDVb+ZVEzNu3M8LdvypojlT9I9WCa9qttZL9nFG6PHv/8AEybB9GWk0u7LtC3tLe7HVWP5t9I8mV3PuPXNzalVqGvankZ+RPuqu1cqI8KaY5Ux5REQxQMJa02nfM9aTcWLHhpGPHWIrHCI6oj4AD4qAAAAAAAAAAAAAAAAAAAAOjwCRXGgAAAAAAAAAAAAADnVqmPVh6nlYlccK7F6u3VHhNNUx/Z5m9dPei1aF0s69jezmm1kZE5dqeHKabv2+XlEzVH0aKj7NSceS1J7pdf7P1VdXpMWorwvWJ+cbwBTXgAAAAAAAAAAAAAAz/R7ufI2bu/D3Ji4trKv4lN32dq5VMUzNdqujjPDnwjtceHz4cOTAD1S00tFq8YUtRgx6jFbDljfW0TEx4xPVMNl3zvvdG9Mv2+vapdv24q428aj7Fm3/DRHL6zxnza0Be9rz61p3y+afTYdLjjFhrFaxwiI3QAPKsAAAAAAAAAAAAAAAAAAAAAAPTpWPVl6piYlFParvXqLdMeMzVEf3eZvXQHotWudLWg4825rtY+R3u7y5RTajtxx8pqimPqqYaTkyVpHfKz2hqq6TSZdRbhSsz8o3ryAJBcgAAAAAAAAAAAAAAID63+0Ks7RMLeGJbmq7gfo2Xwj9TVP2av5apmP5/JV10W1LCxdS0/I0/OsUX8XJt1Wr1uqOVdNUcJifoo70v7Cz9gbquafdi5d0+9M3MDJmOV234TP7VPHhMek+6YaxtrRzW/t68J4806ejPpFTNp/6Zmnt03zXzrxmOcT9OTSwGBSuAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAALRdUDaFWDombvDLtzTd1D9GxOMfqaZ+1V/NXER/J5oR6H9hZ2/t1WtPtRXa0+zMXM/JiOVq34RP7VXDhEes+6JXi03CxdN0/H0/BsUWMXGt02rNumOVFNMcIiPoz2xdHNr+3twjhzRR6TOkVMOn/pmGe3fdNvKvGI5zP05vQA2dBYAAAAAAAAAAAAAA1/f+0NH3tt27ous2pqt1T27V2jlcs3I91dM+P4THGGwDzelb1mto3xKtp9Rl02WuXFaa2rO+JjjEqJdJ3R3uDYOqTj6nZm9hXKpjGzrdM+yvR4fu1eNM/TjHNpzorqeBg6pg3cDUsSxl4t6ns3LN6iK6Ko84lBe/erfpWbNeVs/UZ029PPumXM3LHpFcca6Y9e01nV7FvWfWw9ceHem/o96TdNnpGHafYv70R2Z5xHXE/OOSrw3/c3Q50iaDVVN7buRm2YnldwP0iJ8+zT9qI9YhpWbp2oYVc0ZuBlY1VPvpvWaqJj+sMPkw5Mc7r1mEk6TaWk1lfW0+Wt48pifs8oCkvQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAerC07UM2uKMLAysmqr3U2rNVcz/SG67Z6HOkTXqqZs7ev4Nmqed3P/AEeKfPs1famPSmVXHhyZJ3UrMrLV7S0ejr62oy1pHnMR92gNx6MejrcO/tTixplibODbriMnOu0z7K1Hh+9Vw91MfXhHNOGwurfpWFVbyt4alOpXY590xZm3Y9JrnhVVHp2U6aZgYOl4NrA03EsYmLZp7NuzZoiiimPKIZnSbFvafWzdUeHejbpD6TdNgpOLZnbv70x2Y5RPXM/KObEbA2ho+ydu2tF0a1NNume3du187l65Pvrqnx5ekRyhsANlpStKxWsbohCGo1GXU5bZctpta075meMyAPSiAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA//2Q=="
+                    }
+                  }
+                ]
+              }
+            ],
+            "temperature": 0.3,
+            "provider": {
+              "order": [
+                "openai"
+              ],
+              "allow_fallbacks": false
+            },
+            "reasoning": {
+              "effort": "xhigh",
+              "exclude": false
+            }
+          },
+          "response": {
+            "status": 200,
+            "ok": true,
+            "openrouterRequestId": "gen-1785440646-FVvSUsuD0CwtGAvpVuRF",
+            "headers": {
+              "access-control-allow-origin": "*",
+              "access-control-expose-headers": "X-Generation-Id,X-Provider-Name,cf-ray",
+              "cf-ray": "a236db2abe151aab-GRU",
+              "connection": "keep-alive",
+              "content-encoding": "gzip",
+              "content-type": "application/json",
+              "date": "Thu, 30 Jul 2026 19:44:07 GMT",
+              "permissions-policy": "payment=(self \"https://checkout.stripe.com\" \"https://connect-js.stripe.com\" \"https://js.stripe.com\" \"https://*.js.stripe.com\" \"https://hooks.stripe.com\")",
+              "referrer-policy": "no-referrer, strict-origin-when-cross-origin",
+              "server": "cloudflare",
+              "transfer-encoding": "chunked",
+              "x-content-type-options": "nosniff",
+              "x-generation-id": "gen-1785440646-FVvSUsuD0CwtGAvpVuRF",
+              "set-cookie": "__cf_bm=2NlGmdp5nfCJxsdQZR9ui5nBK2eaQzwgO__1BQISjg4-1785440646.836977-1.0.1.1-OtvPTysmlnp_4FO91ZprASF2FWPeJYQx19DR6GY2BsNiUZ_jnwRYfGgRknhE7w1OR.M6.w0Z3BUAIYP1BfcEJWOJxe8fKUh5exs1xlG_RWGUgynD7CPS7xuQn1ijPSSG; HttpOnly; SameSite=None; Secure; Path=/; Domain=openrouter.ai; Expires=Thu, 30 Jul 2026 20:14:07 GMT"
+            },
+            "rawBody": "\n         \n\n         \n\n         \n\n         \n\n         \n\n         \n\n         \n{\"id\":\"gen-1785440646-FVvSUsuD0CwtGAvpVuRF\",\"object\":\"chat.completion\",\"created\":1785440646,\"model\":\"openai/gpt-5.6-luna\",\"provider\":\"OpenAI\",\"system_fingerprint\":null,\"service_tier\":\"default\",\"choices\":[{\"index\":0,\"logprobs\":null,\"finish_reason\":\"stop\",\"native_finish_reason\":\"completed\",\"message\":{\"role\":\"assistant\",\"content\":\"{\\\"guesses\\\":[\\\"youtube\\\",\\\"play\\\",\\\"video\\\",\\\"button\\\",\\\"streaming\\\",\\\"channel\\\",\\\"media\\\",\\\"television\\\",\\\"broadcast\\\",\\\"upload\\\",\\\"subscribe\\\",\\\"screen\\\",\\\"player\\\",\\\"internet\\\",\\\"music\\\",\\\"movie\\\",\\\"clip\\\",\\\"entertainment\\\",\\\"application\\\",\\\"logo\\\"]}\",\"refusal\":null,\"reasoning\":\"**Generating guesses for YouTube**\\n\\nI think I need to create a JSON output with exactly 20 one-word guesses related to YouTube. It seems like the likely target words could include terms like \\\"youtube,\\\" \\\"play,\\\" and \\\"video.\\\" I should avoid repeats and maintain a confident order. So, I'm forming a list: youtube, play, video, button, streaming, channel, media, television, broadcast, upload, subscribe, screen, player, internet, music, movie, clip, entertainment, application, and logo. Logo counts as one word, but is \\\"playbutton\\\" typically used that way? I need to finalize exactly 20.\",\"reasoning_details\":[{\"type\":\"reasoning.summary\",\"summary\":\"**Generating guesses for YouTube**\\n\\nI think I need to create a JSON output with exactly 20 one-word guesses related to YouTube. It seems like the likely target words could include terms like \\\"youtube,\\\" \\\"play,\\\" and \\\"video.\\\" I should avoid repeats and maintain a confident order. So, I'm forming a list: youtube, play, video, button, streaming, channel, media, television, broadcast, upload, subscribe, screen, player, internet, music, movie, clip, entertainment, application, and logo. Logo counts as one word, but is \\\"playbutton\\\" typically used that way? I need to finalize exactly 20.\",\"format\":\"openai-responses-v1\",\"index\":0},{\"type\":\"reasoning.encrypted\",\"data\":\"gAAAAABqa6mKM72bv0E5bmhTe9CFOXTVeIY-8azdp9uS8rKhxhfWxyHUc7dbAFLFq_0tQbE0gq5wFm1dzxr6MWbKjjKW1v9MVmhPQB79OsskPWUMdSRAOzv3mgNab-5NmzNF1WuNWvRZEZCmSQZuCnNrxq9PXEKA84TrWub-tFi1rmxl98KpW6x5VOSEiomvdp8xIfD0Q6ExGTT0WyuN0OFB1rwxa0UlUlH92Wzn5r3GnbgDY2brqxaGh6oq87LsLHp3ZY9SWjqUxVq1weien29VG59f_boEpB3eihMYTWr92fk481eKJYU9ziAjZzwfK-BpmMo7VfEJOnqL8Ocytw1sH1WOnhrw2jWyTR6UE8BT4BsSn09Pgg39dSr9AUKbek3efW7A_GRBeHTq1Oh7kiUghTCK2d0IBVka_SoDvCGerf9g-OQnPywWQde4AKtX3CHxk9ObqG0cjSiQjKVQWPGzLZ1h8E_nLD4vyD8YLTkYz8p27zAKUZdEKg_Lrf1pCOkDbAN4SuBN7ZOFyIZTASI78ClFWRPF9pMmJkkhM_Ppe9hdweEfFUsVeSGZn8SR1kuEt_anM9BgUKJfV8LoyQhJEUE1FBfz578pkA8kqWHF-3_Bi4SSfBgthi7Vd1vyr4KCBQkwCosUIAj9XFmK0n-NTpISg_fo8T9eIZuKOu4_s_vrCbAifHRhao1T142T699X7HNVEg7LyxcOOrq9ejTt-CTv0A8Sx5D0BH8hqLSvWBK4ECSlOGMISxuPtu2r2N_ZMHOpoxPctm3d0e84ap-poP7V6iZM0JQS2YCLdqBoePwvywxT89KFunuLNewijy5uwPPT6ii5ntxJg3cxP7Fpiml2wZT6oyNnKji0YwNRbymmnA9PIdwcj5O9wNdLsd97fuEPIoT4RSHSGU2whbJF1LN8cekE9cDHcCgOxwYFzhNTUf0u_qj9-w3Dm2vOSrMIiqIKn98pHFlHpXwFO2FPyYLhpmK5UzPH-5erCFR7kO6StGouIPK5XqTWLPongApDAMfcQVAlVhpDyTedPO3N4ApBHVZ7NNc9s84zPPvcXHCgRYaEz_Eo_MnqmUMVZCwYnuv_WPLpsROrhRNeHP9HUjJlQAw1DWVyyPv8eM_Bs1ilxlF5NFITGqm1GN4kU7HZBU6LiGFhd7Bd2wrAulNnur3anNctfy6ABrPT_Wl5eTAwNp1HLltYJPL5GlkMwVLjitQzAJeklQgOByxnWCc0x54Gd0B_8QAC-5feqrfDto3nDjySonl-d71hFtowBjWFHUGbKC_ybffzrsX48XfoXkqJEtewFyXbF7iSyevyxQjqIEoEjQDGyLtOmX_4I2x_kEGKhGobXYsJzWtQ_cbbx48ZLc02-Y3eSw8GYxxNsJ5Z4ioYz1yDeiXV4l5E7P0nyC-PHTKzB77lnOv6786hzQQ9RN8-4aV2NyOvyjw70kVIWU4kVEM7SGWSzJ4TGra-RavNRMJ0VUTALFRy0Z2aqHw4JjWp_BljHFJwricmKrh3Jkhljz0-zx1uU7Up0G90r2S7HLXmg1_s5beicnpIDQy1V144c67dDuHw9QVi5BIRViulPkNjHbT661mdKsPfyuMAyKfmTiq1pwq7J3is__fSUT5wRjb2w3fhZR5p2m-Nxtm8YoOGzrjBoAN5KqAgdTOB7Y3ZSAAFhv020D7RCe__b3K7j2xZq7NSSPh23dcu6EqiU8HYitMrYLcGU24voVeADbgFThF50WgE6RiAMEWYm6U1Ww==\",\"format\":\"openai-responses-v1\",\"id\":\"rs_023054743fab418f016a6ba98799c481a288f0542503ba7a9c\",\"index\":1}]}}],\"usage\":{\"prompt_tokens\":464,\"completion_tokens\":198,\"total_tokens\":662,\"cost\":0.00016520000000000003,\"is_byok\":false,\"prompt_tokens_details\":{\"cached_tokens\":0,\"cache_write_tokens\":0,\"audio_tokens\":0,\"video_tokens\":0},\"cost_details\":{\"upstream_inference_cost\":0.00016520000000000003,\"upstream_inference_prompt_cost\":0.0000464,\"upstream_inference_completions_cost\":0.00011880000000000001},\"completion_tokens_details\":{\"reasoning_tokens\":143,\"image_tokens\":0,\"audio_tokens\":0}}}",
+            "body": {
+              "id": "gen-1785440646-FVvSUsuD0CwtGAvpVuRF",
+              "object": "chat.completion",
+              "created": 1785440646,
+              "model": "openai/gpt-5.6-luna",
+              "provider": "OpenAI",
+              "system_fingerprint": null,
+              "service_tier": "default",
+              "choices": [
+                {
+                  "index": 0,
+                  "logprobs": null,
+                  "finish_reason": "stop",
+                  "native_finish_reason": "completed",
+                  "message": {
+                    "role": "assistant",
+                    "content": "{\"guesses\":[\"youtube\",\"play\",\"video\",\"button\",\"streaming\",\"channel\",\"media\",\"television\",\"broadcast\",\"upload\",\"subscribe\",\"screen\",\"player\",\"internet\",\"music\",\"movie\",\"clip\",\"entertainment\",\"application\",\"logo\"]}",
+                    "refusal": null,
+                    "reasoning": "**Generating guesses for YouTube**\n\nI think I need to create a JSON output with exactly 20 one-word guesses related to YouTube. It seems like the likely target words could include terms like \"youtube,\" \"play,\" and \"video.\" I should avoid repeats and maintain a confident order. So, I'm forming a list: youtube, play, video, button, streaming, channel, media, television, broadcast, upload, subscribe, screen, player, internet, music, movie, clip, entertainment, application, and logo. Logo counts as one word, but is \"playbutton\" typically used that way? I need to finalize exactly 20.",
+                    "reasoning_details": [
+                      {
+                        "type": "reasoning.summary",
+                        "summary": "**Generating guesses for YouTube**\n\nI think I need to create a JSON output with exactly 20 one-word guesses related to YouTube. It seems like the likely target words could include terms like \"youtube,\" \"play,\" and \"video.\" I should avoid repeats and maintain a confident order. So, I'm forming a list: youtube, play, video, button, streaming, channel, media, television, broadcast, upload, subscribe, screen, player, internet, music, movie, clip, entertainment, application, and logo. Logo counts as one word, but is \"playbutton\" typically used that way? I need to finalize exactly 20.",
+                        "format": "openai-responses-v1",
+                        "index": 0
+                      },
+                      {
+                        "type": "reasoning.encrypted",
+                        "data": "gAAAAABqa6mKM72bv0E5bmhTe9CFOXTVeIY-8azdp9uS8rKhxhfWxyHUc7dbAFLFq_0tQbE0gq5wFm1dzxr6MWbKjjKW1v9MVmhPQB79OsskPWUMdSRAOzv3mgNab-5NmzNF1WuNWvRZEZCmSQZuCnNrxq9PXEKA84TrWub-tFi1rmxl98KpW6x5VOSEiomvdp8xIfD0Q6ExGTT0WyuN0OFB1rwxa0UlUlH92Wzn5r3GnbgDY2brqxaGh6oq87LsLHp3ZY9SWjqUxVq1weien29VG59f_boEpB3eihMYTWr92fk481eKJYU9ziAjZzwfK-BpmMo7VfEJOnqL8Ocytw1sH1WOnhrw2jWyTR6UE8BT4BsSn09Pgg39dSr9AUKbek3efW7A_GRBeHTq1Oh7kiUghTCK2d0IBVka_SoDvCGerf9g-OQnPywWQde4AKtX3CHxk9ObqG0cjSiQjKVQWPGzLZ1h8E_nLD4vyD8YLTkYz8p27zAKUZdEKg_Lrf1pCOkDbAN4SuBN7ZOFyIZTASI78ClFWRPF9pMmJkkhM_Ppe9hdweEfFUsVeSGZn8SR1kuEt_anM9BgUKJfV8LoyQhJEUE1FBfz578pkA8kqWHF-3_Bi4SSfBgthi7Vd1vyr4KCBQkwCosUIAj9XFmK0n-NTpISg_fo8T9eIZuKOu4_s_vrCbAifHRhao1T142T699X7HNVEg7LyxcOOrq9ejTt-CTv0A8Sx5D0BH8hqLSvWBK4ECSlOGMISxuPtu2r2N_ZMHOpoxPctm3d0e84ap-poP7V6iZM0JQS2YCLdqBoePwvywxT89KFunuLNewijy5uwPPT6ii5ntxJg3cxP7Fpiml2wZT6oyNnKji0YwNRbymmnA9PIdwcj5O9wNdLsd97fuEPIoT4RSHSGU2whbJF1LN8cekE9cDHcCgOxwYFzhNTUf0u_qj9-w3Dm2vOSrMIiqIKn98pHFlHpXwFO2FPyYLhpmK5UzPH-5erCFR7kO6StGouIPK5XqTWLPongApDAMfcQVAlVhpDyTedPO3N4ApBHVZ7NNc9s84zPPvcXHCgRYaEz_Eo_MnqmUMVZCwYnuv_WPLpsROrhRNeHP9HUjJlQAw1DWVyyPv8eM_Bs1ilxlF5NFITGqm1GN4kU7HZBU6LiGFhd7Bd2wrAulNnur3anNctfy6ABrPT_Wl5eTAwNp1HLltYJPL5GlkMwVLjitQzAJeklQgOByxnWCc0x54Gd0B_8QAC-5feqrfDto3nDjySonl-d71hFtowBjWFHUGbKC_ybffzrsX48XfoXkqJEtewFyXbF7iSyevyxQjqIEoEjQDGyLtOmX_4I2x_kEGKhGobXYsJzWtQ_cbbx48ZLc02-Y3eSw8GYxxNsJ5Z4ioYz1yDeiXV4l5E7P0nyC-PHTKzB77lnOv6786hzQQ9RN8-4aV2NyOvyjw70kVIWU4kVEM7SGWSzJ4TGra-RavNRMJ0VUTALFRy0Z2aqHw4JjWp_BljHFJwricmKrh3Jkhljz0-zx1uU7Up0G90r2S7HLXmg1_s5beicnpIDQy1V144c67dDuHw9QVi5BIRViulPkNjHbT661mdKsPfyuMAyKfmTiq1pwq7J3is__fSUT5wRjb2w3fhZR5p2m-Nxtm8YoOGzrjBoAN5KqAgdTOB7Y3ZSAAFhv020D7RCe__b3K7j2xZq7NSSPh23dcu6EqiU8HYitMrYLcGU24voVeADbgFThF50WgE6RiAMEWYm6U1Ww==",
+                        "format": "openai-responses-v1",
+                        "id": "rs_023054743fab418f016a6ba98799c481a288f0542503ba7a9c",
+                        "index": 1
+                      }
+                    ]
+                  }
+                }
+              ],
+              "usage": {
+                "prompt_tokens": 464,
+                "completion_tokens": 198,
+                "total_tokens": 662,
+                "cost": 0.00016520000000000003,
+                "is_byok": false,
+                "prompt_tokens_details": {
+                  "cached_tokens": 0,
+                  "cache_write_tokens": 0,
+                  "audio_tokens": 0,
+                  "video_tokens": 0
+                },
+                "cost_details": {
+                  "upstream_inference_cost": 0.00016520000000000003,
+                  "upstream_inference_prompt_cost": 0.0000464,
+                  "upstream_inference_completions_cost": 0.00011880000000000001
+                },
+                "completion_tokens_details": {
+                  "reasoning_tokens": 143,
+                  "image_tokens": 0,
+                  "audio_tokens": 0
+                }
+              }
+            }
+          },
+          "costUsd": 0.000165,
+          "requestDurationMs": 3596,
+          "error": null
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+<defs>
+  <radialGradient id="bg"><stop offset="0" stop-color="#24134d"/><stop offset="1" stop-color="#050817"/></radialGradient>
+  <radialGradient id="halo"><stop offset="0" stop-color="#fffbd0"/><stop offset=".22" stop-color="#ffd34d"/><stop offset=".55" stop-color="#ff6b35" stop-opacity=".8"/><stop offset="1" stop-color="#a51d75" stop-opacity="0"/></radialGradient>
+  <radialGradient id="core"><stop offset="0" stop-color="#ffffff"/><stop offset=".3" stop-color="#fff6a0"/><stop offset=".68" stop-color="#ff9b26"/><stop offset="1" stop-color="#ef3f27"/></radialGradient>
+  <linearGradient id="ray" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fffbd0"/><stop offset=".45" stop-color="#ffad31"/><stop offset="1" stop-color="#e62c55" stop-opacity=".15"/></linearGradient>
+  <filter id="glow"><feGaussianBlur stdDeviation="12"/></filter>
+</defs>
+<rect width="512" height="512" fill="url(#bg)"/>
+<g fill="#d8e7ff" opacity=".8">
+  <circle cx="54" cy="83" r="2"/><circle cx="112" cy="406" r="2"/><circle cx="425" cy="74" r="2"/><circle cx="461" cy="391" r="2"/><circle cx="79" cy="255" r="1.5"/><circle cx="395" cy="265" r="1.5"/><circle cx="250" cy="42" r="1.5"/><circle cx="278" cy="470" r="2"/>
+</g>
+<circle cx="256" cy="256" r="174" fill="none" stroke="#ef4e78" stroke-width="3" opacity=".28"/>
+<circle cx="256" cy="256" r="137" fill="none" stroke="#ffb52e" stroke-width="5" opacity=".38"/>
+<circle cx="256" cy="256" r="158" fill="url(#halo)" opacity=".45" filter="url(#glow)"/>
+<g fill="url(#ray)" opacity=".95">
+  <path d="M245 229 L192 74 L238 193 L256 35 L268 196 L331 70 L284 224 L424 125 L301 241 L474 217 L309 261 L451 335 L294 278 L390 423 L275 298 L326 477 L254 307 L207 461 L235 296 L93 399 L217 274 L38 300 L211 251 L57 171 L219 232 L117 91 L234 216 Z"/>
+</g>
+<g fill="none" stroke-linecap="round">
+  <path d="M256 256 C174 194 133 202 91 160" stroke="#ffcf57" stroke-width="7" opacity=".7"/>
+  <path d="M256 256 C328 188 383 179 431 126" stroke="#ff6a54" stroke-width="6" opacity=".7"/>
+  <path d="M256 256 C324 316 371 340 425 391" stroke="#bd4bd2" stroke-width="7" opacity=".65"/>
+  <path d="M256 256 C190 322 153 353 92 386" stroke="#ff8840" stroke-width="6" opacity=".7"/>
+</g>
+<path d="M256 149 C278 179 307 178 321 207 C351 216 352 245 337 263 C349 292 321 309 296 309 C279 339 250 329 234 310 C202 315 191 286 202 265 C179 241 198 215 218 207 C222 177 240 174 256 149 Z" fill="url(#core)" stroke="#ffcf52" stroke-width="5"/>
+<circle cx="245" cy="235" r="25" fill="#fffde1" opacity=".9"/>
+<circle cx="274" cy="271" r="13" fill="#ffed82" opacity=".8"/>
+<g fill="#ffcf55">
+  <circle cx="145" cy="143" r="5"/><circle cx="367" cy="151" r="4"/><circle cx="379" cy="355" r="5"/><circle cx="139" cy="348" r="4"/><circle cx="82" cy="217" r="3"/><circle cx="431" cy="277" r="3"/>
+</g>
+</svg>

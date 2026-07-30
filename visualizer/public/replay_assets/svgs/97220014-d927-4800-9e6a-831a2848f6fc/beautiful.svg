@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f8d9ec"/><stop offset="1" stop-color="#b9d9f5"/></linearGradient>
+  <linearGradient id="hair" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#5b2d42"/><stop offset=".55" stop-color="#b86b76"/><stop offset="1" stop-color="#f0b26e"/></linearGradient>
+  <radialGradient id="skin"><stop stop-color="#ffe9dc"/><stop offset="1" stop-color="#e9a98f"/></radialGradient>
+  <linearGradient id="dress" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#704d9d"/><stop offset="1" stop-color="#d66f9c"/></linearGradient>
+  <filter id="shadow"><feGaussianBlur stdDeviation="7"/></filter>
+</defs>
+<rect width="512" height="512" fill="url(#bg)"/>
+<circle cx="256" cy="235" r="188" fill="#fff" opacity=".22"/>
+<ellipse cx="256" cy="477" rx="170" ry="20" fill="#63476f" opacity=".2" filter="url(#shadow)"/>
+<!-- flowing hair -->
+<path d="M139 244C106 145 147 61 252 56c105-5 160 77 125 187l-22 105H151z" fill="url(#hair)"/>
+<path d="M158 177C174 101 242 82 302 106c54 22 65 81 47 132-12-62-40-86-86-91-46-5-76 20-105 53z" fill="#633047" opacity=".65"/>
+<path d="M143 221c-24 62-10 143 29 183l27-13-11-164zM354 202c28 74 14 150-28 199l-26-21 13-166z" fill="#713b55"/>
+<!-- neck and shoulders -->
+<path d="M218 329v54l-91 36c-25 10-39 32-44 61h346c-6-29-21-50-47-61l-88-36v-55z" fill="url(#skin)"/>
+<path d="M122 512c4-53 37-80 94-101l40 36 40-36c56 20 88 47 94 101z" fill="url(#dress)"/>
+<path d="M208 373c18 28 78 28 96 0l-48 74z" fill="#fff" opacity=".68"/>
+<!-- face -->
+<path d="M171 173c0-61 38-96 86-96s86 35 86 96v83c0 61-39 104-86 104s-86-43-86-104z" fill="url(#skin)"/>
+<!-- hair framing -->
+<path d="M166 181c-25-74 12-134 88-139 83-5 120 57 93 137-18-42-35-75-85-83-48-8-77 21-96 85z" fill="url(#hair)"/>
+<path d="M168 181c-11 45-7 86 13 116l18-24-3-86zM344 177c11 43 6 86-14 118l-18-23 3-91z" fill="#6b3049"/>
+<!-- eyes -->
+<path d="M200 224q25-20 49 0-25 28-49 0zM263 224q25-20 49 0-25 28-49 0z" fill="#fff"/>
+<ellipse cx="225" cy="224" rx="8" ry="11" fill="#51334d"/><ellipse cx="287" cy="224" rx="8" ry="11" fill="#51334d"/>
+<circle cx="228" cy="220" r="3" fill="#fff"/><circle cx="290" cy="220" r="3" fill="#fff"/>
+<path d="M198 199q27-19 52 0M263 199q26-19 51 0" fill="none" stroke="#633047" stroke-width="8" stroke-linecap="round"/>
+<!-- nose and smile -->
+<path d="M257 226q-8 34-2 42 7 6 17 0" fill="none" stroke="#c77f78" stroke-width="5" stroke-linecap="round"/>
+<path d="M226 286q31 25 62 0-31 43-62 0z" fill="#b94f70"/>
+<path d="M237 292q20 7 40 0" stroke="#fff" stroke-width="5" stroke-linecap="round"/>
+<ellipse cx="193" cy="267" rx="23" ry="12" fill="#ed8f9d" opacity=".35"/><ellipse cx="320" cy="267" rx="23" ry="12" fill="#ed8f9d" opacity=".35"/>
+<!-- floral crown -->
+<path d="M181 126q75-64 151 2" fill="none" stroke="#5e9b68" stroke-width="7"/>
+<g fill="#fff">
+ <circle cx="193" cy="113" r="12"/><circle cx="183" cy="121" r="12"/><circle cx="203" cy="121" r="12"/>
+ <circle cx="256" cy="91" r="13"/><circle cx="245" cy="101" r="12"/><circle cx="267" cy="101" r="12"/>
+ <circle cx="322" cy="117" r="12"/><circle cx="312" cy="126" r="12"/><circle cx="332" cy="126" r="12"/>
+</g>
+<g fill="#f4bd55"><circle cx="193" cy="120" r="6"/><circle cx="256" cy="99" r="6"/><circle cx="322" cy="124" r="6"/></g>
+<!-- beauty sparkles -->
+<g fill="#fff4a8">
+ <path d="M91 137l6 18 18 6-18 6-6 18-6-18-18-6 18-6z"/>
+ <path d="M410 183l5 15 15 5-15 5-5 15-5-15-15-5 15-5z"/>
+ <path d="M395  eighty" opacity="0"/>
+ <path d="M393 82l4 12 12 4-12 4-4 12-4-12-12-4 12-4z"/>
+</g>
+<!-- foreground flowers -->
+<g stroke="#4f8e62" stroke-width="6" fill="none"><path d="M72 471q20-72 55-104M438 472q-18-68-52-102"/></g>
+<g fill="#e97eaa"><circle cx="65" cy="445" r="17"/><circle cx="48" cy="454" r="17"/><circle cx="78" cy="462" r="17"/><circle cx="91" cy="445" r="17"/></g>
+<circle cx="68" cy="451" r="9" fill="#f7cf67"/>
+<g fill="#f4a7c4"><circle cx="445" cy="447" r="17"/><circle cx="428" cy="457" r="17"/><circle cx="458" cy="464" r="17"/><circle cx="471" cy="446" r="17"/></g>
+<circle cx="447" cy="453" r="9" fill="#f7cf67"/>
+</svg>

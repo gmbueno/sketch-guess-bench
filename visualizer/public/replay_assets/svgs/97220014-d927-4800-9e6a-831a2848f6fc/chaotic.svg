@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+<rect width="512" height="512" fill="#f7f2e8"/>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M35 91 C122 15 174 142 252 70 S386 35 471 105 S399 190 315 151 S155 212 55 167" stroke="#e63946" stroke-width="12"/>
+  <path d="M54 391 C99 299 161 421 214 337 S300 247 349 333 S420 458 473 354" stroke="#2463eb" stroke-width="11"/>
+  <path d="M89 42 L142 112 L87 157 L172 181 L132 259 L224 228 L264 310 L302 219 L388 256 L365 169 L453 149 L382 104 L423 43" stroke="#111827" stroke-width="8"/>
+  <path d="M34 274 L109 239 L124 302 L184 278 L197 344 L254 318 L275 392 L331 349 L371 414 L409 345 L477 383" stroke="#f59e0b" stroke-width="13"/>
+  <path d="M255 28 C203 81 315 101 254 152 C195 202 307 222 256 271 C201 324 331 344 267 402 C227 438 286 469 255 494" stroke="#8b5cf6" stroke-width="9"/>
+</g>
+<g>
+  <circle cx="77" cy="221" r="25" fill="#10b981" stroke="#111827" stroke-width="7"/>
+  <circle cx="424" cy="224" r="31" fill="#f97316" stroke="#111827" stroke-width="7"/>
+  <circle cx="181" cy="77" r="17" fill="#facc15" stroke="#111827" stroke-width="6"/>
+  <circle cx="333" cy="452" r="22" fill="#ec4899" stroke="#111827" stroke-width="7"/>
+  <path d="M43 454 l35-37 12 31 40-11-9 39 32 18-45 8-17 32-17-34-38-2 27-25z" fill="#22c55e" stroke="#111827" stroke-width="6"/>
+  <path d="M407 28 l20 29 35-3-18 29 17 31-35-7-23 28-5-36-32-15 33-14z" fill="#06b6d4" stroke="#111827" stroke-width="6"/>
+  <path d="M217 407 l25-18 26 19-8 31-34 7-18-22z" fill="#ef4444" stroke="#111827" stroke-width="6"/>
+</g>
+<g fill="#111827">
+  <circle cx="48" cy=" forty" r="6"/><circle cx="473" cy="286" r="7"/><circle cx="147" cy="465" r="6"/><circle cx="368" cy=" seventy" r="5"/><circle cx="291" cy="178" r="6"/>
+</g>
+<g fill="none" stroke="#111827" stroke-width="6" stroke-linecap="round">
+ <path d="M18 198 l25 12 -22 18"/><path d="M470 180 l-25 13 20 19"/><path d="M167 27 l13 23 -28 1"/><path d="M467 467 l-28-4 13-24"/>
+</g>
+</svg>

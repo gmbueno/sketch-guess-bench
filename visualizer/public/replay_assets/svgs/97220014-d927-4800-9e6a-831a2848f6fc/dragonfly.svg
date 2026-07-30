@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <rect width="512" height="512" fill="#f7fbff"/>
+  <g stroke="#263746" stroke-width="5" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M238 154 C185 123 112 91 48 108 C107 137 172 171 238 191 Z" fill="#9edcf0" fill-opacity=".75"/>
+    <path d="M274 154 C327 123 400 91 464 108 C405 137 340 171 274 191 Z" fill="#9edcf0" fill-opacity=".75"/>
+    <path d="M238 184 C181 184 113 202 59 255 C129 250 191 235 246 211 Z" fill="#79c9e5" fill-opacity=".7"/>
+    <path d="M274 184 C331 184 399 202 453 255 C383 250 321 235 266 211 Z" fill="#79c9e5" fill-opacity=".7"/>
+    <path d="M256 132 L256 394" fill="none" stroke="#1d2a35" stroke-width="10"/>
+    <ellipse cx="256" cy="137" rx="30" ry="27" fill="#3e596b"/>
+    <circle cx="239" cy="126" r="13" fill="#17232c"/>
+    <circle cx="273" cy="126" r="13" fill="#17232c"/>
+    <path d="M238 158 Q256 181 274 158" fill="#4c7184"/>
+    <ellipse cx="256" cy="185" rx="27" ry="34" fill="#355365"/>
+    <path d="M239 207 Q256 217 273 207 L276 239 Q256 250 236 239 Z" fill="#54768a"/>
+    <path d="M238 239 Q256 249 274 239 L274 270 Q256 280 238 270 Z" fill="#355365"/>
+    <path d="M238 270 Q256 280 274 270 L273 301 Q256 311 239 301 Z" fill="#54768a"/>
+    <path d="M239 301 Q256 311 273 301 L271 332 Q256 342 241 332 Z" fill="#355365"/>
+    <path d="M241 332 Q256 342 271 332 L268 365 Q256 376 244 365 Z" fill="#54768a"/>
+    <path d="M244 365 L256 397 L268 365" fill="#263f50"/>
+    <g fill="none" stroke-width="4">
+      <path d="M237 190 Q205 195 180 216"/>
+      <path d="M275 190 Q307 195 332 216"/>
+      <path d="M237 215 Q202 231 177 255"/>
+      <path d="M275 215 Q310 231 335 255"/>
+      <path d="M239 244 Q211 266 190 292"/>
+      <path d="M273 244 Q301 266 322 292"/>
+    </g>
+    <g stroke="#6a8796" stroke-width="2" fill="none">
+      <path d="M238 154 L85 117 M238 174 L116 132 M274 154 L427 117 M274 174 L396 132"/>
+      <path d="M236 195 L83 245 M276 195 L429 245"/>
+    </g>
+  </g>
+</svg>

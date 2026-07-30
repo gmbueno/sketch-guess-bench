@@ -1,0 +1,425 @@
+{
+  "runId": "30086959-338c-409a-b085-660d6d0e94e2",
+  "targetWord": "youtube",
+  "modelKey": "gpt56luna",
+  "modelLabel": "GPT-5.6 Luna",
+  "modelId": "openai/gpt-5.6-luna",
+  "effort": "high",
+  "latestExecutionId": "70899d71-d439-48b0-a535-1760d78337a4",
+  "executions": [
+    {
+      "executionId": "70899d71-d439-48b0-a535-1760d78337a4",
+      "startedAt": "2026-07-30T19:29:01.511Z",
+      "completedAt": "2026-07-30T19:29:12.308Z",
+      "status": "completed",
+      "failureMessage": null,
+      "game": {
+        "targetWord": "youtube",
+        "solved": true,
+        "guessesUsed": 1,
+        "penalizedGuesses": 1,
+        "totalCostUsd": 0.000246,
+        "totalRequestMs": 9452,
+        "pricedRequests": 2,
+        "totalRequests": 2,
+        "missingPriceRequests": 0,
+        "turns": [
+          {
+            "turnNumber": 1,
+            "role": "draw",
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"512\" height=\"512\" viewBox=\"0 0 512 512\"><rect width=\"512\" height=\"512\" fill=\"#ffffff\"/><rect x=\"76\" y=\"146\" width=\"360\" height=\"220\" rx=\"48\" fill=\"#ff0000\"/><polygon points=\"218,190 218,322 338,256\" fill=\"#ffffff\"/></svg>",
+            "jpgDataUrl": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/4gHYSUNDX1BST0ZJTEUAAQEAAAHIAAAAAAQwAABtbnRyUkdCIFhZWiAH4AABAAEAAAAAAABhY3NwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAQAA9tYAAQAAAADTLQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAlkZXNjAAAA8AAAACRyWFlaAAABFAAAABRnWFlaAAABKAAAABRiWFlaAAABPAAAABR3dHB0AAABUAAAABRyVFJDAAABZAAAAChnVFJDAAABZAAAAChiVFJDAAABZAAAAChjcHJ0AAABjAAAADxtbHVjAAAAAAAAAAEAAAAMZW5VUwAAAAgAAAAcAHMAUgBHAEJYWVogAAAAAAAAb6IAADj1AAADkFhZWiAAAAAAAABimQAAt4UAABjaWFlaIAAAAAAAACSgAAAPhAAAts9YWVogAAAAAAAA9tYAAQAAAADTLXBhcmEAAAAAAAQAAAACZmYAAPKnAAANWQAAE9AAAApbAAAAAAAAAABtbHVjAAAAAAAAAAEAAAAMZW5VUwAAACAAAAAcAEcAbwBvAGcAbABlACAASQBuAGMALgAgADIAMAAxADb/2wBDAAUDBAQEAwUEBAQFBQUGBwwIBwcHBw8LCwkMEQ8SEhEPERETFhwXExQaFRERGCEYGh0dHx8fExciJCIeJBweHx7/2wBDAQUFBQcGBw4ICA4eFBEUHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh7/wAARCAIAAgADASIAAhEBAxEB/8QAHAABAQEAAgMBAAAAAAAAAAAAAAcIBQYBBAkD/8QAQRABAAEDAQMHCgQDBwUBAAAAAAECAwQFBgcRCBchQVak0xITMUZRYXGBhMMUN2K0MkKhIiRykZKxsxUjUoLwM//EABwBAQACAgMBAAAAAAAAAAAAAAAFBgcIAgMEAf/EADsRAQABAgICDgkDBQEAAAAAAAABAgMEBRGBBgcUFjFRU1RhcZGSsdESISI0NkGCssEjUqETMjVz8EL/2gAMAwEAAhEDEQA/ANlgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAnu+Derou7/AA/MVRTn6zdp42MKivh5MdVdyf5af6z1dcx13btFqma650Q9mAwGIzC/Th8NRNVc/KP+9UdMu8arqWn6Tg3M7U83HwsW3HGu9fuRRRHzlGds+UdszplyvH2c0/I1u7TPDz1VXmLPymYmqr/THxZy25202i201Oc7XtQrv8JnzVin+zZsxPVRT6I+PpnrmXXlbxOd3Kp0WY0Rx/NmnJNq/CWaYuZjV6dX7Y9VMa+Gf46lk1jlG7eZdVUYNjSdOo/l83jzcqj4zXVMT/lDhLm/TelVVxjaWmiPZTgY/D+ttNhG1Y7E1Tpmue1d7OxXJbVPo04WjXTE+OlR+fPen2o7hjeGc+e9PtR3DG8NOBx3ZiOUntl3b3Mn5pb7lPko/PnvT7UdwxvDOfPen2o7hjeGnAbsxHKT2yb3Mn5pb7lPko/PnvT7UdwxvDOfPen2o7hjeGnAbsxHKT2yb3Mn5pb7lPko/PnvT7UdwxvDOfPen2o7hjeGnAbsxHKT2yb3Mn5pb7lPko/PnvT7UdwxvDOfPen2o7hjeGnAbsxHKT2yb3Mn5pb7lPko/PnvT7UdwxvDOfPen2o7hjeGnAbsxHKT2yb3Mn5pb7lPko/PnvT7UdwxvDOfPen2o7hjeGnAbsxHKT2yb3Mn5pb7lPko/PnvT7UdwxvDOfPen2o7hjeGnAbsxHKT2yb3Mn5pb7lPko/PnvT7UdwxvDOfPen2o7hjeGnAbsxHKT2yb3Mn5pb7lPko/PnvT7UdwxvDOfPen2o7hjeGnAbsxHKT2yb3Mn5pb7lPko/PnvT7UdwxvDOfPen2o7hjeGnAbsxHKT2yb3Mn5pb7lPko/PnvT7UdwxvDOfPen2o7hjeGnAbsxHKT2yb3Mn5pb7lPko/PnvT7UdwxvDOfPen2o7hjeGnAbsxHKT2yb3Mn5pb7lPko/PnvT7UdwxvDOfPen2o7hjeGnAbsxHKT2yb3Mn5pb7lPko/PnvT7UdwxvDOfPen2o7hjeGnAbsxHKT2yb3Mn5pb7lPko/PnvT7UdwxvDOfPen2o7hjeGnAbsxHKT2yb3Mn5pb7lPkpNvfpvSpq4ztLTXHsqwMfh/S25vR+Ubt5iVUxnWNJ1Gj+bzlibdU/CaKoiP8pRscqcdiaeCue103tiuS3Y9GrC0aqYjw0NXbGco7ZnU7lGPtHp+Rol2qeEXqavP2fnMRFVP+mfis2lajp+rYNvO0zNx83FuRxovWLkV0T84fOt2HYbbTaLYvVIz9B1CuxxmPO2Kv7Vm9EdVdPon4+mOqYSWGzu5TOi9GmOP5qRne1fhL1M3Muq9Cr9szppnXwx/Lfonu5/erou8DD8zTFOBrNqnjfwq6+PlR/525/mp/rHX1TNCWS1dou0xXROmGFsfgMRl9+rD4miaa4+U/wDeuOmAB2PGAAAAAAAAAAAAAAAAA8V1U0UzXXVFNNMcZmZ4REA6Jvs3g427/ZWcuiLd7VcuZtYFir0TVw6a6v008YmfbMxHXxYn1fUc7V9TyNT1LJuZOZk3JuXrtc8Zqqn/AO9HU7Xvq2yu7bbe5upU3aqsCzVOPgU9UWaZnhVw9tU8ap+PDqdKUzMsbOJu6In2Y4PNsxsJ2NUZLgYqrj9auNNU8XFTq+fHOoARq5gAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPa0fUs7SNUx9T0zJuYuZjVxcs3bc8Jpqj/70dbbO5TeFjbwNlYy6ot2dUxZi3n2KfRTVPorp/TVwnh7JiY6uLDjuu5TbK7sVt9g6lVdmnAvVRj59PVNmqemrh7aZ4VR8OHWkstxs4a7ETPszw+ambNtjVGdYGaqI/WojTTPHx06/lxTrbpHimqmqmKqZiqmY4xMT0TDyubWcAAAAAAAAAAAAAAAAdA5Qmv17Pbp9YyLNfkZGVRGHZnjwnjcnyauHvijy5+Tv6A8tDMro2Z2f0+J/sXsy5emOPpmiiIj/AJJeTH3Jt4auqOLx9SxbE8HTjc5w9mrg9LTPVT7X4ZfAUVtSAAAAAAAAAAAAAAA5DL0TV8XRsPWcjT8i3p2b5X4fKmj/ALdyaappmIq9HGJpnonp6PY+xEzwOFVyiiYiqdGn1R0zw6I7HHgPjmAAAAAAAAAAAAAAAAAAAAAAAA2/yfNfr2h3T6PkXq/LyMWicO9PHjPG3Pk08ffNHkT83f0C5F+ZVXsztBgTM+TZzLd6I9k10cJ/44X1esBcm5hqKp4vD1NVtlmCpwWc4izTwelpjqq9r8gD1q6AAAAAAAAAAAAAAM48tiZ4bJRx6P759ho5nDlseqP1v2Edm3ulerxhc9r74iw/1/ZUzgApbZgAAAAAAAAAAAAAAbQ5OuHiahuF0PDzsWzlY12nJpuWr1EV0Vx+Ju9ExPRLF7a/Jm/JHZ/6n9zdTWRxpxFXVPjDGm2nVNOUWpidE/1KftrdI3l8nXTs7zuobFZNOn5E8apwb9UzZqn9FXTNHwnjHwhnTafZzXNmdSq07XtMyMDJj0U3aeiuPbTVHRVHviZh9CXGbS6Bou0mmV6brum4+fi1dPkXaePkz7aZ9NM++JiUli8ntXfat+zP8KRsf2yMdgNFrG/q2+P/ANRr+ev19L56DQO8vk6ZuJ53UNiMmc2zHGqcDIqiLtPuor6Iq+E8J98yg2o4ObpubdwtQxL+JlWp8m5ZvUTRXTPviemFbxGFu4edFyNHgzVk+f4DOLf9TCXInjjgqjrjh18HFL1wHnTAAAAAAAAAAAAAAAAAAAADSHInmeG1scej+5/faOZw5E/rd9F99o9dMp90o1+MtZ9sH4ixH0fZSAJFTAAAAAAAAAAAAAABnDlseqP1v2Gj2cOWx6o/W/YR2be6V6vGFz2vviLD/X9lTOACltmAAAAAAAAAAAAAABtfkzfkjs/9T+5usUNr8mb8kdn/AKn9zdTWRe8VdX5hjPbV/wAPb/2R9tajgLWwAOt7cbD7MbZ4cY+v6XayK6Y4W79P9i9b/wANcdPD3ej3OyDjXRTXHo1Rph3YfE3sNci7ZqmmqOCYnRLJW8rk/bQ6F53O2Yrr1zT6eNXmYpiMq3H+GOiv/wBen9KMXbdyzdqtXaKrdyiZpqpqjhNMx6YmOp9HHSd426/ZPbi1Vc1PB/D6hw4UZ2NwovR7PKn0Vx7qon3cEFi8kpq9qxOjoZW2P7Z921os5nT6Ufvjh1xwTq0T0SwuKZvL3LbW7HedzLNn/rGlUcZ/FYtE+VRT7blvpmn4xxj3pmr12zcs1ejXGiWYsvzLC5jZi9hbkV09H5jhieifWAOp7QAAAAAAAAAAAAAAAGj+RP63fRffaPZw5E/rd9F99o9dMp90o1+MtZ9sH4ixH0fZSAJFTAAAAAAAAAAAAAABnDlseqP1v2Gj2cOWx6o/W/YR2be6V6vGFz2vviLD/X9lTOACltmAAAAAAAAAAAAAABtfkzfkjs/9T+5usUNr8mb8kdn/AKn9zdTWRe8VdX5hjPbV/wAPb/2R9tajgLWwAAAAAJdvL3I7J7XedzMO3GiarVxn8RjUR5u5P67fRE/GOE+2ZVEdV6zbvU+jcjTD3ZfmeLy29F7C3Joq6Pn1xwTHRLCe8PdntZsPeqq1bAm7g+VwozsfjXYq9nGfTTPuqiPm6a+jd+1av2a7N+3RdtV0zTXRXTE01RPpiYn0wim8vk96DrXnc/ZS7RomdPGqceYmcW5Pwjpt/LjH6VexeSVU+1YnT0fNmPY/tn2b2izmdPoT+6ODXHDGrTHUyeOe2z2P2j2P1D8FtBpl7EqmZ83cmPKtXY9tFcdE/wC8dfBwKCqpqon0ao0SyrYv2sRbi7aqiqmeCYnTE6wBxdoAAAAAAAAAAADR/In9bvovvtHs4cif1u+i++0eumU+6Ua/GWs+2D8RYj6PspAEipgAAAAAAAAAAAAAAzhy2PVH637DR7OHLY9UfrfsI7NvdK9XjC57X3xFh/r+ypnABS2zAAAAAAAAAAAAAAA2vyZvyR2f+p/c3WKG1+TN+SOz/wBT+5uprIveKur8wxntq/4e3/sj7a1HAWtgAAAAAAAAB6msaXp2safc0/VcHHzcS7HCuzftxXTPynr97P8AvL5OVuvzuobC5Xm6umqdOyq+ifdbuT6PhV/qaLHmxGEtYiNFyNfzTeTbIcwya56eEuaI+cT66Z64/PD0vnfrujaroWo3NO1nT8jBy7f8Vq9RNM/GPbHvjol6L6C7W7L6BtXps6fr+mWM6z0+TNccK7c+2mqOmmfhLOG8vk76vpfnc/Y6/Vq2JHGqcO7MRkUR+meiK/6T7pVvF5Pds+1b9qP5Zq2P7Y+AzDRaxf6Vzp/tnqn5a+2UJH65eNkYmTcxcuxdx79qqablq7RNNVEx1TE9MS/JDsixMTGmAAfQAAAAAAAGj+RP63fRffaPZw5E/rd9F99o9dMp90o1+MtZ9sH4ixH0fZSAJFTAAAAAAAAAAAAAABnDlseqP1v2Gj2cOWx6o/W/YR2be6V6vGFz2vviLD/X9lTOACltmAAAAAAAAAAAAAABtfkzfkjs/wDU/ubrFDa/Jm/JHZ/6n9zdTWRe8VdX5hjPbV/w9v8A2R9tajgLWwAAAAAAAAAD1NY1TTtH0+5qGq52PhYlqONd6/ciimPnPX7mf95fKNt0ed0/YXF85V00zqOVR0R77dufT8av9LzYjF2sPGm5Or5pvJtj2YZzc9DCW9MfOZ9VMdc/jh6Fy2t2o0DZTTZ1DX9TsYNnp8mK5413J9lNMdNU/CGcN5fKI1fVPO4Gx1irScSeNM5l2InIrj9MdMUf1n3wi+u6zquu6jc1HWdQyM7LufxXb1c1T8I9ke6OiHoq3i84u3vZt+zH8s1bH9rjAZfou4v9W50/2x1R89fZD9cvJyMvJuZWXfu5F+7VNVy7drmqquZ65memZfkCHZFiIiNEAA+gAAAAAAANH8if1u+i++0ezhyJ/W76L77R66ZT7pRr8Zaz7YPxFiPo+ykASKmAAAAAAAAAAAAAADOHLY9UfrfsNHs4ctj1R+t+wjs290r1eMLntffEWH+v7KmcAFLbMAAAAAAAAAAAAAADa/Jm/JHZ/wCp/c3WKG1+TN+SOz/1P7m6msi94q6vzDGe2r/h7f8Asj7a1HAWtgAAAAABLt5e+7ZPZHzuHh3I1vVaeMfh8auPN25/Xc6Yj4Rxn2xDqvXrdmn0rk6Ie7L8sxeZXos4W3NdXR8uueCI6ZU6/dtWLNd6/cotWqKZqrrrqiKaYj0zMz6IRTeXyhNB0XzuBspao1vOjjTORMzGLbn4x03Plwj9SA7w95m1m3F6qnVs+bWD5XGjBx+NFin2cY9NU++qZ+TpqvYvO6qvZsRo6fmzHsf2sLNnRezOr05/bHBrnhnVojrc9tnthtHthqH43aDU72XVEz5u3M+TatR7KKI6I/3nr4uBBBVVVVz6VU6ZZVsWLWHtxatUxTTHBERoiNQA4u0AAAAAAAAAAABo/kT+t30X32j2cORP63fRffaPXTKfdKNfjLWfbB+IsR9H2UgCRUwAAAAAAAAAAAAAAZw5bHqj9b9ho9nDlseqP1v2Edm3ulerxhc9r74iw/1/ZUzgApbZgAAAAAAAAAAAAAAbX5M35I7P/U/ubrFDa/Jm/JHZ/wCp/c3U1kXvFXV+YYz21f8AD2/9kfbWo4C1sAAOt7cbcbMbGYcZGv6pax66o427FP8AbvXP8NEdPD3+j3uNddNEelVOiHdh8NexNyLVmmaqp4IiNMuyOk7xt6Gyew9qq3qed+I1DhxowcbhXen2eVHooj31THu4oBvK5QO0Ou+dwdmKK9D0+rjT56KonKuR/ijoo/8AXp/UjF25cvXart2uq5crmaqqqp4zVM+mZnrQWLzumn2bEaellbY/tYXbui9mdXox+yOHXPBGrTPTClby99O1u2PncOze/wCj6VXxj8Li1z5VdPsuXOiavhHCPcmYK9dvXL1XpVzplmLL8twuXWYs4W3FFPR+Z4Znpn1gDqe0AAAAAAAAAAAAAAABo/kT+t30X32j2cORP63fRffaPXTKfdKNfjLWfbB+IsR9H2UgCRUwAAAAAAAAAAAAAAZw5bHqj9b9ho9nDlsRPDZKer++fYR2be6V6vGFz2vviLD/AF/ZUzgApbZgAAAAAAAAAAAAAAbX5M35I7P/AFP7m6xQ2hydczE0/cLoeZnZVnFxrVOTVcu3q4oooj8Td6ZmeiE1kc6MRV1T4wxptp0zVlFqIjTP9Sn7a1OcZtLr+i7N6ZXqWu6lj4GLT0eXdq4eVPspj01T7oiZRTeXyitOwfO6fsVjU6hkRxpnOv0zFmmf0U9E1/GeEfGGdNp9o9c2m1KrUde1PIz8mfRVdq6KI9lNMdFMe6IiEli84tWvZt+1P8KRsf2t8dj9F3G/pW+L/wBTq+Wv19C2by+UXm5fndP2IxpwrM8aZz8imJu1e+ijpin4zxn3RKDajnZupZt3N1DLv5eVdnyrl69XNddU++Z6ZeuK3iMVdxE6bk6fBmrJ8gwGT2/6eEtxHHPDVPXPDq4OKAB50wAAAAAAAAAAAAAAAAAAAA0fyJ/W76L77R7OPInieG1s8Oj+5/faOXTKfdKNfjLWfbB+IsR9H2UgCRUwAAAAAAAAAAAAAAQDlo4VdzZzZ7UYj+xYy7tmZ99yiJj/AI5X9PuUNs/XtFun1exYo8vIxKYzbMe+3PGrh75o8uPm8ePtzcw1dMcXh61i2JY2nBZ1hr1U6I9LRPVV7P5YiAUZtSAAAAAAAAAAAAAAOQy9b1fK0bD0bI1DIuadheV+HxZr/wC3bmqqapmKfRxmap6Z6en2OPH2JmOBwqt0VzE1Rp0euOieDTHaAPjmAAAAAAAAAAAAAAAAAAAAAAAA1ByLsKu3s3tDqMxPkX8y1ZiffbomZ/5IX5P+T1oFzZ7dPo+Pfo8jIyqJzLscOE8bk+VTx98UeRHyUBesBbm3hqKZ4vH1tVtluNpxudYi9Twelojqp9n8AD1q6AAAAAAAAAAAAAAPFdNNdM0V0xVTVHCYmOMTDyAwxvs2Mu7E7e5unUWpp0+/VORgVdU2qp/h4+2meNPy49bpDc2+bd/ibwNlasGZos6ljcbmBkVR/BX10z+mrhET8p6mJNZ03O0fVcnS9Sxq8bMxrk271quOmmqP949/XCmZlgpw13TH9s8Hk2X2E7JqM6wMUXJ/WojRVHHxVa/nxTqeoAjV0AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAHd9yexl3bbb3C06u1VVp9iqMjPq6otUz/AA8fbVPCn58ep1PRtNztY1XG0vTcavJzMm5Fuzaojpqqn/aPf1Q23uZ2AxN3+ylODE0XtSyeF3PyKY/jr6qY/TTxmI+c9aSy3BTibumf7Y4fJS9m2yajJcDNFuf1q40UxxcdWr5cc63d6KaaKYoopimmmOEREcIiHkFza0AAAAAAAAAAAAAAAAAACdb491OkbwMP8RTVTga3Zo4WMymnjFcdVFyP5qff6Y6uuJoo67tqi9RNFcaYezAZhicvv04jDVzTXHz/AO4Y6Hz/ANtdj9odjtTnA1/TrmNXMz5u76bV6I66KvRMf1jriHAvonq+madq+DXg6rg42bi3P4rV+3FdM/KUd2t5OGyepXLl/QtQzdFu1zxi10X7FPwpqmKo/wBXyVvE5JcpnTZnTHF82asl20cJepijMaJoq/dHrpnVwx/PWycLLrPJy26w66p0/I0rUrf8vkX5t1z8YriIj/OXB3Nxe9KmrhGzVNce2nPx+H9biNqwOJpnRNE9i7WdlWS3qfSpxVGuqI/idEpsKPzGb0+y/f8AG8Q5jN6fZfv+N4jjuPEcnPZLu3x5Pzu336fNOBR+Yzen2X7/AI3iHMZvT7L9/wAbxDceI5OeyTfHk/O7ffp804FH5jN6fZfv+N4hzGb0+y/f8bxDceI5OeyTfHk/O7ffp804FH5jN6fZfv8AjeIcxm9Psv3/ABvENx4jk57JN8eT87t9+nzTgUfmM3p9l+/43iHMZvT7L9/xvENx4jk57JN8eT87t9+nzTgUfmM3p9l+/wCN4hzGb0+y/f8AG8Q3HiOTnsk3x5Pzu336fNOBR+Yzen2X7/jeIcxm9Psv3/G8Q3HiOTnsk3x5Pzu336fNOBR+Yzen2X7/AI3iHMZvT7L9/wAbxDceI5OeyTfHk/O7ffp804FH5jN6fZfv+N4hzGb0+y/f8bxDceI5OeyTfHk/O7ffp804FH5jN6fZfv8AjeIcxm9Psv3/ABvENx4jk57JN8eT87t9+nzTgUfmM3p9l+/43iHMZvT7L9/xvENx4jk57JN8eT87t9+nzTgUfmM3p9l+/wCN4hzGb0+y/f8AG8Q3HiOTnsk3x5Pzu336fNOBR+Yzen2X7/jeIcxm9Psv3/G8Q3HiOTnsk3x5Pzu336fNOBR+Yzen2X7/AI3iHMZvT7L9/wAbxDceI5OeyTfHk/O7ffp804FH5jN6fZfv+N4hzGb0+y/f8bxDceI5OeyTfHk/O7ffp804FH5jN6fZfv8AjeIcxm9Psv3/ABvENx4jk57JN8eT87t9+nzTgUm3uL3pVVcJ2apoj21Z+Pw/pcc5o3Jy26zK6Z1DI0rTbf8AN5d+blcfCKImJ/zhypwOJqnRFE9jpvbKsls0+lViqNVUT/EaUac/sTsftDtjqkafoGnXMmqJjzt2Y4WrMT111eiI/rPVEtJ7JcnHZPTblu/rufm61dpnjNv/APCxPxppmap/1fJYdI0zTtIwaMHSsHGwcW3/AA2rFuKKY+UdfvSWGyS5VOm9OiOL5qRnW2jhLNM0ZdRNdX7pjRTGrhn+Ot0Xc5up0fd/hzkTVTn61ep4X8yqjhFEf+FuP5afbPpnr6oiigslq1RZoiiiNEMLY/MMTmF+rEYmuaq5+c/96o6IAHY8YAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAD//Z"
+          },
+          {
+            "turnNumber": 1,
+            "role": "guess",
+            "text": "youtube",
+            "correct": true
+          },
+          {
+            "turnNumber": 2,
+            "role": "guess",
+            "text": "play",
+            "correct": false
+          },
+          {
+            "turnNumber": 3,
+            "role": "guess",
+            "text": "video",
+            "correct": false
+          },
+          {
+            "turnNumber": 4,
+            "role": "guess",
+            "text": "streaming",
+            "correct": false
+          },
+          {
+            "turnNumber": 5,
+            "role": "guess",
+            "text": "button",
+            "correct": false
+          },
+          {
+            "turnNumber": 6,
+            "role": "guess",
+            "text": "media",
+            "correct": false
+          },
+          {
+            "turnNumber": 7,
+            "role": "guess",
+            "text": "subscribe",
+            "correct": false
+          },
+          {
+            "turnNumber": 8,
+            "role": "guess",
+            "text": "television",
+            "correct": false
+          },
+          {
+            "turnNumber": 9,
+            "role": "guess",
+            "text": "channel",
+            "correct": false
+          },
+          {
+            "turnNumber": 10,
+            "role": "guess",
+            "text": "movie",
+            "correct": false
+          },
+          {
+            "turnNumber": 11,
+            "role": "guess",
+            "text": "recording",
+            "correct": false
+          },
+          {
+            "turnNumber": 12,
+            "role": "guess",
+            "text": "broadcast",
+            "correct": false
+          },
+          {
+            "turnNumber": 13,
+            "role": "guess",
+            "text": "screen",
+            "correct": false
+          },
+          {
+            "turnNumber": 14,
+            "role": "guess",
+            "text": "watch",
+            "correct": false
+          },
+          {
+            "turnNumber": 15,
+            "role": "guess",
+            "text": "content",
+            "correct": false
+          },
+          {
+            "turnNumber": 16,
+            "role": "guess",
+            "text": "music",
+            "correct": false
+          },
+          {
+            "turnNumber": 17,
+            "role": "guess",
+            "text": "clip",
+            "correct": false
+          },
+          {
+            "turnNumber": 18,
+            "role": "guess",
+            "text": "online",
+            "correct": false
+          },
+          {
+            "turnNumber": 19,
+            "role": "guess",
+            "text": "player",
+            "correct": false
+          },
+          {
+            "turnNumber": 20,
+            "role": "guess",
+            "text": "logo",
+            "correct": false
+          }
+        ],
+        "traceRef": {
+          "runId": "30086959-338c-409a-b085-660d6d0e94e2",
+          "targetWord": "youtube",
+          "executionId": "70899d71-d439-48b0-a535-1760d78337a4",
+          "file": "openrouter_traces/30086959-338c-409a-b085-660d6d0e94e2/youtube.json"
+        }
+      },
+      "requestStats": {
+        "totalRequests": 2,
+        "pricedRequests": 2,
+        "missingPriceRequests": 0,
+        "totalCostUsd": 0.000246,
+        "totalRequestMs": 9452
+      },
+      "requests": [
+        {
+          "requestId": "915d7b7a-c200-47d8-bcd9-5972073c902d",
+          "attempt": 1,
+          "requestStartedAt": "2026-07-30T19:29:01.511Z",
+          "responseCompletedAt": "2026-07-30T19:29:05.530Z",
+          "traceMeta": {
+            "phase": "draw",
+            "targetWord": "youtube",
+            "generationAttempt": 1
+          },
+          "request": {
+            "model": "openai/gpt-5.6-luna",
+            "messages": [
+              {
+                "role": "system",
+                "content": "You are a drawing agent in a one-word guessing game.\nReturn JSON only, with a single field: svg.\n\nRules:\n1) Draw the target word using only SVG graphics.\n2) Output one complete <svg>...</svg> string.\n3) Do not include text labels, letters, or numbers in the drawing.\n4) Keep the SVG simple and valid. No scripts, no foreignObject.\n5) Use a 512x512 canvas.\n\nOutput schema:\n{ \"svg\": \"string\" }"
+              },
+              {
+                "role": "user",
+                "content": "{\"targetWord\":\"youtube\",\"language\":\"EN-US\",\"canvas\":{\"width\":512,\"height\":512}}"
+              }
+            ],
+            "temperature": 0.3,
+            "provider": {
+              "order": [
+                "openai"
+              ],
+              "allow_fallbacks": false
+            },
+            "reasoning": {
+              "effort": "high",
+              "exclude": false
+            }
+          },
+          "response": {
+            "status": 200,
+            "ok": true,
+            "openrouterRequestId": "gen-1785439746-GTsrtPhiFAyvj06lrFaD",
+            "headers": {
+              "access-control-allow-origin": "*",
+              "access-control-expose-headers": "X-Generation-Id,X-Provider-Name,cf-ray",
+              "cf-ray": "a236c5305fe01acc-GRU",
+              "connection": "keep-alive",
+              "content-encoding": "gzip",
+              "content-type": "application/json",
+              "date": "Thu, 30 Jul 2026 19:29:06 GMT",
+              "permissions-policy": "payment=(self \"https://checkout.stripe.com\" \"https://connect-js.stripe.com\" \"https://js.stripe.com\" \"https://*.js.stripe.com\" \"https://hooks.stripe.com\")",
+              "referrer-policy": "no-referrer, strict-origin-when-cross-origin",
+              "server": "cloudflare",
+              "transfer-encoding": "chunked",
+              "x-content-type-options": "nosniff",
+              "x-generation-id": "gen-1785439746-GTsrtPhiFAyvj06lrFaD",
+              "set-cookie": "__cf_bm=nL_l3pkbo2TzSS0y.RW9ai7iAW2mPpm6kmnKZOOtw08-1785439746.614196-1.0.1.1-r.DdqHgD4_bEJ_erqa8e_1KPxi9a10lht0FaNVtodmSWKk2vbFfI74jLuKdwf6DWjaqXf0ja7wIFJWB3nZrP4n6dmPS6y5TTv6WIfZySmH9DfXDXIksY3o0dYd..8UkK; HttpOnly; SameSite=None; Secure; Path=/; Domain=openrouter.ai; Expires=Thu, 30 Jul 2026 19:59:06 GMT"
+            },
+            "rawBody": "\n         \n\n         \n\n         \n\n         \n\n         \n\n         \n\n         \n\n         \n\n         \n{\"id\":\"gen-1785439746-GTsrtPhiFAyvj06lrFaD\",\"object\":\"chat.completion\",\"created\":1785439746,\"model\":\"openai/gpt-5.6-luna\",\"provider\":\"OpenAI\",\"system_fingerprint\":null,\"service_tier\":\"default\",\"choices\":[{\"index\":0,\"logprobs\":null,\"finish_reason\":\"stop\",\"native_finish_reason\":\"completed\",\"message\":{\"role\":\"assistant\",\"content\":\"{\\\"svg\\\":\\\"<svg xmlns=\\\\\\\"http://www.w3.org/2000/svg\\\\\\\" width=\\\\\\\"512\\\\\\\" height=\\\\\\\"512\\\\\\\" viewBox=\\\\\\\"0 0 512 512\\\\\\\"><rect width=\\\\\\\"512\\\\\\\" height=\\\\\\\"512\\\\\\\" fill=\\\\\\\"#ffffff\\\\\\\"/><rect x=\\\\\\\"76\\\\\\\" y=\\\\\\\"146\\\\\\\" width=\\\\\\\"360\\\\\\\" height=\\\\\\\"220\\\\\\\" rx=\\\\\\\"48\\\\\\\" fill=\\\\\\\"#ff0000\\\\\\\"/><polygon points=\\\\\\\"218,190 218,322 338,256\\\\\\\" fill=\\\\\\\"#ffffff\\\\\\\"/></svg>\\\"}\",\"refusal\":null,\"reasoning\":\"**Creating YouTube SVG**\\n\\nI need to create a recognizable YouTube logo in SVG format, using only JSON. It shouldn't have any text, letters, or numbers. The logo features a red rounded rectangle with a white play triangle. I want to ensure it's a simple design, targeting the essence of YouTube. I'll make sure the JSON is valid and properly escaped. The SVG will include the shapes on a 512 canvas, with a white background and a centered red rectangle, incorporating a subtle shadow for depth.\",\"reasoning_details\":[{\"type\":\"reasoning.summary\",\"summary\":\"**Creating YouTube SVG**\\n\\nI need to create a recognizable YouTube logo in SVG format, using only JSON. It shouldn't have any text, letters, or numbers. The logo features a red rounded rectangle with a white play triangle. I want to ensure it's a simple design, targeting the essence of YouTube. I'll make sure the JSON is valid and properly escaped. The SVG will include the shapes on a 512 canvas, with a white background and a centered red rectangle, incorporating a subtle shadow for depth.\",\"format\":\"openai-responses-v1\",\"index\":0},{\"type\":\"reasoning.encrypted\",\"data\":\"gAAAAABqa6YFUoe8nkgC54ZkoabtJTAKwHq7V67_SKlPvJ9JJmaEQoFaePOidWwdxw_E5LYy2IXue83TPach0fhj-shxuP5tKoq-acHlqkWEEZPmfyigLAvp7Yg0-chneeeIBxn6MgHwdIIE9LFXXnVE11shmOug63jPqFZ7zHBuOEy6GyWwMqubsSYVAYIAIAekIkd3Egulyf-jX9Ecw_uUAD7_8bGv_-a14DKOupHLK4noBFycEzwAbEtxve99pyPEoziUgg9ofzQuuzdQEzrWHWt8KWxQBpEXYuzqAYGzqMJCU4mDydhOR02XyKteMKR0rnDl0aWJpTN06GuYHRyTSw3CoovVe68UiqZyQyhk6s05hzDa06_jF8mUjJc-FrYtU2JBD671uWCd3hJzlkPUGUEsy2VqZYWr_owZupoyWrJIRr4q1ZdexLzTJGLwmHBycBebMmfZMf15ceV8UmLu5wk8RCTfv8ajQbWIhf1CpeWqixF1zmh3KCRqqmDEv1g347XW5WoPj-88qHdJtcnTCllP4hqrHxi9MGv0EwzGQo5MlpoIhrXksi5Z1MbhcVEByUrEfdmPs0TgVJrgS5_9LCbIABFIn6g4bC9te0oBB8ll_2HLuDJuseoXhVRRCBOT0jugK7LjU-wBOLQ79f_gynWNonltmIFIrejPo2wsvJwaKfU9sfrKAl4ox-avf9ZxedtSYY-qLUe1evJ26t_AVMg6WjS0pjM99x-sIKAhU8nbHgkXuH9qghpjUuNJVDkVbMCE_U6KlVh-zyJGWo7XMhHZve_xyna67qOgS8F3_SQovSopCsxo4Fu_seQ5HOu3jRwrm6JOPF5Ws3blBQbN8jOm_PqW-vj4leSAbyxn2yZoS951JvWxcL7zrWtX5bNBGhdkiRzldk_JaWuZzeqVDtN6mpWnFM5fY8e6xKREAV8CLFkhNdttBSmrz4X75yuaHpD1TFEHDfVCw3Sx9se9Kzz0I95_8blcgZseH_eb8DCOM-MK9y1wQ1BzadUPG2gtQ8VmediJLTm4Od_-Lmu3DSJuTyk0G9bd1SMkNCrneVW8oioudbknSmlbjMDspZ5DBlHexPx-eMypx3_K5oB7EuaIuU2r1YqDDB8WYbIBBNEMXTaxhRCR6vFC8Mx4jD4Zyguwb9u0tdq4vER_JFWIZtQBDTX0Tw3b2a-U08OZw9OlD96VItknGz2LP7khcgcWHYvXgYA0vNV5uh61ji1yoeons6M_KkbdiMLHrw0t4WQNt6h9dEqrsmcnU5B7SAHjK-OTakFEodRwEBZVnDU0z-3kWZgsoDbR7uxP-OcEvYIREpn5XuJ5iL5CqjwTU0u1cm7NZtjoBqi1dHTNkEs_sJq3M8QcBKsAthhJ48wzpSejKnMA8vCL9dVPxUvkHjFwgm4cZ-N0jkxthv3v9CsUxYQGCCYJQ0FmOE8I7rSnOkqVelf6ylJ71LO_tLwZhTuH44FiNgOk20JbEWLbgQOVTBMbcOrE3wLM6nK4YDZIrBYlRuHSllU8MjguLj1Qi3nZZy10biqI\",\"format\":\"openai-responses-v1\",\"id\":\"rs_0e1246ee52e46053016a6ba6031e108191ad46ebe14a1f6f3f\",\"index\":1}]}}],\"usage\":{\"prompt_tokens\":133,\"completion_tokens\":201,\"total_tokens\":334,\"cost\":0.00013390000000000003,\"is_byok\":false,\"prompt_tokens_details\":{\"cached_tokens\":0,\"cache_write_tokens\":0,\"audio_tokens\":0,\"video_tokens\":0},\"cost_details\":{\"upstream_inference_cost\":0.00013390000000000003,\"upstream_inference_prompt_cost\":0.0000133,\"upstream_inference_completions_cost\":0.00012060000000000002},\"completion_tokens_details\":{\"reasoning_tokens\":93,\"image_tokens\":0,\"audio_tokens\":0}}}",
+            "body": {
+              "id": "gen-1785439746-GTsrtPhiFAyvj06lrFaD",
+              "object": "chat.completion",
+              "created": 1785439746,
+              "model": "openai/gpt-5.6-luna",
+              "provider": "OpenAI",
+              "system_fingerprint": null,
+              "service_tier": "default",
+              "choices": [
+                {
+                  "index": 0,
+                  "logprobs": null,
+                  "finish_reason": "stop",
+                  "native_finish_reason": "completed",
+                  "message": {
+                    "role": "assistant",
+                    "content": "{\"svg\":\"<svg xmlns=\\\"http://www.w3.org/2000/svg\\\" width=\\\"512\\\" height=\\\"512\\\" viewBox=\\\"0 0 512 512\\\"><rect width=\\\"512\\\" height=\\\"512\\\" fill=\\\"#ffffff\\\"/><rect x=\\\"76\\\" y=\\\"146\\\" width=\\\"360\\\" height=\\\"220\\\" rx=\\\"48\\\" fill=\\\"#ff0000\\\"/><polygon points=\\\"218,190 218,322 338,256\\\" fill=\\\"#ffffff\\\"/></svg>\"}",
+                    "refusal": null,
+                    "reasoning": "**Creating YouTube SVG**\n\nI need to create a recognizable YouTube logo in SVG format, using only JSON. It shouldn't have any text, letters, or numbers. The logo features a red rounded rectangle with a white play triangle. I want to ensure it's a simple design, targeting the essence of YouTube. I'll make sure the JSON is valid and properly escaped. The SVG will include the shapes on a 512 canvas, with a white background and a centered red rectangle, incorporating a subtle shadow for depth.",
+                    "reasoning_details": [
+                      {
+                        "type": "reasoning.summary",
+                        "summary": "**Creating YouTube SVG**\n\nI need to create a recognizable YouTube logo in SVG format, using only JSON. It shouldn't have any text, letters, or numbers. The logo features a red rounded rectangle with a white play triangle. I want to ensure it's a simple design, targeting the essence of YouTube. I'll make sure the JSON is valid and properly escaped. The SVG will include the shapes on a 512 canvas, with a white background and a centered red rectangle, incorporating a subtle shadow for depth.",
+                        "format": "openai-responses-v1",
+                        "index": 0
+                      },
+                      {
+                        "type": "reasoning.encrypted",
+                        "data": "gAAAAABqa6YFUoe8nkgC54ZkoabtJTAKwHq7V67_SKlPvJ9JJmaEQoFaePOidWwdxw_E5LYy2IXue83TPach0fhj-shxuP5tKoq-acHlqkWEEZPmfyigLAvp7Yg0-chneeeIBxn6MgHwdIIE9LFXXnVE11shmOug63jPqFZ7zHBuOEy6GyWwMqubsSYVAYIAIAekIkd3Egulyf-jX9Ecw_uUAD7_8bGv_-a14DKOupHLK4noBFycEzwAbEtxve99pyPEoziUgg9ofzQuuzdQEzrWHWt8KWxQBpEXYuzqAYGzqMJCU4mDydhOR02XyKteMKR0rnDl0aWJpTN06GuYHRyTSw3CoovVe68UiqZyQyhk6s05hzDa06_jF8mUjJc-FrYtU2JBD671uWCd3hJzlkPUGUEsy2VqZYWr_owZupoyWrJIRr4q1ZdexLzTJGLwmHBycBebMmfZMf15ceV8UmLu5wk8RCTfv8ajQbWIhf1CpeWqixF1zmh3KCRqqmDEv1g347XW5WoPj-88qHdJtcnTCllP4hqrHxi9MGv0EwzGQo5MlpoIhrXksi5Z1MbhcVEByUrEfdmPs0TgVJrgS5_9LCbIABFIn6g4bC9te0oBB8ll_2HLuDJuseoXhVRRCBOT0jugK7LjU-wBOLQ79f_gynWNonltmIFIrejPo2wsvJwaKfU9sfrKAl4ox-avf9ZxedtSYY-qLUe1evJ26t_AVMg6WjS0pjM99x-sIKAhU8nbHgkXuH9qghpjUuNJVDkVbMCE_U6KlVh-zyJGWo7XMhHZve_xyna67qOgS8F3_SQovSopCsxo4Fu_seQ5HOu3jRwrm6JOPF5Ws3blBQbN8jOm_PqW-vj4leSAbyxn2yZoS951JvWxcL7zrWtX5bNBGhdkiRzldk_JaWuZzeqVDtN6mpWnFM5fY8e6xKREAV8CLFkhNdttBSmrz4X75yuaHpD1TFEHDfVCw3Sx9se9Kzz0I95_8blcgZseH_eb8DCOM-MK9y1wQ1BzadUPG2gtQ8VmediJLTm4Od_-Lmu3DSJuTyk0G9bd1SMkNCrneVW8oioudbknSmlbjMDspZ5DBlHexPx-eMypx3_K5oB7EuaIuU2r1YqDDB8WYbIBBNEMXTaxhRCR6vFC8Mx4jD4Zyguwb9u0tdq4vER_JFWIZtQBDTX0Tw3b2a-U08OZw9OlD96VItknGz2LP7khcgcWHYvXgYA0vNV5uh61ji1yoeons6M_KkbdiMLHrw0t4WQNt6h9dEqrsmcnU5B7SAHjK-OTakFEodRwEBZVnDU0z-3kWZgsoDbR7uxP-OcEvYIREpn5XuJ5iL5CqjwTU0u1cm7NZtjoBqi1dHTNkEs_sJq3M8QcBKsAthhJ48wzpSejKnMA8vCL9dVPxUvkHjFwgm4cZ-N0jkxthv3v9CsUxYQGCCYJQ0FmOE8I7rSnOkqVelf6ylJ71LO_tLwZhTuH44FiNgOk20JbEWLbgQOVTBMbcOrE3wLM6nK4YDZIrBYlRuHSllU8MjguLj1Qi3nZZy10biqI",
+                        "format": "openai-responses-v1",
+                        "id": "rs_0e1246ee52e46053016a6ba6031e108191ad46ebe14a1f6f3f",
+                        "index": 1
+                      }
+                    ]
+                  }
+                }
+              ],
+              "usage": {
+                "prompt_tokens": 133,
+                "completion_tokens": 201,
+                "total_tokens": 334,
+                "cost": 0.00013390000000000003,
+                "is_byok": false,
+                "prompt_tokens_details": {
+                  "cached_tokens": 0,
+                  "cache_write_tokens": 0,
+                  "audio_tokens": 0,
+                  "video_tokens": 0
+                },
+                "cost_details": {
+                  "upstream_inference_cost": 0.00013390000000000003,
+                  "upstream_inference_prompt_cost": 0.0000133,
+                  "upstream_inference_completions_cost": 0.00012060000000000002
+                },
+                "completion_tokens_details": {
+                  "reasoning_tokens": 93,
+                  "image_tokens": 0,
+                  "audio_tokens": 0
+                }
+              }
+            }
+          },
+          "costUsd": 0.000134,
+          "requestDurationMs": 4019,
+          "error": null
+        },
+        {
+          "requestId": "a12f0885-325e-4ee5-90b8-e94b21a19ea4",
+          "attempt": 1,
+          "requestStartedAt": "2026-07-30T19:29:06.874Z",
+          "responseCompletedAt": "2026-07-30T19:29:12.307Z",
+          "traceMeta": {
+            "phase": "guess",
+            "targetWord": "youtube",
+            "generationAttempt": 1
+          },
+          "request": {
+            "model": "openai/gpt-5.6-luna",
+            "messages": [
+              {
+                "role": "system",
+                "content": "You are the guesser in a visual one-word guessing game.\nReturn JSON only, with a single field: guesses.\n\nRules:\n1) You receive one JPEG image of a drawing.\n2) Return exactly 20 one-word guesses in order of confidence (best guess first).\n3) The order is important and will be scored by first correct position.\n4) Do not repeat guesses.\n5) Each guess must be EN-US one word, no spaces.\n6) Avoid punctuation and numbers.\n\nOutput schema:\n{ \"guesses\": [\"string\", \"... exactly 20 items ...\"] }"
+              },
+              {
+                "role": "user",
+                "content": [
+                  {
+                    "type": "text",
+                    "text": "{\"language\":\"EN-US\",\"maxHints\":20,\"note\":\"Return 20 ordered guesses. Position 1 is the highest-confidence guess.\"}"
+                  },
+                  {
+                    "type": "image_url",
+                    "image_url": {
+                      "url": "data:image/jpeg;base64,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"
+                    }
+                  }
+                ]
+              }
+            ],
+            "temperature": 0.3,
+            "provider": {
+              "order": [
+                "openai"
+              ],
+              "allow_fallbacks": false
+            },
+            "reasoning": {
+              "effort": "high",
+              "exclude": false
+            }
+          },
+          "response": {
+            "status": 200,
+            "ok": true,
+            "openrouterRequestId": "gen-1785439751-AownZevBeoUHYHPJEN0R",
+            "headers": {
+              "access-control-allow-origin": "*",
+              "access-control-expose-headers": "X-Generation-Id,X-Provider-Name,cf-ray",
+              "cf-ray": "a236c551d882287d-GRU",
+              "connection": "keep-alive",
+              "content-encoding": "gzip",
+              "content-type": "application/json",
+              "date": "Thu, 30 Jul 2026 19:29:12 GMT",
+              "permissions-policy": "payment=(self \"https://checkout.stripe.com\" \"https://connect-js.stripe.com\" \"https://js.stripe.com\" \"https://*.js.stripe.com\" \"https://hooks.stripe.com\")",
+              "referrer-policy": "no-referrer, strict-origin-when-cross-origin",
+              "server": "cloudflare",
+              "transfer-encoding": "chunked",
+              "x-content-type-options": "nosniff",
+              "x-generation-id": "gen-1785439751-AownZevBeoUHYHPJEN0R",
+              "set-cookie": "__cf_bm=EtEKT0JZpZaoeB_XiyiySXqCq7tSf_mwB9v6LGaZ9HI-1785439751.9722555-1.0.1.1-_QpqIIqSy.0_w4pApU_e4XGsk_ktCLGaRvIEGZGMaEiPsZO6kSaOzOHzC00CI5uRkfCyMS7xs5O3SEESj6e.0VWkPuKUb1KkIDxlAyly72jW63OU0d6jGpgcEozioYWt; HttpOnly; SameSite=None; Secure; Path=/; Domain=openrouter.ai; Expires=Thu, 30 Jul 2026 19:59:12 GMT"
+            },
+            "rawBody": "\n         \n\n         \n\n         \n\n         \n\n         \n\n         \n\n         \n\n         \n\n         \n\n         \n\n         \n\n         \n{\"id\":\"gen-1785439751-AownZevBeoUHYHPJEN0R\",\"object\":\"chat.completion\",\"created\":1785439751,\"model\":\"openai/gpt-5.6-luna\",\"provider\":\"OpenAI\",\"system_fingerprint\":null,\"service_tier\":\"default\",\"choices\":[{\"index\":0,\"logprobs\":null,\"finish_reason\":\"stop\",\"native_finish_reason\":\"completed\",\"message\":{\"role\":\"assistant\",\"content\":\"{\\\"guesses\\\":[\\\"youtube\\\",\\\"play\\\",\\\"video\\\",\\\"streaming\\\",\\\"button\\\",\\\"media\\\",\\\"subscribe\\\",\\\"television\\\",\\\"channel\\\",\\\"movie\\\",\\\"recording\\\",\\\"broadcast\\\",\\\"screen\\\",\\\"watch\\\",\\\"content\\\",\\\"music\\\",\\\"clip\\\",\\\"online\\\",\\\"player\\\",\\\"logo\\\"]}\",\"refusal\":null,\"reasoning\":\"**Generating word guesses**\\n\\nI need to output a JSON with exactly 20 unique one-word guesses related to the YouTube logo. Words could include things like \\\"play,\\\" \\\"video,\\\" \\\"subscribe,\\\" \\\"media,\\\" \\\"streaming,\\\" and \\\"button.\\\" I want to make sure there are no punctuation marks and that everything is in American English. I'll carefully choose words that are relevant to YouTube, ensuring they all connect to the platform and its functionalities. This will give me the perfect output!\",\"reasoning_details\":[{\"type\":\"reasoning.summary\",\"summary\":\"**Generating word guesses**\\n\\nI need to output a JSON with exactly 20 unique one-word guesses related to the YouTube logo. Words could include things like \\\"play,\\\" \\\"video,\\\" \\\"subscribe,\\\" \\\"media,\\\" \\\"streaming,\\\" and \\\"button.\\\" I want to make sure there are no punctuation marks and that everything is in American English. I'll carefully choose words that are relevant to YouTube, ensuring they all connect to the platform and its functionalities. This will give me the perfect output!\",\"format\":\"openai-responses-v1\",\"index\":0},{\"type\":\"reasoning.encrypted\",\"data\":\"gAAAAABqa6YMpcDyfFyoGia3itl7fXnIA5I9A5PdpLuN5-P3iwseWRw5A02Cex_Sao5F36BdkKkCVfJXqS8Fb2dWssU9w257LjxNWORr1huVPAmBx3lQf0dCXyWuc0sTOLmz-TK6uVDnrmNMCd3iZHfXTQ1eWhg_m5AULgfBLmEbwrUphGCr0JLOV9jUw0iiMVg0v_FKy16qbi_UrjMfMs6GGB8CGfJxz4pPALHdLHp0EuzolXHn2VIZIBaS-qPyPzT6xVOW3m2aXsHlUbon45Lqd1gL2kQi0_xQr-vgsZmphcJxQLsAaN595L-dvcylQdfrAgFGWWBjWfIPocYopnaehmDar6pXcEXmE78WeYmQbZDy3awMMJzN2AjyHmVXIhQygRYEF36hieVUEAp2VHKIPBFTwsOgOnQJBgOTVtpPNrvmqZEjEGGmyOKedCtYFfzEPwjXRK7HsvTNWUhQU9Szk1IjPIRKqrp216rudiTXBCwl4FJ5aXjYhkCDpTG_8Ejv65e5GcxlQt2GmNSGiGdiHFReoHuM1bQ0x5YRC9iMi4G4RVFS-sMDmak4qg5gDMOLdmlo6JN7zxGWl9Q72Nq7agGi0up3D3Tjxx1LJsSqMWqID79SKctfKl3yLChOw4fb7-hserD6KPbDUZBLCUr-DEo-lkOGBnAFYOPEL9gTfuRU91Ekh90-gPmA94hhzEMOnyTzJtfFMRrwbRXxensf6wI_Mwkf5o5HulbVfl9Yax-ZsJmO-tQdHEuR-njfs1wswWphBRigg2vtZDWszBf4iMRigBIyiGCFuSc9yig4JOqC44Fmccur5SZgW64Nrszy97i8V3Qg5knc2gVhQYJctsgE5StTIVsrCDX-bxWBxnaZr5P8-8-B6jKinbFPeeVo5cMqQQnDRtF7a9m3jpI5jRNrijuQyQQA5bnxDu7hkGIfcJxcN0FIalUPYpM5PuDLlSNtKuC_0NffEoxK_HO39h8M9NmLZB0eU95IxLxComlOLaFnaj9fTIXY_B5XboZ3g1g2fH_0o-iljC1I-5oF7pFbShGgipHOQz_ZxTr28M4SfgFIHVOjoO5Fu-VedkN-PLZz9OPKcRwUscMIGYCk5R3-CaYJ1cLMS6O5v6saqPRLvMTmA8qXXs7JHtPjW9SPZBUQbkuN0tC3brUGlxbAhSOYargaSixuSDcUNQAKLZMb5ec34plgOK_pQQrGZ3Mlwtm2T-MGtU3bAlTjXrq1X3U_TxLzDw==\",\"format\":\"openai-responses-v1\",\"id\":\"rs_0aa6a4bf0dcbf7e6016a6ba608b0e081a28c658707ae895d34\",\"index\":1}]}}],\"usage\":{\"prompt_tokens\":464,\"completion_tokens\":109,\"total_tokens\":573,\"cost\":0.00011180000000000001,\"is_byok\":false,\"prompt_tokens_details\":{\"cached_tokens\":0,\"cache_write_tokens\":0,\"audio_tokens\":0,\"video_tokens\":0},\"cost_details\":{\"upstream_inference_cost\":0.00011180000000000001,\"upstream_inference_prompt_cost\":0.0000464,\"upstream_inference_completions_cost\":0.00006540000000000002},\"completion_tokens_details\":{\"reasoning_tokens\":55,\"image_tokens\":0,\"audio_tokens\":0}}}",
+            "body": {
+              "id": "gen-1785439751-AownZevBeoUHYHPJEN0R",
+              "object": "chat.completion",
+              "created": 1785439751,
+              "model": "openai/gpt-5.6-luna",
+              "provider": "OpenAI",
+              "system_fingerprint": null,
+              "service_tier": "default",
+              "choices": [
+                {
+                  "index": 0,
+                  "logprobs": null,
+                  "finish_reason": "stop",
+                  "native_finish_reason": "completed",
+                  "message": {
+                    "role": "assistant",
+                    "content": "{\"guesses\":[\"youtube\",\"play\",\"video\",\"streaming\",\"button\",\"media\",\"subscribe\",\"television\",\"channel\",\"movie\",\"recording\",\"broadcast\",\"screen\",\"watch\",\"content\",\"music\",\"clip\",\"online\",\"player\",\"logo\"]}",
+                    "refusal": null,
+                    "reasoning": "**Generating word guesses**\n\nI need to output a JSON with exactly 20 unique one-word guesses related to the YouTube logo. Words could include things like \"play,\" \"video,\" \"subscribe,\" \"media,\" \"streaming,\" and \"button.\" I want to make sure there are no punctuation marks and that everything is in American English. I'll carefully choose words that are relevant to YouTube, ensuring they all connect to the platform and its functionalities. This will give me the perfect output!",
+                    "reasoning_details": [
+                      {
+                        "type": "reasoning.summary",
+                        "summary": "**Generating word guesses**\n\nI need to output a JSON with exactly 20 unique one-word guesses related to the YouTube logo. Words could include things like \"play,\" \"video,\" \"subscribe,\" \"media,\" \"streaming,\" and \"button.\" I want to make sure there are no punctuation marks and that everything is in American English. I'll carefully choose words that are relevant to YouTube, ensuring they all connect to the platform and its functionalities. This will give me the perfect output!",
+                        "format": "openai-responses-v1",
+                        "index": 0
+                      },
+                      {
+                        "type": "reasoning.encrypted",
+                        "data": "gAAAAABqa6YMpcDyfFyoGia3itl7fXnIA5I9A5PdpLuN5-P3iwseWRw5A02Cex_Sao5F36BdkKkCVfJXqS8Fb2dWssU9w257LjxNWORr1huVPAmBx3lQf0dCXyWuc0sTOLmz-TK6uVDnrmNMCd3iZHfXTQ1eWhg_m5AULgfBLmEbwrUphGCr0JLOV9jUw0iiMVg0v_FKy16qbi_UrjMfMs6GGB8CGfJxz4pPALHdLHp0EuzolXHn2VIZIBaS-qPyPzT6xVOW3m2aXsHlUbon45Lqd1gL2kQi0_xQr-vgsZmphcJxQLsAaN595L-dvcylQdfrAgFGWWBjWfIPocYopnaehmDar6pXcEXmE78WeYmQbZDy3awMMJzN2AjyHmVXIhQygRYEF36hieVUEAp2VHKIPBFTwsOgOnQJBgOTVtpPNrvmqZEjEGGmyOKedCtYFfzEPwjXRK7HsvTNWUhQU9Szk1IjPIRKqrp216rudiTXBCwl4FJ5aXjYhkCDpTG_8Ejv65e5GcxlQt2GmNSGiGdiHFReoHuM1bQ0x5YRC9iMi4G4RVFS-sMDmak4qg5gDMOLdmlo6JN7zxGWl9Q72Nq7agGi0up3D3Tjxx1LJsSqMWqID79SKctfKl3yLChOw4fb7-hserD6KPbDUZBLCUr-DEo-lkOGBnAFYOPEL9gTfuRU91Ekh90-gPmA94hhzEMOnyTzJtfFMRrwbRXxensf6wI_Mwkf5o5HulbVfl9Yax-ZsJmO-tQdHEuR-njfs1wswWphBRigg2vtZDWszBf4iMRigBIyiGCFuSc9yig4JOqC44Fmccur5SZgW64Nrszy97i8V3Qg5knc2gVhQYJctsgE5StTIVsrCDX-bxWBxnaZr5P8-8-B6jKinbFPeeVo5cMqQQnDRtF7a9m3jpI5jRNrijuQyQQA5bnxDu7hkGIfcJxcN0FIalUPYpM5PuDLlSNtKuC_0NffEoxK_HO39h8M9NmLZB0eU95IxLxComlOLaFnaj9fTIXY_B5XboZ3g1g2fH_0o-iljC1I-5oF7pFbShGgipHOQz_ZxTr28M4SfgFIHVOjoO5Fu-VedkN-PLZz9OPKcRwUscMIGYCk5R3-CaYJ1cLMS6O5v6saqPRLvMTmA8qXXs7JHtPjW9SPZBUQbkuN0tC3brUGlxbAhSOYargaSixuSDcUNQAKLZMb5ec34plgOK_pQQrGZ3Mlwtm2T-MGtU3bAlTjXrq1X3U_TxLzDw==",
+                        "format": "openai-responses-v1",
+                        "id": "rs_0aa6a4bf0dcbf7e6016a6ba608b0e081a28c658707ae895d34",
+                        "index": 1
+                      }
+                    ]
+                  }
+                }
+              ],
+              "usage": {
+                "prompt_tokens": 464,
+                "completion_tokens": 109,
+                "total_tokens": 573,
+                "cost": 0.00011180000000000001,
+                "is_byok": false,
+                "prompt_tokens_details": {
+                  "cached_tokens": 0,
+                  "cache_write_tokens": 0,
+                  "audio_tokens": 0,
+                  "video_tokens": 0
+                },
+                "cost_details": {
+                  "upstream_inference_cost": 0.00011180000000000001,
+                  "upstream_inference_prompt_cost": 0.0000464,
+                  "upstream_inference_completions_cost": 0.00006540000000000002
+                },
+                "completion_tokens_details": {
+                  "reasoning_tokens": 55,
+                  "image_tokens": 0,
+                  "audio_tokens": 0
+                }
+              }
+            }
+          },
+          "costUsd": 0.000112,
+          "requestDurationMs": 5433,
+          "error": null
+        }
+      ]
+    }
+  ]
+}

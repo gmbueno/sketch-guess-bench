@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+<rect width="512" height="512" fill="#e8edf0"/>
+<ellipse cx="256" cy="464" rx="184" ry="18" fill="#c2c9cc"/>
+<!-- legs -->
+<path d="M205 326 C190 350 177 380 170 420 C167 440 180 451 204 447 L235 443 C245 441 248 429 241 418 L235 374 L256 349 Z" fill="#303437" stroke="#17191a" stroke-width="8"/>
+<path d="M307 326 C322 350 335 380 342 420 C345 440 332 451 308 447 L277 443 C267 441 264 429 271 418 L277 374 L256 349 Z" fill="#303437" stroke="#17191a" stroke-width="8"/>
+<!-- feet -->
+<path d="M170 419 C151 427 140 440 146 451 C153 462 193 462 215 452 L204 437 Z" fill="#26292a" stroke="#17191a" stroke-width="7"/>
+<path d="M342 419 C361 427 372 440 366 451 C359 462 319 462 297 452 L308 437 Z" fill="#26292a" stroke="#17191a" stroke-width="7"/>
+<!-- torso -->
+<path d="M190 177 C211 151 301 151 322 177 C344 205 347 267 327 329 C311 363 285 380 256 380 C227 380 201 363 185 329 C165 267 168 205 190 177 Z" fill="#363a3b" stroke="#17191a" stroke-width="9"/>
+<!-- chest -->
+<path d="M205 214 C223 193 243 190 256 204 C269 190 289 193 307 214 C301 249 283 270 256 276 C229 270 211 249 205 214 Z" fill="#555b5c"/>
+<path d="M256 205 L256 276" stroke="#292d2e" stroke-width="6" stroke-linecap="round"/>
+<!-- left arm -->
+<path d="M193 183 C169 177 149 190 137 217 C123 248 116 292 105 331 L82 386 C76 402 82 414 96 417 C112 420 123 407 128 394 L153 344 C170 313 190 277 207 241 Z" fill="#303437" stroke="#17191a" stroke-width="9"/>
+<!-- right arm -->
+<path d="M319 183 C343 177 363 190 375 217 C389 248 396 292 407 331 L430 386 C436 402 430 414 416 417 C400 420 389 407 384 394 L359 344 C342 313 322 277 305 241 Z" fill="#303437" stroke="#17191a" stroke-width="9"/>
+<!-- knuckles -->
+<path d="M79 385 C68 391 64 403 69 413 C75 425 90 430 103 425 L119 416 L108 397 Z" fill="#252829" stroke="#17191a" stroke-width="7"/>
+<path d="M433 385 C444 391 448 403 443 413 C437 425 422 430 409 425 L393 416 L404 397 Z" fill="#252829" stroke="#17191a" stroke-width="7"/>
+<!-- neck -->
+<path d="M222 157 L222 190 C232 204 280 204 290 190 L290 157 Z" fill="#292d2e" stroke="#17191a" stroke-width="8"/>
+<!-- ears -->
+<ellipse cx="190" cy="119" rx="25" ry="35" fill="#303437" stroke="#17191a" stroke-width="8"/>
+<ellipse cx="322" cy="119" rx="25" ry="35" fill="#303437" stroke="#17191a" stroke-width="8"/>
+<ellipse cx="190" cy="119" rx="11" ry="18" fill="#777d7d"/>
+<ellipse cx="322" cy="119" rx="11" ry="18" fill="#777d7d"/>
+<!-- head -->
+<path d="M205 83 C218 51 294 51 307 83 C321 117 311 169 285 188 C270 199 242 199 227 188 C201 169 191 117 205 83 Z" fill="#303437" stroke="#17191a" stroke-width="9"/>
+<!-- brow -->
+<path d="M211 105 C225 91 240 91 252 101" fill="none" stroke="#17191a" stroke-width="12" stroke-linecap="round"/>
+<path d="M260 101 C272 91 287 91 301 105" fill="none" stroke="#17191a" stroke-width="12" stroke-linecap="round"/>
+<!-- eyes -->
+<ellipse cx="235" cy="115" rx="8" ry="6" fill="#d9c68c"/>
+<ellipse cx="277" cy="115" rx="8" ry="6" fill="#d9c68c"/>
+<circle cx="235" cy="115" r="3" fill="#111"/>
+<circle cx="277" cy="115" r="3" fill="#111"/>
+<!-- muzzle -->
+<path d="M220 132 C225 116 287 116 292 132 L286 164 C276 181 236 181 226 164 Z" fill="#777d7d" stroke="#17191a" stroke-width="6"/>
+<ellipse cx="239" cy="139" rx="8" ry="6" fill="#17191a"/>
+<ellipse cx="273" cy="139" rx="8" ry="6" fill="#17191a"/>
+<path d="M239 160 C248 166 264 166 273 160" fill="none" stroke="#17191a" stroke-width="6" stroke-linecap="round"/>
+</svg>

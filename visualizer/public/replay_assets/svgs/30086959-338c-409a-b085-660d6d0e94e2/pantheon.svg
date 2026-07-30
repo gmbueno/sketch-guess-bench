@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <rect width="512" height="512" fill="#dceff5"/>
+  <rect y="425" width="512" height="87" fill="#c7b18c"/>
+  <path d="M106 300 C106 184 171 104 256 104 C341 104 406 184 406 300 L406 425 L106 425 Z" fill="#d4c19e" stroke="#6d5b45" stroke-width="5"/>
+  <path d="M256 105 C217 145 189 205 181 292" fill="none" stroke="#a99572" stroke-width="4"/>
+  <path d="M256 105 C295 145 323 205 331 292" fill="none" stroke="#a99572" stroke-width="4"/>
+  <path d="M256 105 L256 290" fill="none" stroke="#a99572" stroke-width="4"/>
+  <path d="M148 205 C177 152 210 123 256 105" fill="none" stroke="#b19c78" stroke-width="3"/>
+  <path d="M364 205 C335 152 302 123 256 105" fill="none" stroke="#b19c78" stroke-width="3"/>
+  <ellipse cx="256" cy="128" rx="24" ry="13" fill="#554b3f" stroke="#8f7d5c" stroke-width="7"/>
+  <path d="M112 294 H400 V425 H112 Z" fill="#cdb993" stroke="#6d5b45" stroke-width="5"/>
+  <path d="M112 330 H400 M112 369 H400 M112 407 H400" fill="none" stroke="#ad986f" stroke-width="3"/>
+  <path d="M75 236 L437 236 L256 148 Z" fill="#d9c6a2" stroke="#655442" stroke-width="6" stroke-linejoin="round"/>
+  <path d="M101 231 L411 231 L401 255 L111 255 Z" fill="#b99f75" stroke="#655442" stroke-width="5"/>
+  <path d="M201 421 V308 C201 282 311 282 311 308 V421 Z" fill="#4a4037" stroke="#665442" stroke-width="5"/>
+  <path d="M256 287 V421" stroke="#8d7657" stroke-width="4"/>
+  <path d="M216 421 V319 M296 421 V319" stroke="#302b27" stroke-width="3"/>
+  <g fill="#d8c4a0" stroke="#665442" stroke-width="4">
+    <path d="M111 253 H143 V270 H111 Z M115 270 H139 L136 419 H118 Z M111 419 H143 V432 H111 Z"/>
+    <path d="M161 253 H193 V270 H161 Z M165 270 H189 L186 419 H168 Z M161 419 H193 V432 H161 Z"/>
+    <path d="M211 253 H243 V270 H211 Z M215 270 H239 L236 419 H218 Z M211 419 H243 V432 H211 Z"/>
+    <path d="M269 253 H301 V270 H269 Z M273 270 H297 L294 419 H276 Z M269 419 H301 V432 H269 Z"/>
+    <path d="M319 253 H351 V270 H319 Z M323 270 H347 L344 419 H326 Z M319 419 H351 V432 H319 Z"/>
+    <path d="M369 253 H401 V270 H369 Z M373 270 H397 L394 419 H376 Z M369 419 H401 V432 H369 Z"/>
+  </g>
+  <g stroke="#a38d68" stroke-width="2">
+    <path d="M124 278 V414 M131 278 V414"/>
+    <path d="M174 278 V414 M181 278 V414"/>
+    <path d="M224 278 V414 M231 278 V414"/>
+    <path d="M282 278 V414 M289 278 V414"/>
+    <path d="M332 278 V414 M339 278 V414"/>
+    <path d="M382 278 V414 M389 278 V414"/>
+  </g>
+  <path d="M87 432 H425 L441 449 H71 Z" fill="#b79e76" stroke="#655442" stroke-width="5"/>
+  <path d="M65 450 H447 L461 468 H51 Z" fill="#d1b990" stroke="#655442" stroke-width="5"/>
+  <path d="M42 469 H470" stroke="#655442" stroke-width="6"/>
+</svg>

@@ -655,6 +655,7 @@ function buildSharePreviewMarkup({ word, leftRun, rightRun, leftGame, rightGame,
 }
 
 async function generateReplaySharePreviews(runs, mode = "all") {
+  if (mode === "none") return;
   if (!runs.length) return;
 
   const runSlugMap = buildRunSlugMap(runs);

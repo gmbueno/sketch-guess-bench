@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+<defs>
+ <linearGradient id="fur" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#303236"/><stop offset="1" stop-color="#111214"/></linearGradient>
+ <linearGradient id="chest" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#676a6b"/><stop offset="1" stop-color="#292b2d"/></linearGradient>
+ <radialGradient id="muzzle"><stop offset="0" stop-color="#9a9b96"/><stop offset="1" stop-color="#555754"/></radialGradient>
+</defs>
+<rect width="512" height="512" fill="#eef0f1"/>
+<ellipse cx="256" cy="466" rx="185" ry="22" fill="#c7cacc" opacity=".65"/>
+<!-- broad body -->
+<path d="M174 205 C193 174 220 158 256 158 C292 158 319 174 338 205 C358 239 352 311 337 365 C325 408 307 438 256 441 C205 438 187 408 175 365 C160 311 154 239 174 205Z" fill="url(#fur)" stroke="#101113" stroke-width="6"/>
+<!-- left long arm -->
+<path d="M181 211 C151 213 130 231 116 261 C101 294 90 334 76 366 C68 385 70 406 86 416 C101 426 118 418 125 400 L155 327 L190 272Z" fill="url(#fur)" stroke="#101113" stroke-width="6"/>
+<!-- right long arm -->
+<path d="M331 211 C361 213 382 231 396 261 C411 294 422 334 436 366 C444 385 442 406 426 416 C411 426 394 418 387 400 L357 327 L322 272Z" fill="url(#fur)" stroke="#101113" stroke-width="6"/>
+<!-- fists -->
+<path d="M77 361 C61 365 54 379 58 395 C62 411 76 422 93 420 C108 418 119 407 119 392 C119 378 106 365 93 362Z" fill="#222426" stroke="#101113" stroke-width="5"/>
+<path d="M435 361 C451 365 458 379 454 395 C450 411 436 422 419 420 C404 418 393 407 393 392 C393 378 406 365 419 362Z" fill="#222426" stroke="#101113" stroke-width="5"/>
+<path d="M70 384 L106 391 M68 397 L103 403 M442 384 L406 391 M444 397 L409 403" stroke="#55585a" stroke-width="4" stroke-linecap="round"/>
+<!-- head and neck -->
+<path d="M202 167 C188 148 181 123 187 98 C195 63 224 42 256 42 C288 42 317 63 325 98 C331 123 324 148 310 167 L300 201 L212 201Z" fill="url(#fur)" stroke="#101113" stroke-width="6"/>
+<path d="M204 157 C214 179 232 190 256 191 C280 190 298 179 308 157 L302 213 C285 230 227 230 210 213Z" fill="#242628"/>
+<!-- ears -->
+<ellipse cx="187" cy="119" rx="20" ry="29" fill="#252729" stroke="#101113" stroke-width="6"/>
+<ellipse cx="325" cy="119" rx="20" ry="29" fill="#252729" stroke="#101113" stroke-width="6"/>
+<ellipse cx="187" cy="119" rx="9" ry="15" fill="#777976"/>
+<ellipse cx="325" cy="119" rx="9" ry="15" fill="#777976"/>
+<!-- brow ridge -->
+<path d="M202 105 C218 91 236 91 249 101 L256 108 L263 101 C276 91 294 91 310 105 L302 123 C287 115 273 115 256 125 C239 115 225 115 210 123Z" fill="#151617"/>
+<!-- eyes -->
+<ellipse cx="225" cy="121" rx="8" ry="5" fill="#b6b8a8"/>
+<ellipse cx="287" cy="121" rx="8" ry="5" fill="#b6b8a8"/>
+<circle cx="225" cy="121" r="3" fill="#101112"/>
+<circle cx="287" cy="121" r="3" fill="#101112"/>
+<!-- nose and muzzle -->
+<path d="M239 126 C243 119 269 119 273 126 L270 151 C266 158 246 158 242 151Z" fill="#181a1b"/>
+<ellipse cx="256" cy="163" rx="43" ry=" thirty" fill="url(#muzzle)" stroke="#171819" stroke-width="5"/>
+<ellipse cx="239" cy="158" rx="7" ry="5" fill="#111213"/>
+<ellipse cx="273" cy="158" rx="7" ry="5" fill="#111213"/>
+<path d="M228 177 C241 187 271 187 284 177 C279 198 233 198 228 177Z" fill="#18191a"/>
+<path d="M239 183 C249 188 263 188 273 183" fill="none" stroke="#8b8d89" stroke-width="3" stroke-linecap="round"/>
+<!-- chest and belly -->
+<path d="M214 218 C230 205 282 205 298 218 C313 246 312 303 300 344 C291 375 275 393 256 397 C237 393 221 375 212 344 C200 303 199 246 214 218Z" fill="url(#chest)" opacity=".9"/>
+<path d="M256 224 L256 370 M218 254 C238 267 274 267 294 254 M215 295 C236 307 276 307 297 295" fill="none" stroke="#858783" stroke-width="5" opacity=".55"/>
+<!-- legs and feet -->
+<path d="M205 361 C185 378 171 411 177 438 C181 455 197 463 216 458 L246 419 L256 390Z" fill="#202224" stroke="#101113" stroke-width="6"/>
+<path d="M307 361 C327 378 341 411 335 438 C331 455 315 463 296 458 L266 419 L256 390Z" fill="#202224" stroke="#101113" stroke-width="6"/>
+<ellipse cx="201" cy="449" rx="39" ry="16" fill="#17191a"/>
+<ellipse cx="311" cy="449" rx="39" ry="16" fill="#17191a"/>
+</svg>

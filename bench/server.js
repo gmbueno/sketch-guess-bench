@@ -75,6 +75,12 @@ const MODELS = [
     provider: { order: ["openai"], allow_fallbacks: false }
   },
   {
+    key: "gpt56luna",
+    label: "GPT-5.6 Luna",
+    modelId: "openai/gpt-5.6-luna",
+    provider: { order: ["openai"], allow_fallbacks: false }
+  },
+  {
     key: "gemini25flashlite",
     label: "Gemini 2.5 Flash Lite",
     modelId: "google/gemini-2.5-flash-lite",

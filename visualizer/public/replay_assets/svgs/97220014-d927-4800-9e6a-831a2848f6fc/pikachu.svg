@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <rect width="512" height="512" fill="#ffffff"/>
+  <!-- lightning tail -->
+  <path d="M374 306 L454 279 L432 327 L476 338 L382 395 L401 348 L360 342 Z" fill="#f5c928" stroke="#3b281d" stroke-width="8" stroke-linejoin="round"/>
+  <!-- ears -->
+  <path d="M177 145 C151 104 137 54 157 28 C169 13 190 30 202 57 L224 123 Z" fill="#f6cf32" stroke="#3b281d" stroke-width="8"/>
+  <path d="M335 123 L358 57 C370 30 391 13 403 28 C423 54 409 104 383 145 Z" fill="#f6cf32" stroke="#3b281d" stroke-width="8"/>
+  <path d="M157 29 C169 18 186 38 196 61 L181 91 C169 67 158 45 157 29 Z" fill="#302019"/>
+  <path d="M403 29 C391 18 374 38 364 61 L379 91 C391 67 402 45 403 29 Z" fill="#302019"/>
+  <!-- body -->
+  <ellipse cx="256" cy="335" rx="126" ry="137" fill="#f6cf32" stroke="#3b281d" stroke-width="9"/>
+  <!-- head -->
+  <path d="M151 174 C165 119 206 94 256 94 C306 94 347 119 361 174 C374 226 352 293 315 315 C287 332 225 332 197 315 C160 293 138 226 151 174 Z" fill="#f6cf32" stroke="#3b281d" stroke-width="9"/>
+  <!-- cheek circles -->
+  <circle cx="174" cy="236" r="29" fill="#ed4737" stroke="#3b281d" stroke-width="5"/>
+  <circle cx="338" cy="236" r="29" fill="#ed4737" stroke="#3b281d" stroke-width="5"/>
+  <!-- eyes -->
+  <ellipse cx="210" cy="192" rx="15" ry="21" fill="#241b18"/>
+  <ellipse cx="302" cy="192" rx="15" ry="21" fill="#241b18"/>
+  <circle cx="205" cy="185" r="5" fill="#ffffff"/>
+  <circle cx="297" cy="185" r="5" fill="#ffffff"/>
+  <!-- nose and mouth -->
+  <path d="M249 220 Q256 214 263 220 Q256 229 249 220 Z" fill="#3b281d"/>
+  <path d="M256 227 C249 244 232 246 224 238 M256 227 C263 244 280 246 288 238" fill="none" stroke="#3b281d" stroke-width="6" stroke-linecap="round"/>
+  <!-- arms -->
+  <path d="M151 306 C123 312 111 337 121 363 C128 382 145 386 161 372 L184 341 Z" fill="#f6cf32" stroke="#3b281d" stroke-width="8"/>
+  <path d="M361 306 C389 312 401 337 391 363 C384 382 367 386 351 372 L328 341 Z" fill="#f6cf32" stroke="#3b281d" stroke-width="8"/>
+  <!-- belly highlight -->
+  <path d="M207 330 C223 347 289 347 305 330 C317 365 311 410 288 434 C272 451 240 451 224 434 C201 410 195 365 207 330 Z" fill="#f9d84d" opacity=".72"/>
+  <!-- feet -->
+  <ellipse cx="205" cy="459" rx="57" ry="25" fill="#f6cf32" stroke="#3b281d" stroke-width="8"/>
+  <ellipse cx="307" cy="459" rx="57" ry="25" fill="#f6cf32" stroke="#3b281d" stroke-width="8"/>
+  <!-- back stripes -->
+  <path d="M157 326 L190 341 L178 366 L145 348 Z" fill="#9b5a2d"/>
+  <path d="M355 326 L322 341 L334 366 L367 348 Z" fill="#9b5a2d"/>
+</svg>

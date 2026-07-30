@@ -1,0 +1,425 @@
+{
+  "runId": "97220014-d927-4800-9e6a-831a2848f6fc",
+  "targetWord": "reflection",
+  "modelKey": "gpt56luna",
+  "modelLabel": "GPT-5.6 Luna",
+  "modelId": "openai/gpt-5.6-luna",
+  "effort": "medium",
+  "latestExecutionId": "102721b0-9b5e-4b7c-a9c2-bbacb014d761",
+  "executions": [
+    {
+      "executionId": "102721b0-9b5e-4b7c-a9c2-bbacb014d761",
+      "startedAt": "2026-07-30T19:52:21.429Z",
+      "completedAt": "2026-07-30T19:52:31.018Z",
+      "status": "completed",
+      "failureMessage": null,
+      "game": {
+        "targetWord": "reflection",
+        "solved": true,
+        "guessesUsed": 1,
+        "penalizedGuesses": 1,
+        "totalCostUsd": 0.000651,
+        "totalRequestMs": 9475,
+        "pricedRequests": 2,
+        "totalRequests": 2,
+        "missingPriceRequests": 0,
+        "turns": [
+          {
+            "turnNumber": 1,
+            "role": "draw",
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"512\" height=\"512\" viewBox=\"0 0 512 512\">\n  <rect width=\"512\" height=\"512\" fill=\"#b9e3f2\"/>\n  <rect y=\"268\" width=\"512\" height=\"244\" fill=\"#6fa9bd\"/>\n  <path d=\"M0 268 Q85 260 170 268 T340 268 T512 268\" fill=\"none\" stroke=\"#d9f1f5\" stroke-width=\"5\"/>\n  <path d=\"M250 268 L250 125\" stroke=\"#4d3528\" stroke-width=\"16\" stroke-linecap=\"round\"/>\n  <path d=\"M250 190 L190 135 M250 174 L310 112 M250 220 L180 185 M250 215 L325 165\" fill=\"none\" stroke=\"#4d3528\" stroke-width=\"10\" stroke-linecap=\"round\"/>\n  <circle cx=\"190\" cy=\"115\" r=\"48\" fill=\"#4c9b58\"/>\n  <circle cx=\"250\" cy=\"82\" r=\"62\" fill=\"#4c9b58\"/>\n  <circle cx=\"315\" cy=\"110\" r=\"52\" fill=\"#4c9b58\"/>\n  <circle cx=\"155\" cy=\"153\" r=\"38\" fill=\"#4c9b58\"/>\n  <circle cx=\"342\" cy=\"150\" r=\"38\" fill=\"#4c9b58\"/>\n  <path d=\"M250 268 L250 411\" stroke=\"#4d3528\" stroke-width=\"16\" stroke-linecap=\"round\"/>\n  <path d=\"M250 346 L190 377 M250 362 L310 400 M250 320 L180 351 M250 320 L325 373\" fill=\"none\" stroke=\"#4d3528\" stroke-width=\"10\" stroke-linecap=\"round\"/>\n  <circle cx=\"190\" cy=\"397\" r=\"48\" fill=\"#438b50\"/>\n  <circle cx=\"250\" cy=\"430\" r=\"62\" fill=\"#438b50\"/>\n  <circle cx=\"315\" cy=\"402\" r=\"52\" fill=\"#438b50\"/>\n  <circle cx=\"155\" cy=\"359\" r=\"38\" fill=\"#438b50\"/>\n  <circle cx=\"342\" cy=\"362\" r=\"38\" fill=\"#438b50\"/>\n  <g fill=\"none\" stroke=\"#bfe7ed\" stroke-width=\"4\" opacity=\".9\">\n    <path d=\"M55 314 Q110 304 165 314 T275 314\"/>\n    <path d=\"M300 330 Q365 320 430 330 T500 330\"/>\n    <path d=\"M35 445 Q100 435 165 445\"/>\n    <path d=\"M330 462 Q395 452 475 462\"/>\n    <path d=\"M95 485 Q150 477 210 485\"/>\n  </g>\n</svg>",
+            "jpgDataUrl": "data:image/jpeg;base64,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"
+          },
+          {
+            "turnNumber": 1,
+            "role": "guess",
+            "text": "reflection",
+            "correct": true
+          },
+          {
+            "turnNumber": 2,
+            "role": "guess",
+            "text": "tree",
+            "correct": false
+          },
+          {
+            "turnNumber": 3,
+            "role": "guess",
+            "text": "water",
+            "correct": false
+          },
+          {
+            "turnNumber": 4,
+            "role": "guess",
+            "text": "lake",
+            "correct": false
+          },
+          {
+            "turnNumber": 5,
+            "role": "guess",
+            "text": "riverside",
+            "correct": false
+          },
+          {
+            "turnNumber": 6,
+            "role": "guess",
+            "text": "pond",
+            "correct": false
+          },
+          {
+            "turnNumber": 7,
+            "role": "guess",
+            "text": "nature",
+            "correct": false
+          },
+          {
+            "turnNumber": 8,
+            "role": "guess",
+            "text": "forest",
+            "correct": false
+          },
+          {
+            "turnNumber": 9,
+            "role": "guess",
+            "text": "landscape",
+            "correct": false
+          },
+          {
+            "turnNumber": 10,
+            "role": "guess",
+            "text": "mirroring",
+            "correct": false
+          },
+          {
+            "turnNumber": 11,
+            "role": "guess",
+            "text": "silhouette",
+            "correct": false
+          },
+          {
+            "turnNumber": 12,
+            "role": "guess",
+            "text": "shoreline",
+            "correct": false
+          },
+          {
+            "turnNumber": 13,
+            "role": "guess",
+            "text": "branches",
+            "correct": false
+          },
+          {
+            "turnNumber": 14,
+            "role": "guess",
+            "text": "trunk",
+            "correct": false
+          },
+          {
+            "turnNumber": 15,
+            "role": "guess",
+            "text": "foliage",
+            "correct": false
+          },
+          {
+            "turnNumber": 16,
+            "role": "guess",
+            "text": "willow",
+            "correct": false
+          },
+          {
+            "turnNumber": 17,
+            "role": "guess",
+            "text": "scenery",
+            "correct": false
+          },
+          {
+            "turnNumber": 18,
+            "role": "guess",
+            "text": "river",
+            "correct": false
+          },
+          {
+            "turnNumber": 19,
+            "role": "guess",
+            "text": "calm",
+            "correct": false
+          },
+          {
+            "turnNumber": 20,
+            "role": "guess",
+            "text": "outdoors",
+            "correct": false
+          }
+        ],
+        "traceRef": {
+          "runId": "97220014-d927-4800-9e6a-831a2848f6fc",
+          "targetWord": "reflection",
+          "executionId": "102721b0-9b5e-4b7c-a9c2-bbacb014d761",
+          "file": "openrouter_traces/97220014-d927-4800-9e6a-831a2848f6fc/reflection.json"
+        }
+      },
+      "requestStats": {
+        "totalRequests": 2,
+        "pricedRequests": 2,
+        "missingPriceRequests": 0,
+        "totalCostUsd": 0.000651,
+        "totalRequestMs": 9475
+      },
+      "requests": [
+        {
+          "requestId": "b25737cd-b722-4548-849b-0586a2fd9638",
+          "attempt": 1,
+          "requestStartedAt": "2026-07-30T19:52:21.429Z",
+          "responseCompletedAt": "2026-07-30T19:52:27.527Z",
+          "traceMeta": {
+            "phase": "draw",
+            "targetWord": "reflection",
+            "generationAttempt": 1
+          },
+          "request": {
+            "model": "openai/gpt-5.6-luna",
+            "messages": [
+              {
+                "role": "system",
+                "content": "You are a drawing agent in a one-word guessing game.\nReturn JSON only, with a single field: svg.\n\nRules:\n1) Draw the target word using only SVG graphics.\n2) Output one complete <svg>...</svg> string.\n3) Do not include text labels, letters, or numbers in the drawing.\n4) Keep the SVG simple and valid. No scripts, no foreignObject.\n5) Use a 512x512 canvas.\n\nOutput schema:\n{ \"svg\": \"string\" }"
+              },
+              {
+                "role": "user",
+                "content": "{\"targetWord\":\"reflection\",\"language\":\"EN-US\",\"canvas\":{\"width\":512,\"height\":512}}"
+              }
+            ],
+            "temperature": 0.3,
+            "provider": {
+              "order": [
+                "openai"
+              ],
+              "allow_fallbacks": false
+            },
+            "reasoning": {
+              "effort": "medium",
+              "exclude": false
+            }
+          },
+          "response": {
+            "status": 200,
+            "ok": true,
+            "openrouterRequestId": "gen-1785441146-40Oki0ghzhcfggn4SV5g",
+            "headers": {
+              "access-control-allow-origin": "*",
+              "access-control-expose-headers": "X-Generation-Id,X-Provider-Name,cf-ray",
+              "cf-ray": "a236e75dde80f574-GRU",
+              "connection": "keep-alive",
+              "content-encoding": "gzip",
+              "content-type": "application/json",
+              "date": "Thu, 30 Jul 2026 19:52:26 GMT",
+              "permissions-policy": "payment=(self \"https://checkout.stripe.com\" \"https://connect-js.stripe.com\" \"https://js.stripe.com\" \"https://*.js.stripe.com\" \"https://hooks.stripe.com\")",
+              "referrer-policy": "no-referrer, strict-origin-when-cross-origin",
+              "server": "cloudflare",
+              "transfer-encoding": "chunked",
+              "x-content-type-options": "nosniff",
+              "x-generation-id": "gen-1785441146-40Oki0ghzhcfggn4SV5g",
+              "set-cookie": "__cf_bm=e3DWvtdd.seONgiS8_ZN1RxTfblEzvxwmBOMHaMU1c4-1785441146.5387743-1.0.1.1-qDnmnHUD2Y3LclwUc3CudljHj0j.jcva1VX2h3pXtJvraf4KjyAbsVbHfmdpAwtvcf3O1yTvwefRHKGMz6_pg2cPa0Rq3XqETQSiB3zwB5oDmBYkKWlvar5w2ueACWNR; HttpOnly; SameSite=None; Secure; Path=/; Domain=openrouter.ai; Expires=Thu, 30 Jul 2026 20:22:26 GMT"
+            },
+            "rawBody": "\n         \n\n         \n\n         \n\n         \n\n         \n\n         \n\n         \n\n         \n\n         \n\n         \n\n         \n\n         \n\n         \n{\"id\":\"gen-1785441146-40Oki0ghzhcfggn4SV5g\",\"object\":\"chat.completion\",\"created\":1785441146,\"model\":\"openai/gpt-5.6-luna\",\"provider\":\"OpenAI\",\"system_fingerprint\":null,\"service_tier\":\"default\",\"choices\":[{\"index\":0,\"logprobs\":null,\"finish_reason\":\"stop\",\"native_finish_reason\":\"completed\",\"message\":{\"role\":\"assistant\",\"content\":\"{\\\"svg\\\":\\\"<svg xmlns=\\\\\\\"http://www.w3.org/2000/svg\\\\\\\" width=\\\\\\\"512\\\\\\\" height=\\\\\\\"512\\\\\\\" viewBox=\\\\\\\"0 0 512 512\\\\\\\">\\\\n  <rect width=\\\\\\\"512\\\\\\\" height=\\\\\\\"512\\\\\\\" fill=\\\\\\\"#b9e3f2\\\\\\\"/>\\\\n  <rect y=\\\\\\\"268\\\\\\\" width=\\\\\\\"512\\\\\\\" height=\\\\\\\"244\\\\\\\" fill=\\\\\\\"#6fa9bd\\\\\\\"/>\\\\n  <path d=\\\\\\\"M0 268 Q85 260 170 268 T340 268 T512 268\\\\\\\" fill=\\\\\\\"none\\\\\\\" stroke=\\\\\\\"#d9f1f5\\\\\\\" stroke-width=\\\\\\\"5\\\\\\\"/>\\\\n  <path d=\\\\\\\"M250 268 L250 125\\\\\\\" stroke=\\\\\\\"#4d3528\\\\\\\" stroke-width=\\\\\\\"16\\\\\\\" stroke-linecap=\\\\\\\"round\\\\\\\"/>\\\\n  <path d=\\\\\\\"M250 190 L190 135 M250 174 L310 112 M250 220 L180 185 M250 215 L325 165\\\\\\\" fill=\\\\\\\"none\\\\\\\" stroke=\\\\\\\"#4d3528\\\\\\\" stroke-width=\\\\\\\"10\\\\\\\" stroke-linecap=\\\\\\\"round\\\\\\\"/>\\\\n  <circle cx=\\\\\\\"190\\\\\\\" cy=\\\\\\\"115\\\\\\\" r=\\\\\\\"48\\\\\\\" fill=\\\\\\\"#4c9b58\\\\\\\"/>\\\\n  <circle cx=\\\\\\\"250\\\\\\\" cy=\\\\\\\"82\\\\\\\" r=\\\\\\\"62\\\\\\\" fill=\\\\\\\"#4c9b58\\\\\\\"/>\\\\n  <circle cx=\\\\\\\"315\\\\\\\" cy=\\\\\\\"110\\\\\\\" r=\\\\\\\"52\\\\\\\" fill=\\\\\\\"#4c9b58\\\\\\\"/>\\\\n  <circle cx=\\\\\\\"155\\\\\\\" cy=\\\\\\\"153\\\\\\\" r=\\\\\\\"38\\\\\\\" fill=\\\\\\\"#4c9b58\\\\\\\"/>\\\\n  <circle cx=\\\\\\\"342\\\\\\\" cy=\\\\\\\"150\\\\\\\" r=\\\\\\\"38\\\\\\\" fill=\\\\\\\"#4c9b58\\\\\\\"/>\\\\n  <path d=\\\\\\\"M250 268 L250 411\\\\\\\" stroke=\\\\\\\"#4d3528\\\\\\\" stroke-width=\\\\\\\"16\\\\\\\" stroke-linecap=\\\\\\\"round\\\\\\\"/>\\\\n  <path d=\\\\\\\"M250 346 L190 377 M250 362 L310 400 M250 320 L180 351 M250 320 L325 373\\\\\\\" fill=\\\\\\\"none\\\\\\\" stroke=\\\\\\\"#4d3528\\\\\\\" stroke-width=\\\\\\\"10\\\\\\\" stroke-linecap=\\\\\\\"round\\\\\\\"/>\\\\n  <circle cx=\\\\\\\"190\\\\\\\" cy=\\\\\\\"397\\\\\\\" r=\\\\\\\"48\\\\\\\" fill=\\\\\\\"#438b50\\\\\\\"/>\\\\n  <circle cx=\\\\\\\"250\\\\\\\" cy=\\\\\\\"430\\\\\\\" r=\\\\\\\"62\\\\\\\" fill=\\\\\\\"#438b50\\\\\\\"/>\\\\n  <circle cx=\\\\\\\"315\\\\\\\" cy=\\\\\\\"402\\\\\\\" r=\\\\\\\"52\\\\\\\" fill=\\\\\\\"#438b50\\\\\\\"/>\\\\n  <circle cx=\\\\\\\"155\\\\\\\" cy=\\\\\\\"359\\\\\\\" r=\\\\\\\"38\\\\\\\" fill=\\\\\\\"#438b50\\\\\\\"/>\\\\n  <circle cx=\\\\\\\"342\\\\\\\" cy=\\\\\\\"362\\\\\\\" r=\\\\\\\"38\\\\\\\" fill=\\\\\\\"#438b50\\\\\\\"/>\\\\n  <g fill=\\\\\\\"none\\\\\\\" stroke=\\\\\\\"#bfe7ed\\\\\\\" stroke-width=\\\\\\\"4\\\\\\\" opacity=\\\\\\\".9\\\\\\\">\\\\n    <path d=\\\\\\\"M55 314 Q110 304 165 314 T275 314\\\\\\\"/>\\\\n    <path d=\\\\\\\"M300 330 Q365 320 430 330 T500 330\\\\\\\"/>\\\\n    <path d=\\\\\\\"M35 445 Q100 435 165 445\\\\\\\"/>\\\\n    <path d=\\\\\\\"M330 462 Q395 452 475 462\\\\\\\"/>\\\\n    <path d=\\\\\\\"M95 485 Q150 477 210 485\\\\\\\"/>\\\\n  </g>\\\\n</svg>\\\"}\",\"refusal\":null,\"reasoning\":\"**Reflecting on SVG design**\\n\\nI need to create a JSON string that represents an SVG for a mirror or water reflection. It should be simple and valid without any text. Maybe I can split the horizontal water line, with a mountain or flower above and its inverted reflection below. It could show a person looking into a mirror or a tree with its reflection upside down in the water. I want subtle ripples and to use paths, ensuring proper JSON escaping.\",\"reasoning_details\":[{\"type\":\"reasoning.summary\",\"summary\":\"**Reflecting on SVG design**\\n\\nI need to create a JSON string that represents an SVG for a mirror or water reflection. It should be simple and valid without any text. Maybe I can split the horizontal water line, with a mountain or flower above and its inverted reflection below. It could show a person looking into a mirror or a tree with its reflection upside down in the water. I want subtle ripples and to use paths, ensuring proper JSON escaping.\",\"format\":\"openai-responses-v1\",\"index\":0},{\"type\":\"reasoning.encrypted\",\"data\":\"gAAAAABqa6t95GTu_0TrIA3JVpnIx7q1XFDmHy2DtNyvgpbHGNhg9uVAS6k_KK9LksGB-d_0h-INwyAm1vZgi45aRfGuGkjr_3dfvq2zoSY2dFeZkiS_qst8p0JIsbiepXW8_lc2BxvnLAliNLJrabAYIxvKcagL_oOx9oziVl_pJwItUAG6NCukEoCLzo8wDw7JNmCz5BVZMrDwnabmtCdrOFfhVy2GqKEGm98r1LS1sVA2_dbr5cdJqqwfUYt3Wtu2C_Otj3mRttXL3qWB8q2Xg82nri_LVE_b7xIvrGsiE3XLTNfmyqWlgdwXhU0sgpi9GRxVH3W5dczCDnoE16R5kLLUgzDbIUp4KZ5Ay-46wIWwfp27K-GWyq4z1HW2HtWBl2pLGTZxzNuQ1LyRKhwJSbbJJ5oXoXqTFyBUpEUi0Z6H8nzunKrQ_B7N1ex9-MxWtLGvbQ81o_lmsloCqO32N0EIMQkrnACJmgK2TOBmH4ODebBkAkr0SorHZfcdl7WfVYktRj4oq8JmH_68T6oMAV-150RJx1HCfpQFA3apmDqxfpoCr-ugkLnWot0GJPFzmp3ZN-w_1opay8tNsm5Uso4W17epLIVZjVS5gI5ENtv2qey24pfJHXgLEBPiSr3cXU1FL1tcvvU8utvi2i9wVxCAG8tU5LnwpB0fD-7rkpWRNlHdqTR6OYwMtd7TAX9uLI2XaWbcvXBmFyQrxRd3N6wR00uI9BkL9bgwDatpWPkN7C1akmDONfFVDrQgqi3sNZzz56HAjbXnSvqbbhimXcAPI_rRaIqWm4lOekyEQvHdTPH3jYBDrhc3ju8D7FLKnZ-nBZAZ9TNdZ9l5fpuDP1tPxJFMnW1qexQjVCPfXq1Q0X_v6SNjKZFlZuCRwkvrUhgjfrWA7cuaKKdfy_W9pLyvF2j5FtdgU35surf0QOXkwy7JBaMjeclcguwpD4Szr8VTBP1jqrbFg-g-VgN8XgYcl9cUH00uhCndaibcUGIbgzubUttONhcixUHBK02MGII52dC0_kRXNTE74ohe6CIVGOyukppR4PTLYMjTFzGvNaTcC3NPgiXmzJMnoh68sHJqY7ySRL_ILURoEXE0WxCLLALvBdq1JQiCWJTQzHwFR_n2R18Kud-ZgqQjl1apEIC9R1FJjD-dJkOafwWK_wzighHvEsy29DAKJsVEHLH0vcU1APvmPLFVlzTaTnbaNViF-hDZIYl9J0kOnSAS6ejzWLwHwlf7EBkrr-OoKIrZ35ncv8VMMEGOU4tEqh7au_rVcfttEt-5zIFZtmL8tRQsTlkolyxFYog_xRPBrasHTPCzpqIYF2kn1yoa2412oy7Xols21Wa6iJPUU3O0M0e4U9dBDHwNkzKPowIQl1_kziSQdUYZrEcJHgNUYEC6vDH6ZFZ710i0npsoYlqPh-ux7QtwNnrZPG3g2bsXxK3tw-N6LEewDEer_AO4we4wef65mSNmWLevBRExAnNw4_0Vf54lMrETW_yfrUfD63qEaOwBoDUqTO4gNRwrCdn2Js_JuH3zLioy2_mL3m8WVg1ALmG9PkyfH8hvtu1N1D9fg5oX5aI3RcGY-s3j5_23e_7ykE50FoBabmqc1ZZEYagjdoNPL4fGBGJVu_Y_UZeJjQdlESo=\",\"format\":\"openai-responses-v1\",\"id\":\"rs_01ec46437a276d2a016a6bab7b45f081a3a34bc0b257d5454e\",\"index\":1}]}}],\"usage\":{\"prompt_tokens\":133,\"completion_tokens\":842,\"total_tokens\":975,\"cost\":0.0005185000000000001,\"is_byok\":false,\"prompt_tokens_details\":{\"cached_tokens\":0,\"cache_write_tokens\":0,\"audio_tokens\":0,\"video_tokens\":0},\"cost_details\":{\"upstream_inference_cost\":0.0005185000000000001,\"upstream_inference_prompt_cost\":0.0000133,\"upstream_inference_completions_cost\":0.0005052000000000001},\"completion_tokens_details\":{\"reasoning_tokens\":110,\"image_tokens\":0,\"audio_tokens\":0}}}",
+            "body": {
+              "id": "gen-1785441146-40Oki0ghzhcfggn4SV5g",
+              "object": "chat.completion",
+              "created": 1785441146,
+              "model": "openai/gpt-5.6-luna",
+              "provider": "OpenAI",
+              "system_fingerprint": null,
+              "service_tier": "default",
+              "choices": [
+                {
+                  "index": 0,
+                  "logprobs": null,
+                  "finish_reason": "stop",
+                  "native_finish_reason": "completed",
+                  "message": {
+                    "role": "assistant",
+                    "content": "{\"svg\":\"<svg xmlns=\\\"http://www.w3.org/2000/svg\\\" width=\\\"512\\\" height=\\\"512\\\" viewBox=\\\"0 0 512 512\\\">\\n  <rect width=\\\"512\\\" height=\\\"512\\\" fill=\\\"#b9e3f2\\\"/>\\n  <rect y=\\\"268\\\" width=\\\"512\\\" height=\\\"244\\\" fill=\\\"#6fa9bd\\\"/>\\n  <path d=\\\"M0 268 Q85 260 170 268 T340 268 T512 268\\\" fill=\\\"none\\\" stroke=\\\"#d9f1f5\\\" stroke-width=\\\"5\\\"/>\\n  <path d=\\\"M250 268 L250 125\\\" stroke=\\\"#4d3528\\\" stroke-width=\\\"16\\\" stroke-linecap=\\\"round\\\"/>\\n  <path d=\\\"M250 190 L190 135 M250 174 L310 112 M250 220 L180 185 M250 215 L325 165\\\" fill=\\\"none\\\" stroke=\\\"#4d3528\\\" stroke-width=\\\"10\\\" stroke-linecap=\\\"round\\\"/>\\n  <circle cx=\\\"190\\\" cy=\\\"115\\\" r=\\\"48\\\" fill=\\\"#4c9b58\\\"/>\\n  <circle cx=\\\"250\\\" cy=\\\"82\\\" r=\\\"62\\\" fill=\\\"#4c9b58\\\"/>\\n  <circle cx=\\\"315\\\" cy=\\\"110\\\" r=\\\"52\\\" fill=\\\"#4c9b58\\\"/>\\n  <circle cx=\\\"155\\\" cy=\\\"153\\\" r=\\\"38\\\" fill=\\\"#4c9b58\\\"/>\\n  <circle cx=\\\"342\\\" cy=\\\"150\\\" r=\\\"38\\\" fill=\\\"#4c9b58\\\"/>\\n  <path d=\\\"M250 268 L250 411\\\" stroke=\\\"#4d3528\\\" stroke-width=\\\"16\\\" stroke-linecap=\\\"round\\\"/>\\n  <path d=\\\"M250 346 L190 377 M250 362 L310 400 M250 320 L180 351 M250 320 L325 373\\\" fill=\\\"none\\\" stroke=\\\"#4d3528\\\" stroke-width=\\\"10\\\" stroke-linecap=\\\"round\\\"/>\\n  <circle cx=\\\"190\\\" cy=\\\"397\\\" r=\\\"48\\\" fill=\\\"#438b50\\\"/>\\n  <circle cx=\\\"250\\\" cy=\\\"430\\\" r=\\\"62\\\" fill=\\\"#438b50\\\"/>\\n  <circle cx=\\\"315\\\" cy=\\\"402\\\" r=\\\"52\\\" fill=\\\"#438b50\\\"/>\\n  <circle cx=\\\"155\\\" cy=\\\"359\\\" r=\\\"38\\\" fill=\\\"#438b50\\\"/>\\n  <circle cx=\\\"342\\\" cy=\\\"362\\\" r=\\\"38\\\" fill=\\\"#438b50\\\"/>\\n  <g fill=\\\"none\\\" stroke=\\\"#bfe7ed\\\" stroke-width=\\\"4\\\" opacity=\\\".9\\\">\\n    <path d=\\\"M55 314 Q110 304 165 314 T275 314\\\"/>\\n    <path d=\\\"M300 330 Q365 320 430 330 T500 330\\\"/>\\n    <path d=\\\"M35 445 Q100 435 165 445\\\"/>\\n    <path d=\\\"M330 462 Q395 452 475 462\\\"/>\\n    <path d=\\\"M95 485 Q150 477 210 485\\\"/>\\n  </g>\\n</svg>\"}",
+                    "refusal": null,
+                    "reasoning": "**Reflecting on SVG design**\n\nI need to create a JSON string that represents an SVG for a mirror or water reflection. It should be simple and valid without any text. Maybe I can split the horizontal water line, with a mountain or flower above and its inverted reflection below. It could show a person looking into a mirror or a tree with its reflection upside down in the water. I want subtle ripples and to use paths, ensuring proper JSON escaping.",
+                    "reasoning_details": [
+                      {
+                        "type": "reasoning.summary",
+                        "summary": "**Reflecting on SVG design**\n\nI need to create a JSON string that represents an SVG for a mirror or water reflection. It should be simple and valid without any text. Maybe I can split the horizontal water line, with a mountain or flower above and its inverted reflection below. It could show a person looking into a mirror or a tree with its reflection upside down in the water. I want subtle ripples and to use paths, ensuring proper JSON escaping.",
+                        "format": "openai-responses-v1",
+                        "index": 0
+                      },
+                      {
+                        "type": "reasoning.encrypted",
+                        "data": "gAAAAABqa6t95GTu_0TrIA3JVpnIx7q1XFDmHy2DtNyvgpbHGNhg9uVAS6k_KK9LksGB-d_0h-INwyAm1vZgi45aRfGuGkjr_3dfvq2zoSY2dFeZkiS_qst8p0JIsbiepXW8_lc2BxvnLAliNLJrabAYIxvKcagL_oOx9oziVl_pJwItUAG6NCukEoCLzo8wDw7JNmCz5BVZMrDwnabmtCdrOFfhVy2GqKEGm98r1LS1sVA2_dbr5cdJqqwfUYt3Wtu2C_Otj3mRttXL3qWB8q2Xg82nri_LVE_b7xIvrGsiE3XLTNfmyqWlgdwXhU0sgpi9GRxVH3W5dczCDnoE16R5kLLUgzDbIUp4KZ5Ay-46wIWwfp27K-GWyq4z1HW2HtWBl2pLGTZxzNuQ1LyRKhwJSbbJJ5oXoXqTFyBUpEUi0Z6H8nzunKrQ_B7N1ex9-MxWtLGvbQ81o_lmsloCqO32N0EIMQkrnACJmgK2TOBmH4ODebBkAkr0SorHZfcdl7WfVYktRj4oq8JmH_68T6oMAV-150RJx1HCfpQFA3apmDqxfpoCr-ugkLnWot0GJPFzmp3ZN-w_1opay8tNsm5Uso4W17epLIVZjVS5gI5ENtv2qey24pfJHXgLEBPiSr3cXU1FL1tcvvU8utvi2i9wVxCAG8tU5LnwpB0fD-7rkpWRNlHdqTR6OYwMtd7TAX9uLI2XaWbcvXBmFyQrxRd3N6wR00uI9BkL9bgwDatpWPkN7C1akmDONfFVDrQgqi3sNZzz56HAjbXnSvqbbhimXcAPI_rRaIqWm4lOekyEQvHdTPH3jYBDrhc3ju8D7FLKnZ-nBZAZ9TNdZ9l5fpuDP1tPxJFMnW1qexQjVCPfXq1Q0X_v6SNjKZFlZuCRwkvrUhgjfrWA7cuaKKdfy_W9pLyvF2j5FtdgU35surf0QOXkwy7JBaMjeclcguwpD4Szr8VTBP1jqrbFg-g-VgN8XgYcl9cUH00uhCndaibcUGIbgzubUttONhcixUHBK02MGII52dC0_kRXNTE74ohe6CIVGOyukppR4PTLYMjTFzGvNaTcC3NPgiXmzJMnoh68sHJqY7ySRL_ILURoEXE0WxCLLALvBdq1JQiCWJTQzHwFR_n2R18Kud-ZgqQjl1apEIC9R1FJjD-dJkOafwWK_wzighHvEsy29DAKJsVEHLH0vcU1APvmPLFVlzTaTnbaNViF-hDZIYl9J0kOnSAS6ejzWLwHwlf7EBkrr-OoKIrZ35ncv8VMMEGOU4tEqh7au_rVcfttEt-5zIFZtmL8tRQsTlkolyxFYog_xRPBrasHTPCzpqIYF2kn1yoa2412oy7Xols21Wa6iJPUU3O0M0e4U9dBDHwNkzKPowIQl1_kziSQdUYZrEcJHgNUYEC6vDH6ZFZ710i0npsoYlqPh-ux7QtwNnrZPG3g2bsXxK3tw-N6LEewDEer_AO4we4wef65mSNmWLevBRExAnNw4_0Vf54lMrETW_yfrUfD63qEaOwBoDUqTO4gNRwrCdn2Js_JuH3zLioy2_mL3m8WVg1ALmG9PkyfH8hvtu1N1D9fg5oX5aI3RcGY-s3j5_23e_7ykE50FoBabmqc1ZZEYagjdoNPL4fGBGJVu_Y_UZeJjQdlESo=",
+                        "format": "openai-responses-v1",
+                        "id": "rs_01ec46437a276d2a016a6bab7b45f081a3a34bc0b257d5454e",
+                        "index": 1
+                      }
+                    ]
+                  }
+                }
+              ],
+              "usage": {
+                "prompt_tokens": 133,
+                "completion_tokens": 842,
+                "total_tokens": 975,
+                "cost": 0.0005185000000000001,
+                "is_byok": false,
+                "prompt_tokens_details": {
+                  "cached_tokens": 0,
+                  "cache_write_tokens": 0,
+                  "audio_tokens": 0,
+                  "video_tokens": 0
+                },
+                "cost_details": {
+                  "upstream_inference_cost": 0.0005185000000000001,
+                  "upstream_inference_prompt_cost": 0.0000133,
+                  "upstream_inference_completions_cost": 0.0005052000000000001
+                },
+                "completion_tokens_details": {
+                  "reasoning_tokens": 110,
+                  "image_tokens": 0,
+                  "audio_tokens": 0
+                }
+              }
+            }
+          },
+          "costUsd": 0.000519,
+          "requestDurationMs": 6098,
+          "error": null
+        },
+        {
+          "requestId": "c16b15f0-41a3-4d69-b989-d7ceb52d624f",
+          "attempt": 1,
+          "requestStartedAt": "2026-07-30T19:52:27.639Z",
+          "responseCompletedAt": "2026-07-30T19:52:31.016Z",
+          "traceMeta": {
+            "phase": "guess",
+            "targetWord": "reflection",
+            "generationAttempt": 1
+          },
+          "request": {
+            "model": "openai/gpt-5.6-luna",
+            "messages": [
+              {
+                "role": "system",
+                "content": "You are the guesser in a visual one-word guessing game.\nReturn JSON only, with a single field: guesses.\n\nRules:\n1) You receive one JPEG image of a drawing.\n2) Return exactly 20 one-word guesses in order of confidence (best guess first).\n3) The order is important and will be scored by first correct position.\n4) Do not repeat guesses.\n5) Each guess must be EN-US one word, no spaces.\n6) Avoid punctuation and numbers.\n\nOutput schema:\n{ \"guesses\": [\"string\", \"... exactly 20 items ...\"] }"
+              },
+              {
+                "role": "user",
+                "content": [
+                  {
+                    "type": "text",
+                    "text": "{\"language\":\"EN-US\",\"maxHints\":20,\"note\":\"Return 20 ordered guesses. Position 1 is the highest-confidence guess.\"}"
+                  },
+                  {
+                    "type": "image_url",
+                    "image_url": {
+                      "url": "data:image/jpeg;base64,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"
+                    }
+                  }
+                ]
+              }
+            ],
+            "temperature": 0.3,
+            "provider": {
+              "order": [
+                "openai"
+              ],
+              "allow_fallbacks": false
+            },
+            "reasoning": {
+              "effort": "medium",
+              "exclude": false
+            }
+          },
+          "response": {
+            "status": 200,
+            "ok": true,
+            "openrouterRequestId": "gen-1785441152-tuSPj8Lt3U7WynKndfsh",
+            "headers": {
+              "access-control-allow-origin": "*",
+              "access-control-expose-headers": "X-Generation-Id,X-Provider-Name,cf-ray",
+              "cf-ray": "a236e784ad6af574-GRU",
+              "connection": "keep-alive",
+              "content-encoding": "gzip",
+              "content-type": "application/json",
+              "date": "Thu, 30 Jul 2026 19:52:33 GMT",
+              "permissions-policy": "payment=(self \"https://checkout.stripe.com\" \"https://connect-js.stripe.com\" \"https://js.stripe.com\" \"https://*.js.stripe.com\" \"https://hooks.stripe.com\")",
+              "referrer-policy": "no-referrer, strict-origin-when-cross-origin",
+              "server": "cloudflare",
+              "transfer-encoding": "chunked",
+              "x-content-type-options": "nosniff",
+              "x-generation-id": "gen-1785441152-tuSPj8Lt3U7WynKndfsh",
+              "set-cookie": "__cf_bm=OlsIyarPeG1kvP6jNGhwGwOCBo29_Yl8zfLDu1ouA.E-1785441152.7485209-1.0.1.1-6hGpvU4OsMoDXbJ0rjDQ_vuhYpWn3PbRX9pMPSnDFSYWiJnEO6uynYWp6_x.L9eWv__9h47y7jeexRcVG_cP9LNpmCWR3Cb4NLA0v0PAI7jVMMP6amMt0u6PnjwCgUnd; HttpOnly; SameSite=None; Secure; Path=/; Domain=openrouter.ai; Expires=Thu, 30 Jul 2026 20:22:33 GMT"
+            },
+            "rawBody": "\n         \n\n         \n\n         \n\n         \n\n         \n\n         \n\n         \n{\"id\":\"gen-1785441152-tuSPj8Lt3U7WynKndfsh\",\"object\":\"chat.completion\",\"created\":1785441152,\"model\":\"openai/gpt-5.6-luna\",\"provider\":\"OpenAI\",\"system_fingerprint\":null,\"service_tier\":\"default\",\"choices\":[{\"index\":0,\"logprobs\":null,\"finish_reason\":\"stop\",\"native_finish_reason\":\"completed\",\"message\":{\"role\":\"assistant\",\"content\":\"{\\\"guesses\\\":[\\\"reflection\\\",\\\"tree\\\",\\\"water\\\",\\\"lake\\\",\\\"riverside\\\",\\\"pond\\\",\\\"nature\\\",\\\"forest\\\",\\\"landscape\\\",\\\"mirroring\\\",\\\"silhouette\\\",\\\"shoreline\\\",\\\"branches\\\",\\\"trunk\\\",\\\"foliage\\\",\\\"willow\\\",\\\"scenery\\\",\\\"river\\\",\\\"calm\\\",\\\"outdoors\\\"]}\",\"refusal\":null,\"reasoning\":\"**Generating one-word guesses**\\n\\nI need to infer the drawing based on the image of a tree and its reflection in water. I think “reflection” might be a likely choice, but I also want to consider other one-word guesses like \\\"tree,\\\" \\\"water,\\\" \\\"lake,\\\" or \\\"island.\\\" It looks like I need to come up with exactly 20 one-word guesses. I’ll ensure they are all single words! Let's brainstorm to get that right.\",\"reasoning_details\":[{\"type\":\"reasoning.summary\",\"summary\":\"**Generating one-word guesses**\\n\\nI need to infer the drawing based on the image of a tree and its reflection in water. I think “reflection” might be a likely choice, but I also want to consider other one-word guesses like \\\"tree,\\\" \\\"water,\\\" \\\"lake,\\\" or \\\"island.\\\" It looks like I need to come up with exactly 20 one-word guesses. I’ll ensure they are all single words! Let's brainstorm to get that right.\",\"format\":\"openai-responses-v1\",\"index\":0},{\"type\":\"reasoning.encrypted\",\"data\":\"gAAAAABqa6uDc360e-m11PS7jPXptkJBEVU84OYbnd8CHwWYYugi3TWbkElQsVVTmlkvDdFtTs33bV7pN993Dyd-aTeH1k0OrFXNG0D0OU-wC0AQEiry2kkQ26eJy9XbftPx8P-sb-4LG6nHDVtUjqY1FRE_JlxNnqsCGrfD7uPwhZKgsf0OxWSOIMKJe_8tl5GyWqFIE5f7A4N8OF9AarUNgASHCO8V0Yq5_bxPidC6gZPABFmEjyzWlaheyKV7wuU0fDzLucaMINjRq_Jb4exeYnG0iRhAGTXLkCxez1tgU_9U2ZURyH7EWN4l1HuvO4jYhHy51Lkbsf9Eo2GSS96RH5sFD-N92pCf3pk9j3RJXqfQ402I3Mgh2zqVzezoMirPWkKbwMwhqf0nOjtyf-9qXDCYdWlXNF9u47szXsEaykUTYpEUSCH2iw8g0Sv2SiZhOZ5nOFz2PsFM9mgRkc_gKTxpxmgGOIs5KSr3nns04xQMQKsZLF6WH8wDGFclmWy2PypeLVXLXZ78xEHVhAhFAwr98z8Xjbf87hF4YPoGRLddcFanKa5lQ4-Kd91KxHe8BzLY1dRFScRu_jOFV2FpkwHWnW-Q7JkIFukBJeeQCyab3_hS6QpX9qCNUt0hGMRyPGwK470emrvu3H18dfwsJiHQwbDGL_cCuGBvVRQAMThyV35LJGT2qhhLFZ2a6lg3ncJhjvl_nWY8xqogEutVDSJqj1ArvcE4jMy5-JnvpD4sDaPDtF_EN-WN5t-Ae4en61LAoymAA9SP-VMw5vnlpCg1JY17FtSNWPaRSdnSPTjjaiz_t-KCrNNkGss8QzD8BbOWiIiojfsOL9HLRr4zjgI1tcM7geopY9rkJTq8dfYaNbgXv6jhl7JjvAgXN__NihQTjf8XlAlpesaHSWZz3dLTNPswcjwSco6xZWHYOMR079Cs9t1vu9QC6OW6EwDOUCtW-mKuWc48hTK5a0MdOaI2YyVp4DUxyavKnmkgODT_4GHatTGNz2WUQwdlUYHCVVyn4cr4yMuFsicwLz10ggKFYGyIxNjOUNoHP8fZQT74c2nFS-w0MTYzbM089FawIpFk1cmU3vB1QNdeKLyscGyf0IbJfTlPjHkjwy45EgHpCmGVhB_fbvqT6TR18wBT5fW4JUGG2xXtstJ-80h1o7UJZ75TSw_WIl9DauI_34W41WSi6pvhAeMcQ5RsTlksledkGsdBjtONsNtKK5LrjQRTUelclDGwsGYFRN_uJGCgvjuwhuUz7fO5qAqIah4K49FO46T27nljOtzoIpxzO-YdXtjf2j9bOnHSWpgw_G9I-6O9G3jeT_wV1LhM9H7nhIqcyA4LsxiSUarIJCZwr2eFRup5xBGkbSC9KQ5tF8aldqZQX3k=\",\"format\":\"openai-responses-v1\",\"id\":\"rs_03f7bf886add104e016a6bab8192188191ae361b3bd26cf852\",\"index\":1}]}}],\"usage\":{\"prompt_tokens\":464,\"completion_tokens\":143,\"total_tokens\":607,\"cost\":0.00013220000000000001,\"is_byok\":false,\"prompt_tokens_details\":{\"cached_tokens\":0,\"cache_write_tokens\":0,\"audio_tokens\":0,\"video_tokens\":0},\"cost_details\":{\"upstream_inference_cost\":0.00013220000000000001,\"upstream_inference_prompt_cost\":0.0000464,\"upstream_inference_completions_cost\":0.00008580000000000001},\"completion_tokens_details\":{\"reasoning_tokens\":79,\"image_tokens\":0,\"audio_tokens\":0}}}",
+            "body": {
+              "id": "gen-1785441152-tuSPj8Lt3U7WynKndfsh",
+              "object": "chat.completion",
+              "created": 1785441152,
+              "model": "openai/gpt-5.6-luna",
+              "provider": "OpenAI",
+              "system_fingerprint": null,
+              "service_tier": "default",
+              "choices": [
+                {
+                  "index": 0,
+                  "logprobs": null,
+                  "finish_reason": "stop",
+                  "native_finish_reason": "completed",
+                  "message": {
+                    "role": "assistant",
+                    "content": "{\"guesses\":[\"reflection\",\"tree\",\"water\",\"lake\",\"riverside\",\"pond\",\"nature\",\"forest\",\"landscape\",\"mirroring\",\"silhouette\",\"shoreline\",\"branches\",\"trunk\",\"foliage\",\"willow\",\"scenery\",\"river\",\"calm\",\"outdoors\"]}",
+                    "refusal": null,
+                    "reasoning": "**Generating one-word guesses**\n\nI need to infer the drawing based on the image of a tree and its reflection in water. I think “reflection” might be a likely choice, but I also want to consider other one-word guesses like \"tree,\" \"water,\" \"lake,\" or \"island.\" It looks like I need to come up with exactly 20 one-word guesses. I’ll ensure they are all single words! Let's brainstorm to get that right.",
+                    "reasoning_details": [
+                      {
+                        "type": "reasoning.summary",
+                        "summary": "**Generating one-word guesses**\n\nI need to infer the drawing based on the image of a tree and its reflection in water. I think “reflection” might be a likely choice, but I also want to consider other one-word guesses like \"tree,\" \"water,\" \"lake,\" or \"island.\" It looks like I need to come up with exactly 20 one-word guesses. I’ll ensure they are all single words! Let's brainstorm to get that right.",
+                        "format": "openai-responses-v1",
+                        "index": 0
+                      },
+                      {
+                        "type": "reasoning.encrypted",
+                        "data": "gAAAAABqa6uDc360e-m11PS7jPXptkJBEVU84OYbnd8CHwWYYugi3TWbkElQsVVTmlkvDdFtTs33bV7pN993Dyd-aTeH1k0OrFXNG0D0OU-wC0AQEiry2kkQ26eJy9XbftPx8P-sb-4LG6nHDVtUjqY1FRE_JlxNnqsCGrfD7uPwhZKgsf0OxWSOIMKJe_8tl5GyWqFIE5f7A4N8OF9AarUNgASHCO8V0Yq5_bxPidC6gZPABFmEjyzWlaheyKV7wuU0fDzLucaMINjRq_Jb4exeYnG0iRhAGTXLkCxez1tgU_9U2ZURyH7EWN4l1HuvO4jYhHy51Lkbsf9Eo2GSS96RH5sFD-N92pCf3pk9j3RJXqfQ402I3Mgh2zqVzezoMirPWkKbwMwhqf0nOjtyf-9qXDCYdWlXNF9u47szXsEaykUTYpEUSCH2iw8g0Sv2SiZhOZ5nOFz2PsFM9mgRkc_gKTxpxmgGOIs5KSr3nns04xQMQKsZLF6WH8wDGFclmWy2PypeLVXLXZ78xEHVhAhFAwr98z8Xjbf87hF4YPoGRLddcFanKa5lQ4-Kd91KxHe8BzLY1dRFScRu_jOFV2FpkwHWnW-Q7JkIFukBJeeQCyab3_hS6QpX9qCNUt0hGMRyPGwK470emrvu3H18dfwsJiHQwbDGL_cCuGBvVRQAMThyV35LJGT2qhhLFZ2a6lg3ncJhjvl_nWY8xqogEutVDSJqj1ArvcE4jMy5-JnvpD4sDaPDtF_EN-WN5t-Ae4en61LAoymAA9SP-VMw5vnlpCg1JY17FtSNWPaRSdnSPTjjaiz_t-KCrNNkGss8QzD8BbOWiIiojfsOL9HLRr4zjgI1tcM7geopY9rkJTq8dfYaNbgXv6jhl7JjvAgXN__NihQTjf8XlAlpesaHSWZz3dLTNPswcjwSco6xZWHYOMR079Cs9t1vu9QC6OW6EwDOUCtW-mKuWc48hTK5a0MdOaI2YyVp4DUxyavKnmkgODT_4GHatTGNz2WUQwdlUYHCVVyn4cr4yMuFsicwLz10ggKFYGyIxNjOUNoHP8fZQT74c2nFS-w0MTYzbM089FawIpFk1cmU3vB1QNdeKLyscGyf0IbJfTlPjHkjwy45EgHpCmGVhB_fbvqT6TR18wBT5fW4JUGG2xXtstJ-80h1o7UJZ75TSw_WIl9DauI_34W41WSi6pvhAeMcQ5RsTlksledkGsdBjtONsNtKK5LrjQRTUelclDGwsGYFRN_uJGCgvjuwhuUz7fO5qAqIah4K49FO46T27nljOtzoIpxzO-YdXtjf2j9bOnHSWpgw_G9I-6O9G3jeT_wV1LhM9H7nhIqcyA4LsxiSUarIJCZwr2eFRup5xBGkbSC9KQ5tF8aldqZQX3k=",
+                        "format": "openai-responses-v1",
+                        "id": "rs_03f7bf886add104e016a6bab8192188191ae361b3bd26cf852",
+                        "index": 1
+                      }
+                    ]
+                  }
+                }
+              ],
+              "usage": {
+                "prompt_tokens": 464,
+                "completion_tokens": 143,
+                "total_tokens": 607,
+                "cost": 0.00013220000000000001,
+                "is_byok": false,
+                "prompt_tokens_details": {
+                  "cached_tokens": 0,
+                  "cache_write_tokens": 0,
+                  "audio_tokens": 0,
+                  "video_tokens": 0
+                },
+                "cost_details": {
+                  "upstream_inference_cost": 0.00013220000000000001,
+                  "upstream_inference_prompt_cost": 0.0000464,
+                  "upstream_inference_completions_cost": 0.00008580000000000001
+                },
+                "completion_tokens_details": {
+                  "reasoning_tokens": 79,
+                  "image_tokens": 0,
+                  "audio_tokens": 0
+                }
+              }
+            }
+          },
+          "costUsd": 0.000132,
+          "requestDurationMs": 3377,
+          "error": null
+        }
+      ]
+    }
+  ]
+}
