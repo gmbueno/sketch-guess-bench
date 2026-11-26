@@ -10,6 +10,17 @@ const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || process.env.SITE_URL || null
 export const metadata: Metadata = {
   title: "SketchBench",
   description: "Visual reasoning benchmark for model drawing and guessing runs.",
+  openGraph: {
+    type: "website",
+    url: "https://sketchbench.com/",
+    title: "SketchBench — Visual Reasoning Benchmark",
+    description: "Compare how frontier AI models draw and guess words stroke by stroke, with accuracy, cost, speed, and side-by-side replays.",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "SketchBench — Visual Reasoning Benchmark",
+    description: "Compare how frontier AI models draw and guess words stroke by stroke, with side-by-side replays.",
+  },
   metadataBase: siteUrl ? new URL(siteUrl) : undefined,
   icons: {
     icon: `${basePath}/assets/logos/sb.ico`,
