@@ -104,6 +104,8 @@ export function ReplayView({ initialParams }: ReplayViewProps = {}) {
     b: requestedRunIds.b,
   });
   const [activeWord, setActiveWord] = useState<string | null>(null);
+  const dialogRef = useRef<HTMLDialogElement>(null);
+  const dialogTitleRef = useRef<HTMLHeadingElement>(null);
   const pendingWordSyncRef = useRef<string | null | undefined>(undefined);
   const [shareStatus, setShareStatus] = useState<"idle" | "copied" | "error">("idle");
 
@@ -256,21 +258,19 @@ export function ReplayView({ initialParams }: ReplayViewProps = {}) {
   };
 
   useEffect(() => {
-    if (!activeWord) return;
+    const dialog = dialogRef.current;
+    if (!activeWord || !dialog) return;
 
-    const handleKeyDown = (event: KeyboardEvent) => {
-      if (event.key === "Escape") {
-        syncWordQuery(null);
-      }
-    };
-
-    const previousOverflow = document.body.style.overflow;
-    document.body.style.overflow = "hidden";
-    window.addEventListener("keydown", handleKeyDown);
+    const root = document.documentElement;
+    const previousOverflow = root.style.overflow;
+    root.style.overflow = "hidden";
+    dialog.showModal();
+    dialog.scrollTop = 0;
+    dialogTitleRef.current?.focus({ preventScroll: true });
 
     return () => {
-      document.body.style.overflow = previousOverflow;
-      window.removeEventListener("keydown", handleKeyDown);
+      root.style.overflow = previousOverflow;
+      dialog.close();
     };
   }, [activeWord]);
 
@@ -350,7 +350,7 @@ export function ReplayView({ initialParams }: ReplayViewProps = {}) {
                         <TableHead key={`${slotId}-headers`}>
                           <div className="grid grid-cols-[1fr_1fr] gap-3 text-[11px] uppercase tracking-[0.18em] text-neutral-500">
                             <span>Status</span>
-                            <span>Guesses</span>
+                            <span>Score</span>
                           </div>
                         </TableHead>
                       ))}
@@ -365,25 +365,36 @@ export function ReplayView({ initialParams }: ReplayViewProps = {}) {
                             "cursor-pointer bg-white/[0.03] text-neutral-200 transition-colors hover:bg-white/[0.07]",
                             activeWord === word && "bg-white/[0.07]"
                           )}
-                          onClick={() => syncWordQuery(word)}
+                          onClick={(event) => {
+                            event.currentTarget.querySelector("button")?.focus({ preventScroll: true });
+                            syncWordQuery(word);
+                          }}
                         >
-                            <TableCell className="font-medium text-white">{word}</TableCell>
-                            {selectedRuns.map(({ slotId, run }) => {
-                              const game = runMaps.get(slotId)?.get(word);
-                              return (
-                                <TableCell key={`${slotId}-${word}`}>
-                                  {game ? (
-                                    <div className="grid grid-cols-[1fr_1fr] gap-3 text-sm">
-                                      <span className={getStatusClass(game.solved)}>{game.solved ? "Solved" : "Missed"}</span>
-                                      <span>{game.penalizedGuesses}</span>
-                                    </div>
-                                  ) : (
-                                    <span className="text-neutral-600">n/a</span>
-                                  )}
-                                </TableCell>
-                              );
-                            })}
-                          </TableRow>
+                          <TableCell className="font-medium text-white">
+                            <button
+                              type="button"
+                              aria-haspopup="dialog"
+                              className="rounded-sm px-1 py-1 text-left underline-offset-4 hover:underline focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring"
+                            >
+                              {word}
+                            </button>
+                          </TableCell>
+                          {selectedRuns.map(({ slotId, run }) => {
+                            const game = runMaps.get(slotId)?.get(word);
+                            return (
+                              <TableCell key={`${slotId}-${word}`}>
+                                {game ? (
+                                  <div className="grid grid-cols-[1fr_1fr] gap-3 text-sm">
+                                    <span className={getStatusClass(game.solved)}>{game.solved ? "Solved" : "Missed"}</span>
+                                    <span>{game.penalizedGuesses}</span>
+                                  </div>
+                                ) : (
+                                  <span className="text-neutral-600">n/a</span>
+                                )}
+                              </TableCell>
+                            );
+                          })}
+                        </TableRow>
                       );
                     })}
                   </TableBody>
@@ -393,20 +404,30 @@ export function ReplayView({ initialParams }: ReplayViewProps = {}) {
           </CardContent>
         </Card>
       </div>
-      {activeWord ? (
-        <div
-          className="fixed inset-0 z-50 flex items-center justify-center overflow-y-auto bg-black/75 px-3 py-4 backdrop-blur-sm sm:px-6 sm:py-8"
-          onClick={() => syncWordQuery(null)}
-        >
-          <div
-            className="w-full max-w-6xl rounded-[28px] border border-white/10 bg-neutral-950/95 p-4 shadow-2xl sm:p-6"
-            onClick={(event) => event.stopPropagation()}
-          >
-            <div className="mb-5 flex flex-wrap items-start justify-between gap-4">
-              <div>
-                <span className="mt-2 text-2xl font-semibold text-gray-400 sm:text-3xl">word: </span>
-                <span className="mt-2 text-2xl font-semibold text-white sm:text-3xl">{activeWord}</span>
-              </div>
+      <dialog
+        ref={dialogRef}
+        aria-labelledby="replay-dialog-title"
+        className="m-auto max-h-[calc(100dvh_-_2rem)] w-[calc(100%_-_1.5rem)] max-w-6xl overflow-y-auto overscroll-contain rounded-[28px] border border-white/10 bg-neutral-950 p-0 text-white shadow-2xl [color-scheme:dark] backdrop:bg-black/75 backdrop:backdrop-blur-sm sm:w-[calc(100%_-_3rem)]"
+        onCancel={(event) => {
+          event.preventDefault();
+          syncWordQuery(null);
+        }}
+        onClick={(event) => {
+          if (event.target === event.currentTarget) syncWordQuery(null);
+        }}
+      >
+        {activeWord ? (
+          <>
+            <div className="sticky top-0 z-10 flex flex-wrap items-center justify-between gap-x-4 gap-y-2 bg-neutral-950 p-4 sm:p-6">
+              <h2
+                ref={dialogTitleRef}
+                id="replay-dialog-title"
+                tabIndex={-1}
+                className="min-w-0 break-words text-2xl font-semibold focus:outline-none sm:text-3xl"
+              >
+                <span className="text-gray-400">word: </span>
+                {activeWord}
+              </h2>
               <div className="flex items-center gap-3">
                 <Button type="button" variant="outline" onClick={handleShare}>
                   {shareStatus === "copied" ? "Copied" : shareStatus === "error" ? "Copy failed" : "Share link"}
@@ -418,9 +439,9 @@ export function ReplayView({ initialParams }: ReplayViewProps = {}) {
             </div>
             <div
               className={cn(
-                "grid gap-4",
-                selectedRuns.length === 1 && "mx-auto w-full max-w-2xl grid-cols-1",
-                selectedRuns.length === 2 && "mx-auto w-full max-w-5xl grid-cols-1 lg:grid-cols-2"
+                "mx-auto grid w-full gap-4 px-4 pb-4 sm:px-6 sm:pb-6",
+                selectedRuns.length === 1 && "max-w-[45rem] grid-cols-1",
+                selectedRuns.length === 2 && "max-w-[67rem] grid-cols-1 lg:grid-cols-2"
               )}
             >
               {selectedRuns.map(({ slotId, run }) => {
@@ -435,24 +456,28 @@ export function ReplayView({ initialParams }: ReplayViewProps = {}) {
                     key={`${slotId}-${activeWord}-modal`}
                     className="rounded-[24px] border border-white/10 bg-white/[0.04] p-4 sm:p-5"
                   >
-                      <div>
-                        <div className="mt-2 text-md font-semibold text-white">{run.model}</div>
-                      </div>
-                      <div className="text-sm text-neutral-400 mb-2">
-                        <span className={getStatusClass(game.solved)}>{game.solved ? "Solved" : "Missed"}</span>
-                        <span className="ml-2">({game.penalizedGuesses > 1 ? `${game.penalizedGuesses} guesses` : `${game.penalizedGuesses} guess`})</span>
-                      </div>
+                    <div>
+                      <div className="mt-2 text-md font-semibold text-white">{run.model}</div>
+                    </div>
+                    <div className="text-sm text-neutral-400 mb-2">
+                      <span className={getStatusClass(game.solved)}>{game.solved ? "Solved" : "Missed"}</span>
+                      <span className="ml-2">
+                        {game.solved
+                          ? `(${game.guessesUsed} ${game.guessesUsed === 1 ? "guess" : "guesses"})`
+                          : `(score ${game.penalizedGuesses})`}
+                      </span>
+                    </div>
 
                     <div
                       className={cn(
                         "mx-auto w-full",
                         singleRunSelected
                           ? "max-w-4xl sm:grid sm:grid-cols-[minmax(0,360px)_minmax(0,1fr)] sm:items-start sm:gap-4"
-                          : "max-w-[160px] sm:max-w-[360px]"
+                          : "max-w-[360px]"
                       )}
                     >
                       <div className="rounded-[22px]">
-                        <div className="mx-auto flex aspect-square w-full max-w-[160px] items-center justify-center overflow-hidden rounded-[18px] bg-white sm:max-w-[360px]">
+                        <div className="mx-auto flex aspect-square w-full max-w-[240px] items-center justify-center overflow-hidden rounded-[18px] bg-white sm:max-w-[360px]">
                           {game.svgPath ? (
                             <img
                               src={`${BASE_PATH}${game.svgPath}`}
@@ -464,7 +489,7 @@ export function ReplayView({ initialParams }: ReplayViewProps = {}) {
                           )}
                         </div>
                       </div>
-                      <div className={cn("mt-2 rounded-[22px] p-4", singleRunSelected && "sm:mt-0")}>
+                      <div className={cn("mt-2 rounded-[22px] px-2 py-3 sm:p-4", singleRunSelected && "sm:mt-0")}>
                         <div className="grid grid-cols-2 gap-3 text-sm leading-6 text-neutral-300">
                           {guessColumns.map((column, columnIndex) => (
                             <div key={`${slotId}-${activeWord}-col-${columnIndex}`} className="space-y-1">
@@ -490,9 +515,9 @@ export function ReplayView({ initialParams }: ReplayViewProps = {}) {
                 );
               })}
             </div>
-          </div>
-        </div>
-      ) : null}
+          </>
+        ) : null}
+      </dialog>
     </main>
   );
 }
